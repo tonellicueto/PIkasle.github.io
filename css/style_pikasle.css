@@ -141,3 +141,20 @@ span a, span a:active, span a:hover{
   padding-inline-end: 0.003em; /* Match MathJax’s spacing after π. */
   white-space: nowrap;
 }
+
+
+/* Preserve the banner's original sizing while giving it one heading. */
+.magazine-title {
+  margin: 0;
+  font: inherit;
+  text-align: center;
+}
+
+/* Leave space above direct links for the fixed, sometimes two-line menu. */
+[id^="issue-"], [id^="article-"] {
+  scroll-margin-top: 9rem;
+}
+
+[id^="issue-"]:target::before, [id^="article-"]:target::before {
+  content: none;
+}

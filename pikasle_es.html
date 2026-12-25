@@ -160,8 +160,8 @@
 
   <body data-spy="scroll" data-target="#navbarCV" data-offset="105">
 <div class="fixed-top" data-toggle="affix">
-   <nav class="navbar navbar-toggleable-md navbar-inverse navbar-custom" id="general">
-      <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Toggle navigation">
+   <nav class="navbar navbar-toggleable-md navbar-inverse navbar-custom" id="general" aria-label="Idiomas">
+      <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Abrir o cerrar el menú de navegación">
         <span class="navbar-toggler-icon"></span>
       </button>
       <a class="navbar-brand" href="#"><img src="pikasle/logopikaslesm.png" alt="πkasle – Volver arriba"/></a>
@@ -173,19 +173,19 @@
 
         <ul class="navbar-nav r-auto">
 	<li class="nav-item">
-            <a class="nav-link" href="/">en</a>
+            <a class="nav-link" href="/" lang="en" hreflang="en" aria-label="English">en</a>
           </li>
 	<li class="nav-item">
-            <a class="nav-link" href="pikasle_eus.html">eus</a>
+            <a class="nav-link" href="pikasle_eus.html" lang="eu" hreflang="eu" aria-label="Euskara">eus</a>
           </li>
 	<li class="nav-item active">
-            <a class="nav-link" href="pikasle_es.html">es</a>
+            <a class="nav-link" href="pikasle_es.html" lang="es" hreflang="es" aria-label="Español" aria-current="page">es</a>
           </li>
         </ul>
       </div>
 
     </nav>
-   <nav id="navbarCV" class="navbar-toggleable-md navbar-inverse navbar-custom2">
+   <nav id="navbarCV" aria-label="Secciones" class="navbar-toggleable-md navbar-inverse navbar-custom2">
         <ul class="nav nav-pills">
 	         <li class="nav-item"><a class="nav-link active" href="#" style="background-color: #0071A9!important;color: white!important;">&emsp;</a></li>
 	         <li class="nav-item"><a class="nav-link" href="#descripcion">Descripción</a></li>
@@ -207,9 +207,11 @@
 
 <div class="jumbotron">
       <div class="container">
-        <center>
-        <h3>Revista</h3><img width=30% src="pikasle/logopikasle.png" alt="Logo de PIkasle"/><h3>Aldizkaria</h3>
-        </center>
+        <h1 class="magazine-title">
+          <span class="h3 d-block" lang="es">Revista</span>
+          <img style="width:30%;" src="pikasle/logopikasle.png" alt="πkasle"/>
+          <span class="h3 d-block" lang="eu">Aldizkaria</span>
+        </h1>
 
      </div>
 </div>
@@ -237,25 +239,25 @@ La revista <span class="pikasle-math">πkasle</span> contó con el apoyo y finan
 <!-- Numeros
 ================================================== -->
 <hr><div id="numeros">
-<h1>Números</h1>
+<h2 class="h1">Números</h2>
 <p style="text-align:justify;">
 De los 10 números digitales de <span class="pikasle-math">πkasle</span>, cuatro se publicaron en el año académico 2011-12, tres en el año académico 2012-13 y tres en el año académico 2013-14. De los tres números impresos, dos se publicaron en el año académico 2012-13 y el resto en el año académico 2013-14.
 </p>
 
 <div class="row" style="padding-top:2em;">
-<div class="col-md-4" style="text-align:center;">
+<div id="issue-01" class="col-md-4" style="text-align:center;">
 <a href="pikasle/PIkasle01.pdf"><img style="width:90%;" src="pikasle/portada01red.jpg" alt="Cubierta del Número 1 de PIkasle"/></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span> Número 1<br/>Octubre 2011</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle01.pdf">&ensp;PDF del número&ensp;</a>
 <a style="float:right;" href="pikasle/portada01.jpg">&ensp;Cubierta del número&ensp;</a></span>
 </div>
-<div class="col-md-4" style="text-align:center;">
+<div id="issue-02" class="col-md-4" style="text-align:center;">
 <a href="pikasle/PIkasle02.pdf"><img style="width:90%;" src="pikasle/portada02red.jpg" alt="Cubierta del Número 2 de PIkasle"/></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span> Número 2<br/>Noviembre-Diciembre 2011</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle02.pdf">&ensp;PDF del número&ensp;</a>
 <a style="float:right;" href="pikasle/portada02.jpg">&ensp;Cubierta del número&ensp;</a></span>
 </div>
-<div class="col-md-4" style="text-align:center;">
+<div id="issue-03" class="col-md-4" style="text-align:center;">
 <a href="pikasle/PIkasle03.pdf"><img style="width:90%;" src="pikasle/portada03red.jpg" alt="Cubierta del Número 3 de PIkasle"/></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span> Número 3<br/>Enero-Febrero 2012</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle03.pdf">&ensp;PDF del número&ensp;</a>
@@ -265,19 +267,19 @@ De los 10 números digitales de <span class="pikasle-math">πkasle</span>, cuatr
 
 
 <div class="row" style="padding-top:3em;">
-<div class="col-md-4" style="text-align:center;">
+<div id="issue-04" class="col-md-4" style="text-align:center;">
 <a href="pikasle/PIkasle04.pdf"><img style="width:90%;" src="pikasle/portada04red.jpg" alt="Cubierta del Número 4 de PIkasle"/></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span> Número 4<br/>Marzo-Abril 2012</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle04.pdf">&ensp;PDF del número&ensp;</a>
 <a style="float:right;" href="pikasle/portada04.jpg">&ensp;Cubierta del número&ensp;</a></span>
 </div>
-<div class="col-md-4" style="text-align:center;">
+<div id="issue-05" class="col-md-4" style="text-align:center;">
 <a href="pikasle/PIkasle05.pdf"><img style="width:90%;" src="pikasle/portada05red.jpg" alt="Cubierta del Número 5 de PIkasle"/></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span> Número 5<br/>Septiembre-Octubre 2012</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle05.pdf">&ensp;PDF del número&ensp;</a>
 <a style="float:right;" href="pikasle/portada05.jpg">&ensp;Cubierta del número&ensp;</a></span>
 </div>
-<div class="col-md-4" style="text-align:center;">
+<div id="issue-06" class="col-md-4" style="text-align:center;">
 <a href="pikasle/PIkasle06.pdf"><img style="width:90%;" src="pikasle/portada06red.jpg" alt="Cubierta del Número 6 de PIkasle"/></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span> Número 6<br/>Noviembre-Diciembre 2012/Enero 2013</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle06.pdf">&ensp;PDF del número&ensp;</a>
@@ -287,19 +289,19 @@ De los 10 números digitales de <span class="pikasle-math">πkasle</span>, cuatr
 
 
 <div class="row" style="padding-top:3em;">
-<div class="col-md-4" style="text-align:center;">
+<div id="issue-07" class="col-md-4" style="text-align:center;">
 <a href="pikasle/PIkasle07.pdf"><img style="width:90%;" src="pikasle/portada07red.jpg" alt="Cubierta del Número 7 de PIkasle"/></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span> Número 7<br/>Febrero-Marzo-Abril-Mayo 2013</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle07.pdf">&ensp;PDF del número&ensp;</a>
 <a style="float:right;" href="pikasle/portada07.jpg">&ensp;Cubierta del número&ensp;</a></span>
 </div>
-<div class="col-md-4" style="text-align:center;">
+<div id="issue-08" class="col-md-4" style="text-align:center;">
 <a href="pikasle/PIkasle08.pdf"><img style="width:90%;" src="pikasle/portada08red.jpg" alt="Cubierta del Número 8 de PIkasle"/></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span> Número 8<br/>Septiembre-Octubre 2013</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle08.pdf">&ensp;PDF del número&ensp;</a>
 <a style="float:right;" href="pikasle/portada08.jpg">&ensp;Cubierta del número&ensp;</a></span>
 </div>
-<div class="col-md-4" style="text-align:center;">
+<div id="issue-09" class="col-md-4" style="text-align:center;">
 <a href="pikasle/PIkasle09.pdf"><img style="width:90%;" src="pikasle/portada09red.jpg" alt="Cubierta del Número 9 de PIkasle"/></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span> Número 9<br/>Noviembre-Diciembre 2013/Enero 2014</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle09.pdf">&ensp;PDF del número&ensp;</a>
@@ -310,7 +312,7 @@ De los 10 números digitales de <span class="pikasle-math">πkasle</span>, cuatr
 <div class="row" style="padding-top:3em;">
 <div class="col-md-4" style="text-align:center;">
 </div>
-<div class="col-md-4" style="text-align:center;">
+<div id="issue-10" class="col-md-4" style="text-align:center;">
 <a href="pikasle/PIkasle10.pdf"><img style="width:90%;" src="pikasle/portada10red.jpg" alt="Cubierta del Número 10 de PIkasle"/></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span> Número 10<br/>Enero 2014/Junio 2014</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle10.pdf">&ensp;PDF del número&ensp;</a>
@@ -324,7 +326,7 @@ De los 10 números digitales de <span class="pikasle-math">πkasle</span>, cuatr
 ================================================== -->
 
 </div><hr><div id="personas">
-<h1>Equipo de la revista y colaboradores</h1>
+<h2 class="h1">Equipo de la revista y colaboradores</h2>
 
 <p style="text-align:justify;">
 La revista <span class="pikasle-math">πkasle</span> estaba dirigida por el <em>Comité Editorial</em>, el cual contaba con el apoyo del <em>Comité Asesor</em> y el <em>Equipo de Colaboradores</em>. Aparte de ello, la revista ha contado con colaboraciones esporádicas de diversas personas.
@@ -341,7 +343,7 @@ A continuación se listan las personas pertenecientes a cada uno de los grupos e
 <div class="row">
 <div class="col-md-6">
 
-<h4><em>Equipo de la revista</em></h4>
+<h3 class="h4"><em>Equipo de la revista</em></h3>
 
 <ul style="list-style-type:none;">
  <li>Maitane Amor (2011-14)</li>
@@ -365,7 +367,7 @@ A continuación se listan las personas pertenecientes a cada uno de los grupos e
  <li><a href="https://es.linkedin.com/in/antonio-gallastegui-urruzola-582440a9">Antonio Gallastegui</a> (2013-14)</li>
 </ul>
 
-<h4><em>Comité Editorial</em></h4>
+<h3 class="h4"><em>Comité Editorial</em></h3>
 
 <ul style="list-style-type:none;">
  <li><a href="https://r-grande.github.io/">Ricardo Grande</a> (2011-14)</li>
@@ -374,7 +376,7 @@ A continuación se listan las personas pertenecientes a cada uno de los grupos e
  <li><a href="https://le.ac.uk/people/manuel-santos-gutierrez">Manuel Santos</a> (2014)</li>
 </ul>
 
-<h4><em>Comité Asesor</em></h4>
+<h3 class="h4"><em>Comité Asesor</em></h3>
 
 <ul style="list-style-type:none;">
  <li><a href="https://www.ehu.eus/~mtwmastm/">Marta Macho-Stadler</a> (2011-14)</li>
@@ -385,7 +387,7 @@ A continuación se listan las personas pertenecientes a cada uno de los grupos e
 </div>
 <div class="col-md-6">
 
-<h4><em>Colaboradores/as esporádicos/as</em></h4>
+<h3 class="h4"><em>Colaboradores/as esporádicos/as</em></h3>
 
 <ul style="list-style-type:none;">
  <li><a href="https://www.ikerbasque.net/es/luca-fanelli">Luca Fanelli</a> (2011)</li>
@@ -411,14 +413,14 @@ A continuación se listan las personas pertenecientes a cada uno de los grupos e
  <li>Amaiur Holgado (2014)</li>
 </ul>
 
-<h4><em>Mantenimiento de la página web</em></h4>
+<h3 class="h4"><em>Mantenimiento de la página web</em></h3>
 
 <ul style="list-style-type:none;">
  <li>Maitane Amor (2011-14)</li>
  <li>Álex Olleta (2011-12)</li>
 </ul>
 
-<h4><em>Diseño de Portadas</em></h4>
+<h3 class="h4"><em>Diseño de Portadas</em></h3>
 
 <ul style="list-style-type:none;">
  <li><a href="https://tonellicueto.xyz/index_es.html">Josué Tonelli Cueto</a> (Números 1 al 9)</li>
@@ -459,7 +461,7 @@ A continuación se listan las personas pertenecientes a cada uno de los grupos e
 ================================================== -->
 
 </div><hr><div id="listaarticulos">
-<h1>Artículos</h1>
+<h2 class="h1">Artículos</h2>
 
 <p style="text-align:justify;">
 Los artículos de la revista <span class="pikasle-math">πkasle</span> se dividían en siete secciones. A continuación, se describe cada una de las secciones indicando sus responsables habituales y se da una lista de citas de los artículos publicados en cada una de ellas.
@@ -471,26 +473,26 @@ La mayoría de los artículos en esta sección son breves notas de prensa acerca
 </p>
 
 <ul style="list-style-type:none;">
- <li><a href="pikasle/PIkasle01.pdf#page=4">M. Macho-Stadler, <em>Amazings Bilbao 2011</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>1</b> (2011), 4-5.</a></li>
- <li><a href="pikasle/PIkasle01.pdf#page=6">L. Fanelli, <em>Jóvenes matemáticos a orillas del río Duero</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>1</b> (2011), 6.</a></li>
- <li><a href="pikasle/PIkasle02.pdf#page=4">I. Llana, R. Grande, <em>Clausura de la exposición &ldquo;Con A de Astrónomas&rdquo;</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>2</b> (2011), 4-5.</a></li>
- <li><a href="pikasle/PIkasle03.pdf#page=4">I. Llana, R. Grande, <em>Conferencia de Alfio Quarteroni</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>3</b> (2012), 4.</a></li>
- <li><a href="pikasle/PIkasle03.pdf#page=5">I. Gurrutxaga, <em>El Centenario de la RSME y el reconocimiento social de la ciencia matemática</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>3</b> (2012), 5-6.</a></li>
- <li><a href="pikasle/PIkasle03.pdf#page=7">L. Martínez, <em>Hágalo usted mismo: Un enfoque (quasi) autodidacta para aprender teoría de grafos</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>3</b> (2012), 7-9.</a></li>
- <li><a href="pikasle/PIkasle04.pdf#page=5">J. Tonelli Cueto, <em>Gowers se rebela</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>4</b> (2012), 5.</a></li>
- <li><a href="pikasle/PIkasle05.pdf#page=5">A. Ibañez, <em>Física en el juzgado</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 5.</a></li>
- <li><a href="pikasle/PIkasle05.pdf#page=6">A. Aresti, J. Tonelli Cueto, <em>XIII Encuentro Nacional de Estudiantes de Matemáticas</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 6-8.</a></li>
- <li><a href="pikasle/PIkasle05.pdf#page=9">J.A. Bárcena, <em>Amazings Bilbao 2012, so amazing (Euskera)</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 9-10.</a></li>
- <li><a href="pikasle/PIkasle06.pdf#page=5">J. Madnick, <em>¿Son las matemáticas un arte?</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 5.</a></li>
- <li><a href="pikasle/PIkasle06.pdf#page=6">A. Ibañez, <em>Vodka marca Mendeleiev</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 6.</a></li>
- <li><a href="pikasle/PIkasle07.pdf#page=6">J.A. Bárcena, <em>Cursos on-line para estudiantes</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 6.</a></li>
- <li><a href="pikasle/PIkasle08.pdf#page=7">J. Tonelli Cueto, <em><span class="pikasle-math">π</span>kasle's Martin Gardner Celebration of Mind</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 7-9.</a></li>
- <li><a href="pikasle/PIkasle08.pdf#page=10">A. Gallastegui, <em>Estatistikako Jardunaldi Bat (Euskera) [Una jornada estadística]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 10.</a></li>
- <li><a href="pikasle/PIkasle08.pdf#page=11">A. Gallastegui, <em>Una Jornada de Estadística</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 11.</a></li>
- <li><a href="pikasle/PIkasle08.pdf#page=12">J.A. Bárcena, <em>La MM-ISSS, una experiencia inolvidable</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 12.</a></li>
- <li><a href="pikasle/PIkasle08.pdf#page=13">R. Grande, <em>Matemáticas en Aotearoa</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 13-15.</a></li>
- <li><a href="pikasle/PIkasle09.pdf#page=5">A. Gallastegui, <em>#Kultura Zientifikoa 1. Jaialdia (Euskera) [Primer festival de cultura científica]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>9</b> (2014), 5.</a></li>
- <li><a href="pikasle/PIkasle10.pdf#page=6">I. Llana, <em>The Imitation Game</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>10</b> (2014), 6.</a></li>
+ <li id="article-01-04"><a href="pikasle/PIkasle01.pdf#page=4">M. Macho-Stadler, <em>Amazings Bilbao 2011</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>1</b> (2011), 4-5.</a></li>
+ <li id="article-01-06"><a href="pikasle/PIkasle01.pdf#page=6">L. Fanelli, <em>Jóvenes matemáticos a orillas del río Duero</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>1</b> (2011), 6.</a></li>
+ <li id="article-02-04"><a href="pikasle/PIkasle02.pdf#page=4">I. Llana, R. Grande, <em>Clausura de la exposición &ldquo;Con A de Astrónomas&rdquo;</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>2</b> (2011), 4-5.</a></li>
+ <li id="article-03-04"><a href="pikasle/PIkasle03.pdf#page=4">I. Llana, R. Grande, <em>Conferencia de Alfio Quarteroni</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>3</b> (2012), 4.</a></li>
+ <li id="article-03-05"><a href="pikasle/PIkasle03.pdf#page=5">I. Gurrutxaga, <em>El Centenario de la RSME y el reconocimiento social de la ciencia matemática</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>3</b> (2012), 5-6.</a></li>
+ <li id="article-03-07"><a href="pikasle/PIkasle03.pdf#page=7">L. Martínez, <em>Hágalo usted mismo: Un enfoque (quasi) autodidacta para aprender teoría de grafos</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>3</b> (2012), 7-9.</a></li>
+ <li id="article-04-05"><a href="pikasle/PIkasle04.pdf#page=5">J. Tonelli Cueto, <em>Gowers se rebela</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>4</b> (2012), 5.</a></li>
+ <li id="article-05-05"><a href="pikasle/PIkasle05.pdf#page=5">A. Ibañez, <em>Física en el juzgado</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 5.</a></li>
+ <li id="article-05-06"><a href="pikasle/PIkasle05.pdf#page=6">A. Aresti, J. Tonelli Cueto, <em>XIII Encuentro Nacional de Estudiantes de Matemáticas</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 6-8.</a></li>
+ <li id="article-05-09"><a href="pikasle/PIkasle05.pdf#page=9">J.A. Bárcena, <em><span lang="en">Amazings Bilbao 2012, so amazing</span> (Euskera)</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 9-10.</a></li>
+ <li id="article-06-05"><a href="pikasle/PIkasle06.pdf#page=5">J. Madnick, <em>¿Son las matemáticas un arte?</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 5.</a></li>
+ <li id="article-06-06"><a href="pikasle/PIkasle06.pdf#page=6">A. Ibañez, <em>Vodka marca Mendeleiev</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 6.</a></li>
+ <li id="article-07-06"><a href="pikasle/PIkasle07.pdf#page=6">J.A. Bárcena, <em>Cursos on-line para estudiantes</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 6.</a></li>
+ <li id="article-08-07"><a href="pikasle/PIkasle08.pdf#page=7">J. Tonelli Cueto, <em><span lang="en"><span class="pikasle-math">π</span>kasle's Martin Gardner Celebration of Mind</span></em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 7-9.</a></li>
+ <li id="article-08-10"><a href="pikasle/PIkasle08.pdf#page=10">A. Gallastegui, <em><span lang="eu">Estatistikako Jardunaldi Bat</span> (Euskera) [Una jornada estadística]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 10.</a></li>
+ <li id="article-08-11"><a href="pikasle/PIkasle08.pdf#page=11">A. Gallastegui, <em>Una Jornada de Estadística</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 11.</a></li>
+ <li id="article-08-12"><a href="pikasle/PIkasle08.pdf#page=12">J.A. Bárcena, <em>La MM-ISSS, una experiencia inolvidable</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 12.</a></li>
+ <li id="article-08-13"><a href="pikasle/PIkasle08.pdf#page=13">R. Grande, <em>Matemáticas en Aotearoa</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 13-15.</a></li>
+ <li id="article-09-05"><a href="pikasle/PIkasle09.pdf#page=5">A. Gallastegui, <em><span lang="eu">#Kultura Zientifikoa 1. Jaialdia</span> (Euskera) [Primer festival de cultura científica]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>9</b> (2014), 5.</a></li>
+ <li id="article-10-06"><a href="pikasle/PIkasle10.pdf#page=6">I. Llana, <em><span lang="en">The Imitation Game</span></em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>10</b> (2014), 6.</a></li>
 </ul>
 
 <h3>1.- <em>Al acabar la carrera, ¿qué?</em></h3>
@@ -500,14 +502,14 @@ En esta sección, a cargo de Víctor Manero, se describen diversas opciones para
 </p>
 
 <ul style="list-style-type:none;">
- <li><a href="pikasle/PIkasle02.pdf#page=6">V. Manero, <em>Al acabar la carrera, ¿qué? &ndash; Máster de Iniciación a la Investigación en Matemáticas en matg5</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>2</b> (2011), 6-7.</a></li>
- <li><a href="pikasle/PIkasle03.pdf#page=10">I. Barrio, J. Álvarez-Aramberri, <em>Al acabar la carrera, ¿qué? &ndash; Máster de Modelización Matemática, Estadística y Computación</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>3</b> (2012), 10-11.</a></li>
- <li><a href="pikasle/PIkasle04.pdf#page=6">V. Manero, M. Mateos, <em>Al acabar la carrera, ¿qué? &ndash; Entrevista con Maider Mateos del Pino</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>4</b> (2012), 6-7.</a></li>
- <li><a href="pikasle/PIkasle06.pdf#page=8">M. Morales, V. Manero, <em>Al acabar la carrera, ¿qué? &ndash; Entrevista a Mario Morales</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 8-9.</a></li>
- <li><a href="pikasle/PIkasle07.pdf#page=8">D. Girela, <em>Al acabar la carrera, ¿qué? (&ndash; Máster en Modelización para la Ciencia y la Ingeniería de la Universitat Autònoma de Barcelona)</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 8-9.</a></li>
- <li><a href="pikasle/PIkasle08.pdf#page=17">F.W. Chaves Silva, V. Manero, <em>Al acabar la carrera, ¿qué? &ndash; Entrevista con Felipe W. Chaves Silva</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 17-18.</a></li>
- <li><a href="pikasle/PIkasle09.pdf#page=6">J. Doncel, <em>Al acabar la carrera, ¿qué? (&ndash; Redes de Telecomunicaciones)</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>9</b> (2014), 6-7.</a></li>
- <li><a href="pikasle/PIkasle10.pdf#page=7">S. Carreño, V. Manero, <em>Al acabar la carrera, ¿qué? &ndash; Entrevista a Sheila Carreño</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>10</b> (2014), 7-8.</a></li>
+ <li id="article-02-06"><a href="pikasle/PIkasle02.pdf#page=6">V. Manero, <em>Al acabar la carrera, ¿qué? &ndash; Máster de Iniciación a la Investigación en Matemáticas en matg5</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>2</b> (2011), 6-7.</a></li>
+ <li id="article-03-10"><a href="pikasle/PIkasle03.pdf#page=10">I. Barrio, J. Álvarez-Aramberri, <em>Al acabar la carrera, ¿qué? &ndash; Máster de Modelización Matemática, Estadística y Computación</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>3</b> (2012), 10-11.</a></li>
+ <li id="article-04-06"><a href="pikasle/PIkasle04.pdf#page=6">V. Manero, M. Mateos, <em>Al acabar la carrera, ¿qué? &ndash; Entrevista con Maider Mateos del Pino</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>4</b> (2012), 6-7.</a></li>
+ <li id="article-06-08"><a href="pikasle/PIkasle06.pdf#page=8">M. Morales, V. Manero, <em>Al acabar la carrera, ¿qué? &ndash; Entrevista a Mario Morales</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 8-9.</a></li>
+ <li id="article-07-08"><a href="pikasle/PIkasle07.pdf#page=8">D. Girela, <em>Al acabar la carrera, ¿qué? (&ndash; Máster en Modelización para la Ciencia y la Ingeniería de la Universitat Autònoma de Barcelona)</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 8-9.</a></li>
+ <li id="article-08-17"><a href="pikasle/PIkasle08.pdf#page=17">F.W. Chaves Silva, V. Manero, <em>Al acabar la carrera, ¿qué? &ndash; Entrevista con Felipe W. Chaves Silva</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 17-18.</a></li>
+ <li id="article-09-06"><a href="pikasle/PIkasle09.pdf#page=6">J. Doncel, <em>Al acabar la carrera, ¿qué? (&ndash; Redes de Telecomunicaciones)</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>9</b> (2014), 6-7.</a></li>
+ <li id="article-10-07"><a href="pikasle/PIkasle10.pdf#page=7">S. Carreño, V. Manero, <em>Al acabar la carrera, ¿qué? &ndash; Entrevista a Sheila Carreño</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>10</b> (2014), 7-8.</a></li>
 </ul>
 
 <h3>2.- <em>Reseñas</em></h3>
@@ -516,10 +518,10 @@ En esta sección, quien lo desea hace una reseña de un libro de su elección. E
 </p>
 
 <ul style="list-style-type:none;">
- <li><a href="pikasle/PIkasle05.pdf#page=11">I. Llana, <em>Reseña: La rebelión de los números</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 11.</a></li>
- <li><a href="pikasle/PIkasle06.pdf#page=7">J. Tonelli Cueto, <em>Reseña: ¿Qué es la geometría no-euclídea?</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 7.</a></li>
- <li><a href="pikasle/PIkasle07.pdf#page=7">M. Santos, <em>Reseña: Ciencia e Hipótesis</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 7.</a></li>
- <li><a href="pikasle/PIkasle08.pdf#page=16">M. Macho-Stadler, <em>Reseña: Mati y sus mateaventuras: Hasta el infinito y más allá</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 16.</a></li>
+ <li id="article-05-11"><a href="pikasle/PIkasle05.pdf#page=11">I. Llana, <em>Reseña: La rebelión de los números</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 11.</a></li>
+ <li id="article-06-07"><a href="pikasle/PIkasle06.pdf#page=7">J. Tonelli Cueto, <em>Reseña: ¿Qué es la geometría no-euclídea?</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 7.</a></li>
+ <li id="article-07-07"><a href="pikasle/PIkasle07.pdf#page=7">M. Santos, <em>Reseña: Ciencia e Hipótesis</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 7.</a></li>
+ <li id="article-08-16"><a href="pikasle/PIkasle08.pdf#page=16">M. Macho-Stadler, <em>Reseña: Mati y sus mateaventuras: Hasta el infinito y más allá</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 16.</a></li>
 </ul>
 
 
@@ -529,16 +531,16 @@ Como indica el nombre, en esta sección, se realizaban entrevistas a diversas pe
 </p>
 
 <ul style="list-style-type:none;">
- <li><a href="pikasle/PIkasle01.pdf#page=7">R. Grande, J. Tonelli Cueto, <em>Entrevista a Raúl Ibáñez</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>1</b> (2011), 7-9.</a></li>
- <li><a href="pikasle/PIkasle02.pdf#page=8">A. Gil, I. Leunda, <em>Entrevista a Irati Murua (Euskera)</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>2</b> (2011), 8-9.</a></li>
- <li><a href="pikasle/PIkasle04.pdf#page=8">J. Tonelli Cueto, <em>Charla con los organizadores del Año de Galois</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>4</b> (2012), 8-11.</a></li>
- <li><a href="pikasle/PIkasle05.pdf#page=12">J. Tonelli Cueto, R. Grande, <em>Entrevista a Carlos Beltrán y Luis Miguel Pardo</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 12-16.</a></li>
- <li><a href="pikasle/PIkasle06.pdf#page=10">R. Grande, J. Tonelli Cueto, <em>Interview with David Cox (Inglés) [Entrevista con David Cox]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 10-12.</a></li>
- <li><a href="pikasle/PIkasle06.pdf#page=13">R. Grande, J. Tonelli Cueto, I. Llana (traducción), <em>David Cox-ekiko elkarrizketa (Euskera) [Entrevista con David Cox]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 13-15.</a></li>
- <li><a href="pikasle/PIkasle07.pdf#page=10">J. Tonelli Cueto, R. Grande, <em>Interview with Christiane Rousseau (Inglés) [Entrevista con Christiane Rousseau]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 10-11.</a></li>
- <li><a href="pikasle/PIkasle08.pdf#page=19">J. Tonelli Cueto, <em>Entrevista a Manuel de León</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 19-20.</a></li>
- <li><a href="pikasle/PIkasle09.pdf#page=8">R. Grande, J. Tonelli Cueto, <em>Interview with Peter Neumann (Inglés) [Entrevista con Peter Neumann]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>9</b> (2014), 8-10.</a></li>
- <li><a href="pikasle/PIkasle10.pdf#page=9">J. Tonelli Cueto, R. Grande, <em>Interview with Ronald de Vore (Inglés) [Entrevista con Ronald de Vore]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>10</b> (2014), 9-13.</a></li>
+ <li id="article-01-07"><a href="pikasle/PIkasle01.pdf#page=7">R. Grande, J. Tonelli Cueto, <em>Entrevista a Raúl Ibáñez</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>1</b> (2011), 7-9.</a></li>
+ <li id="article-02-08"><a href="pikasle/PIkasle02.pdf#page=8">A. Gil, I. Leunda, <em>Entrevista a Irati Murua (Euskera)</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>2</b> (2011), 8-9.</a></li>
+ <li id="article-04-08"><a href="pikasle/PIkasle04.pdf#page=8">J. Tonelli Cueto, <em>Charla con los organizadores del Año de Galois</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>4</b> (2012), 8-11.</a></li>
+ <li id="article-05-12"><a href="pikasle/PIkasle05.pdf#page=12">J. Tonelli Cueto, R. Grande, <em>Entrevista a Carlos Beltrán y Luis Miguel Pardo</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 12-16.</a></li>
+ <li id="article-06-10"><a href="pikasle/PIkasle06.pdf#page=10">R. Grande, J. Tonelli Cueto, <em><span lang="en">Interview with David Cox</span> (Inglés) [Entrevista con David Cox]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 10-12.</a></li>
+ <li id="article-06-13"><a href="pikasle/PIkasle06.pdf#page=13">R. Grande, J. Tonelli Cueto, I. Llana (traducción), <em><span lang="eu">David Cox-ekiko elkarrizketa</span> (Euskera) [Entrevista con David Cox]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 13-15.</a></li>
+ <li id="article-07-10"><a href="pikasle/PIkasle07.pdf#page=10">J. Tonelli Cueto, R. Grande, <em><span lang="en">Interview with Christiane Rousseau</span> (Inglés) [Entrevista con Christiane Rousseau]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 10-11.</a></li>
+ <li id="article-08-19"><a href="pikasle/PIkasle08.pdf#page=19">J. Tonelli Cueto, <em>Entrevista a Manuel de León</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 19-20.</a></li>
+ <li id="article-09-08"><a href="pikasle/PIkasle09.pdf#page=8">R. Grande, J. Tonelli Cueto, <em><span lang="en">Interview with Peter Neumann</span> (Inglés) [Entrevista con Peter Neumann]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>9</b> (2014), 8-10.</a></li>
+ <li id="article-10-09"><a href="pikasle/PIkasle10.pdf#page=9">J. Tonelli Cueto, R. Grande, <em><span lang="en">Interview with Ronald de Vore</span> (Inglés) [Entrevista con Ronald de Vore]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>10</b> (2014), 9-13.</a></li>
 </ul>
 
 <h3>4.- <em>Matemáticas</em> y mutaciones de la sección</h3>
@@ -548,20 +550,20 @@ En esta sección y sus variantes, se tratan o bien las matemáticas o bien su re
 </p>
 
 <ul style="list-style-type:none;">
- <li><a href="pikasle/PIkasle02.pdf#page=10">J. Tonelli Cueto, <em>Moléculas en el espejo ...o cómo la topología se manifiesta en la química</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>2</b> (2011), 10-13.</a></li>
- <li><a href="pikasle/PIkasle03.pdf#page=13">I. Gurrutxaga, <em>Urrezko Zenbakia (Euskera) [El número de oro]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>3</b> (2012), 13-14.</a></li>
- <li><a href="pikasle/PIkasle04.pdf#page=12">J. Lázaro, <em>Maien matematika (Euskera) [La matemática de los mayas]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>4</b> (2012), 12-14.</a></li>
- <li><a href="pikasle/PIkasle05.pdf#page=17">I. Etxarri, A. Elorduizapatarietxe, <em>Sudokua. Bideo-jokoak baino famatuagoa? (Euskera) [El sudoku, ¿más famoso que los videojuegos?]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 17-18.</a></li>
- <li><a href="pikasle/PIkasle06.pdf#page=16">I. Pérez, <em>Erdös y los inversos de los números primos</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 16-17.</a></li>
- <li><a href="pikasle/PIkasle06.pdf#page=20">M. Santos, <em>Platonismo y matemáticas. Visión general, axiomas y objetos matemáticos</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 20-21.</a></li>
- <li><a href="pikasle/PIkasle07.pdf#page=12">I. Pérez, <em>La catenaria y el coseno hiperbólico</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 12.</a></li>
- <li><a href="pikasle/PIkasle07.pdf#page=13">A. Aresti, J. Escudero, <em>abraMATabra (Euskera)</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 13-14.</a></li>
- <li><a href="pikasle/PIkasle07.pdf#page=18">J. Uria, <em>Eboluzioa (Euskera) [Evolución]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 18-19.</a></li>
- <li><a href="pikasle/PIkasle08.pdf#page=21">J. Iturrizaga, S. de Casas, <em>Matematika Zineman (Euskera) [Matemática en el cine]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 21-23.</a></li>
- <li><a href="pikasle/PIkasle09.pdf#page=11">V. Manero, <em>¿Cómo calcular la distancia a las estrellas? El paralaje</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>9</b> (2014), 11-12.</a></li>
- <li><a href="pikasle/PIkasle09.pdf#page=13">A. Holgado, N. Agirregoikoa, <em>Fantasiazko Eraikinak (I) (Euskera) [Edificios de fantasía (I)]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>9</b> (2014), 13-15.</a></li>
- <li><a href="pikasle/PIkasle10.pdf#page=14">A. Holgado, N. Agirregoikoa, <em>Fantasiazko Eraikinak (II) (Euskera) [Edificios de fantasía (II)]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>10</b> (2014), 14-16.</a></li>
- <li><a href="pikasle/PIkasle10.pdf#page=19">M. Santos, <em>Henri Poincaré: Matemático y filósofo</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>10</b> (2014), 19-20.</a></li>
+ <li id="article-02-10"><a href="pikasle/PIkasle02.pdf#page=10">J. Tonelli Cueto, <em>Moléculas en el espejo ...o cómo la topología se manifiesta en la química</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>2</b> (2011), 10-13.</a></li>
+ <li id="article-03-13"><a href="pikasle/PIkasle03.pdf#page=13">I. Gurrutxaga, <em><span lang="eu">Urrezko Zenbakia</span> (Euskera) [El número de oro]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>3</b> (2012), 13-14.</a></li>
+ <li id="article-04-12"><a href="pikasle/PIkasle04.pdf#page=12">J. Lázaro, <em><span lang="eu">Maien matematika</span> (Euskera) [La matemática de los mayas]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>4</b> (2012), 12-14.</a></li>
+ <li id="article-05-17"><a href="pikasle/PIkasle05.pdf#page=17">I. Etxarri, A. Elorduizapatarietxe, <em><span lang="eu">Sudokua. Bideo-jokoak baino famatuagoa?</span> (Euskera) [El sudoku, ¿más famoso que los videojuegos?]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 17-18.</a></li>
+ <li id="article-06-16"><a href="pikasle/PIkasle06.pdf#page=16">I. Pérez, <em>Erdös y los inversos de los números primos</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 16-17.</a></li>
+ <li id="article-06-20"><a href="pikasle/PIkasle06.pdf#page=20">M. Santos, <em>Platonismo y matemáticas. Visión general, axiomas y objetos matemáticos</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 20-21.</a></li>
+ <li id="article-07-12"><a href="pikasle/PIkasle07.pdf#page=12">I. Pérez, <em>La catenaria y el coseno hiperbólico</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 12.</a></li>
+ <li id="article-07-13"><a href="pikasle/PIkasle07.pdf#page=13">A. Aresti, J. Escudero, <em><span lang="eu">abraMATabra</span> (Euskera)</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 13-14.</a></li>
+ <li id="article-07-18"><a href="pikasle/PIkasle07.pdf#page=18">J. Uria, <em><span lang="eu">Eboluzioa</span> (Euskera) [Evolución]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 18-19.</a></li>
+ <li id="article-08-21"><a href="pikasle/PIkasle08.pdf#page=21">J. Iturrizaga, S. de Casas, <em><span lang="eu">Matematika Zineman</span> (Euskera) [Matemática en el cine]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 21-23.</a></li>
+ <li id="article-09-11"><a href="pikasle/PIkasle09.pdf#page=11">V. Manero, <em>¿Cómo calcular la distancia a las estrellas? El paralaje</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>9</b> (2014), 11-12.</a></li>
+ <li id="article-09-13"><a href="pikasle/PIkasle09.pdf#page=13">A. Holgado, N. Agirregoikoa, <em><span lang="eu">Fantasiazko Eraikinak (I)</span> (Euskera) [Edificios de fantasía (I)]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>9</b> (2014), 13-15.</a></li>
+ <li id="article-10-14"><a href="pikasle/PIkasle10.pdf#page=14">A. Holgado, N. Agirregoikoa, <em><span lang="eu">Fantasiazko Eraikinak (II)</span> (Euskera) [Edificios de fantasía (II)]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>10</b> (2014), 14-16.</a></li>
+ <li id="article-10-19"><a href="pikasle/PIkasle10.pdf#page=19">M. Santos, <em>Henri Poincaré: Matemático y filósofo</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>10</b> (2014), 19-20.</a></li>
 </ul>
 
 <h3>5.- <em>Un paseo por la historia</em></h3>
@@ -570,16 +572,16 @@ En esta sección, a cargo principalmente de Irune Gurrutxaga y Aitziber Ibañez,
 </p>
 
 <ul style="list-style-type:none;">
- <li><a href="pikasle/PIkasle01.pdf#page=10">I. Gurrutxaga, A. Ibañez, <em>Maria Gaetana Agnesi</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>1</b> (2011), 10-11.</a></li>
- <li><a href="pikasle/PIkasle02.pdf#page=14">I. Gurrutxaga, A. Ibañez, <em>Cubos, gotas de cristal y un perro terrorífico</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>2</b> (2011), 14-15.</a></li>
- <li><a href="pikasle/PIkasle03.pdf#page=15">A. Ibañez, <em>Florence Nightingale</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>3</b> (2012), 15-16.</a></li>
- <li><a href="pikasle/PIkasle04.pdf#page=15">J. Tonelli Cueto, <em>Emmy Noether: La madre del álgebra abstracta</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>4</b> (2012), 15-16.</a></li>
- <li><a href="pikasle/PIkasle05.pdf#page=19">I. Gurrutxaga, <em>Paul Erdös ...el mago de Budapest</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 19-21.</a></li>
- <li><a href="pikasle/PIkasle06.pdf#page=18">A. Ibañez, <em>Los enigmas de Turing</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 18-19.</a></li>
- <li><a href="pikasle/PIkasle07.pdf#page=15">I. Gurrutxaga, <em>Srinivasa Ramanujan ...el genio de la intuición</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 15-17.</a></li>
- <li><a href="pikasle/PIkasle08.pdf#page=24">J. Tonelli Cueto, <em>William Thurston: El visionario de la tercera dimensión</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 24-27.</a></li>
- <li><a href="pikasle/PIkasle09.pdf#page=16">A. Ibañez, <em>Stefan Banach</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>9</b> (2014), 16-18.</a></li>
- <li><a href="pikasle/PIkasle10.pdf#page=17">A. Ibañez, <em>El Café Escocés</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>10</b> (2014), 17-18.</a></li>
+ <li id="article-01-10"><a href="pikasle/PIkasle01.pdf#page=10">I. Gurrutxaga, A. Ibañez, <em>Maria Gaetana Agnesi</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>1</b> (2011), 10-11.</a></li>
+ <li id="article-02-14"><a href="pikasle/PIkasle02.pdf#page=14">I. Gurrutxaga, A. Ibañez, <em>Cubos, gotas de cristal y un perro terrorífico</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>2</b> (2011), 14-15.</a></li>
+ <li id="article-03-15"><a href="pikasle/PIkasle03.pdf#page=15">A. Ibañez, <em>Florence Nightingale</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>3</b> (2012), 15-16.</a></li>
+ <li id="article-04-15"><a href="pikasle/PIkasle04.pdf#page=15">J. Tonelli Cueto, <em>Emmy Noether: La madre del álgebra abstracta</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>4</b> (2012), 15-16.</a></li>
+ <li id="article-05-19"><a href="pikasle/PIkasle05.pdf#page=19">I. Gurrutxaga, <em>Paul Erdös ...el mago de Budapest</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 19-21.</a></li>
+ <li id="article-06-18"><a href="pikasle/PIkasle06.pdf#page=18">A. Ibañez, <em>Los enigmas de Turing</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 18-19.</a></li>
+ <li id="article-07-15"><a href="pikasle/PIkasle07.pdf#page=15">I. Gurrutxaga, <em>Srinivasa Ramanujan ...el genio de la intuición</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 15-17.</a></li>
+ <li id="article-08-24"><a href="pikasle/PIkasle08.pdf#page=24">J. Tonelli Cueto, <em>William Thurston: El visionario de la tercera dimensión</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 24-27.</a></li>
+ <li id="article-09-16"><a href="pikasle/PIkasle09.pdf#page=16">A. Ibañez, <em>Stefan Banach</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>9</b> (2014), 16-18.</a></li>
+ <li id="article-10-17"><a href="pikasle/PIkasle10.pdf#page=17">A. Ibañez, <em>El Café Escocés</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>10</b> (2014), 17-18.</a></li>
 </ul>
 
 <h3>6.- <em>El concurso de Txomin</em></h3>
@@ -592,16 +594,16 @@ El concurso de Txomin era un concurso de problemas organizado por el matemático
 ================================================== -->
 
 </div><hr><div id="actividades">
-<h1>Actividades</h1>
+<h2 class="h1">Actividades</h2>
 
 <p style="text-align:justify;">
 Durante su existencia, <span class="pikasle-math">πkasle</span> organizó diversas actividades dirigidas tanto al alumnado de matemáticas como al público general.
 </p>
 
-<h4 id="infinitesimales"><em>I. Concurso de Relatos Infinitesimales / Eleberri Infinitesimalak I. Lehiaketa</em></h4>
+<h3 class="h4" id="infinitesimales"><em>I. Concurso de Relatos Infinitesimales / <span lang="eu">Eleberri Infinitesimalak I. Lehiaketa</span></em></h3>
 
 <p style="text-align:justify;">
-Este concurso literario consistía en escribir un relato de 37 palabras o menos y estaba abierto a cualquier persona residente en Euskadi. Hubo dos categorías: castellano y euskera. El jurado estuvo compuesto por Ricardo Grande, Marta Macho (presidenta), <a href="https://ekoizpen-zientifikoa.ehu.eus/investigadores/127053/detalle">María Merino</a> y Josué Tonelli Cueto. En castellano, el relato infinitesimal ganador fue &ldquo;Un...todo&rdquo; de <a href="https://es.linkedin.com/in/oihanerdiaz">Oihane Ruiz Díaz</a>, y, en euskera, fue &ldquo;Nire bektore zuzentzailea: zatoz.&rdquo; de Mari Joxe Azurtza Sorrondegi. Ambos relatos fueron publicados y pueden leerse en el <a href="pikasle/PIkasle03.pdf#page=12">Número 3 de la Revista <span class="pikasle-math">πkasle</span></a>.
+Este concurso literario consistía en escribir un relato de 37 palabras o menos y estaba abierto a cualquier persona residente en Euskadi. Hubo dos categorías: castellano y euskera. El jurado estuvo compuesto por Ricardo Grande, Marta Macho (presidenta), <a href="https://ekoizpen-zientifikoa.ehu.eus/investigadores/127053/detalle">María Merino</a> y Josué Tonelli Cueto. En castellano, el relato infinitesimal ganador fue &ldquo;Un...todo&rdquo; de <a href="https://es.linkedin.com/in/oihanerdiaz">Oihane Ruiz Díaz</a>, y, en euskera, fue &ldquo;<span lang="eu">Nire bektore zuzentzailea: zatoz.</span>&rdquo; de Mari Joxe Azurtza Sorrondegi. Ambos relatos fueron publicados y pueden leerse en el <a href="pikasle/PIkasle03.pdf#page=12">Número 3 de la Revista <span class="pikasle-math">πkasle</span></a>.
 </p>
 
 <div class="row" style="padding-bottom:2em;">
@@ -619,7 +621,7 @@ Este concurso literario consistía en escribir un relato de 37 palabras o menos 
 </p></div>
 </div>
 
-<h4 id="celebrationofmind"><em><span class="pikasle-math">π</span>kasle's Martin Gardner Celebration of Mind</em></h4>
+<h3 class="h4" id="celebrationofmind" lang="en"><em><span class="pikasle-math">π</span>kasle's Martin Gardner Celebration of Mind</em></h3>
 
 <p style="text-align:justify;">
 La <a href="https://www.gathering4gardner.org/celebration-of-mind/"><em>Martin Gardner Celebration of Mind</em></a> es un evento global anual, promovido por la <a href="https://www.gathering4gardner.org/">Fundación Gathering4Gardner</a>, en el que personas alrededor del mundo realizan actividades, generalmente abiertas al público, alrededor del cumpleaños de <a href="https://es.wikipedia.org/wiki/Martin_Gardner">Martin Gardner</a>, 21 de octubre, para celebrar la figura del divulgador de las matemáticas. Estas actividades se centran en explorar y disfrutar de puzles, juegos, magia y matemáticas.
@@ -749,7 +751,7 @@ Flexicubo expuesto en la Facultad de Ciencia y Tecnología de la UPV/EHU
 </p></div>
 </div>
 
-<h4 id="workshopmagic"><span class="pikasle-math">π</span>kasle's <em>Mathematics, Magic and Mystery</em> Workshop</h4>
+<h3 class="h4" id="workshopmagic" lang="en"><span class="pikasle-math">π</span>kasle's <em>Mathematics, Magic and Mystery</em> Workshop</h3>
 
 <p style="text-align:justify;">
 Cada mes de abril tiene lugar el <a href="https://ww2.amstat.org/mathstatmonth/"><em>Mathematics and Statistics Awareness Month</em></a> (Mes de Concienciación de las Matemáticas y la Estadística) promovido por las sociedades matemáticas americanas. Cada año se enfatiza un tema distinto y, en 2014, dicho tema fue <a href="https://ww2.amstat.org/mam/2014/"><em>Mathematics, Magic, and Mystery</em></a> (Matemáticas, Magia y Misterio). Aprovechando esta ocasión, <span class="pikasle-math">πkasle</span> decidió realizar un workshop sobre dicha temática en el que se enseñaran trucos de magia matemáticos.
@@ -782,7 +784,7 @@ logo del workshop<br/><small>(Diseño de Josué Tonelli Cueto)</small>
 ================================================== -->
 
 </div><hr><div id="recon">
-<h1>Premios</h1>
+<h2 class="h1">Premios</h2>
 
 <p style="text-align:justify;">
 La revista obtuvo dos premios en reconocimiento a sus logros:
@@ -816,7 +818,7 @@ Ricardo, Josué y Esther Domínguez,<br/>entonces decana de la ZTF-FCT,<br/>en l
 ================================================== -->
 
 </div><hr><div id="historia">
-<h1>Historia del primer año de <span class="pikasle-math">π</span>kasle</h1>
+<h2 class="h1">Historia del primer año de <span class="pikasle-math">π</span>kasle</h2>
 
 <p style="text-align:justify;">
 A lo largo del año académico 2010-11, la idea de una revista de divulgación matemática hecha por el alumnado de matemáticas de la Universidad del País Vasco (UPV/EHU) empezó a tomar forma en las conversaciones de la profesora Marta Macho y Josué Tonelli Cueto. Sin embargo, la idea no comenzó a materializarse hasta que en el verano de 2011 Josué llamó a Ricardo Grande para plantearle la idea. A partir de ahí, hubo una larga conversación vía correo electrónico entre Marta, Josué y Ricardo en la que la idea de la revista fue tomando forma hasta convertirse en un proyecto concreto y realizable.
@@ -853,7 +855,7 @@ De este modo, al llegar al final de su primer año, la revista <span class="pika
 ================================================== -->
 
 </div><hr><div id="misc">
-<h1>Miscelánea</h1>
+<h2 class="h1">Miscelánea</h2>
 
 <div class="row" style="padding-bottom:2em;">
 <div class="col-md-2">

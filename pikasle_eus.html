@@ -160,8 +160,8 @@
 
   <body data-spy="scroll" data-target="#navbarCV" data-offset="105">
 <div class="fixed-top" data-toggle="affix">
-   <nav class="navbar navbar-toggleable-md navbar-inverse navbar-custom" id="general">
-      <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Toggle navigation">
+   <nav class="navbar navbar-toggleable-md navbar-inverse navbar-custom" id="general" aria-label="Hizkuntzak">
+      <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Ireki edo itxi nabigazio-menua">
         <span class="navbar-toggler-icon"></span>
       </button>
       <a class="navbar-brand" href="#"><img src="pikasle/logopikaslesm.png" alt="πkasle – Itzuli orriaren hasierara"/></a>
@@ -173,19 +173,19 @@
 
         <ul class="navbar-nav r-auto">
 	<li class="nav-item">
-            <a class="nav-link" href="/">en</a>
+            <a class="nav-link" href="/" lang="en" hreflang="en" aria-label="English">en</a>
           </li>
 	<li class="nav-item active">
-            <a class="nav-link" href="pikasle_eus.html">eus</a>
+            <a class="nav-link" href="pikasle_eus.html" lang="eu" hreflang="eu" aria-label="Euskara" aria-current="page">eus</a>
           </li>
 	<li class="nav-item">
-            <a class="nav-link" href="pikasle_es.html">es</a>
+            <a class="nav-link" href="pikasle_es.html" lang="es" hreflang="es" aria-label="Español">es</a>
           </li>
         </ul>
       </div>
 
     </nav>
-   <nav id="navbarCV" class="navbar-toggleable-md navbar-inverse navbar-custom2">
+   <nav id="navbarCV" aria-label="Atalak" class="navbar-toggleable-md navbar-inverse navbar-custom2">
         <ul class="nav nav-pills">
 	         <li class="nav-item"><a class="nav-link active" href="#" style="background-color: #0071A9!important;color: white!important;">&emsp;</a></li>
            <li class="nav-item"><a class="nav-link" href="#descripcion">Deskribapena</a></li>
@@ -207,9 +207,11 @@
 
 <div class="jumbotron">
       <div class="container">
-        <center>
-        <h3>Revista</h3><img width=30% src="pikasle/logopikasle.png" alt="PIkasle-ren logoa"/><h3>Aldizkaria</h3>
-        </center>
+        <h1 class="magazine-title">
+          <span class="h3 d-block" lang="es">Revista</span>
+          <img style="width:30%;" src="pikasle/logopikasle.png" alt="πkasle"/>
+          <span class="h3 d-block" lang="eu">Aldizkaria</span>
+        </h1>
      </div>
 </div>
 
@@ -238,26 +240,26 @@ Sortu zen fakultatetik kanpo zabalkunde handia izan zuen aldizkariak. Erreferent
 <!-- Numeros
 ================================================== -->
 <hr><div id="numeros">
-<h1>Zenbakiak</h1>
+<h2 class="h1">Zenbakiak</h2>
 <p style="text-align:justify;">
 <span class="pikasle-math">πkasle</span>ren 10 zenbaki digitaletatik, lau 2011-12 ikasturtean argitaratu ziren, hiru 2012-13 ikasturtean eta hiru 2013-14 ikasturtean. Hiru zenbaki inprimatuetatik, bi 2012-13 ikasturtean argitaratu ziren eta bat 2013-14 ikasturtean.
 
 </p>
 
 <div class="row" style="padding-top:2em;">
-<div class="col-md-4" style="text-align:center;">
+<div id="issue-01" class="col-md-4" style="text-align:center;">
 <a href="pikasle/PIkasle01.pdf"><img style="width:90%;" src="pikasle/portada01red.jpg" alt="PIkasle-ren 1. zenbakiaren azala"/></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span>ren 1. Zenbakia<br/>2011ko Urria</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle01.pdf">&ensp;Zenbakiaren PDFa&ensp;</a>
 <a style="float:right;" href="pikasle/portada01.jpg">&ensp;Zenbakiaren azala&ensp;</a></span>
 </div>
-<div class="col-md-4" style="text-align:center;">
+<div id="issue-02" class="col-md-4" style="text-align:center;">
 <a href="pikasle/PIkasle02.pdf"><img style="width:90%;" src="pikasle/portada02red.jpg" alt="PIkasle-ren 2. zenbakiaren azala"/></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span>ren 2. Zenbakia<br/>2011ko Azaroa-Abendua</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle02.pdf">&ensp;Zenbakiaren PDFa&ensp;</a>
 <a style="float:right;" href="pikasle/portada02.jpg">&ensp;Zenbakiaren azala&ensp;</a></span>
 </div>
-<div class="col-md-4" style="text-align:center;">
+<div id="issue-03" class="col-md-4" style="text-align:center;">
 <a href="pikasle/PIkasle03.pdf"><img style="width:90%;" src="pikasle/portada03red.jpg" alt="PIkasle-ren 3. zenbakiaren azala"/></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span>ren 3. Zenbakia<br/>2012ko Urtarrila-Otsaila</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle03.pdf">&ensp;Zenbakiaren PDFa&ensp;</a>
@@ -267,19 +269,19 @@ Sortu zen fakultatetik kanpo zabalkunde handia izan zuen aldizkariak. Erreferent
 
 
 <div class="row" style="padding-top:3em;">
-<div class="col-md-4" style="text-align:center;">
+<div id="issue-04" class="col-md-4" style="text-align:center;">
 <a href="pikasle/PIkasle04.pdf"><img style="width:90%;" src="pikasle/portada04red.jpg" alt="PIkasle-ren 4. zenbakiaren azala"/></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span>ren 4. Zenbakia<br/>2012ko Martxoa-Apirila</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle04.pdf">&ensp;Zenbakiaren PDFa&ensp;</a>
 <a style="float:right;" href="pikasle/portada04.jpg">&ensp;Zenbakiaren azala&ensp;</a></span>
 </div>
-<div class="col-md-4" style="text-align:center;">
+<div id="issue-05" class="col-md-4" style="text-align:center;">
 <a href="pikasle/PIkasle05.pdf"><img style="width:90%;" src="pikasle/portada05red.jpg" alt="PIkasle-ren 5. zenbakiaren azala"/></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span>ren 5. Zenbakia<br/>2012ko Iraila-Urria</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle05.pdf">&ensp;Zenbakiaren PDFa&ensp;</a>
 <a style="float:right;" href="pikasle/portada05.jpg">&ensp;Zenbakiaren azala&ensp;</a></span>
 </div>
-<div class="col-md-4" style="text-align:center;">
+<div id="issue-06" class="col-md-4" style="text-align:center;">
 <a href="pikasle/PIkasle06.pdf"><img style="width:90%;" src="pikasle/portada06red.jpg" alt="PIkasle-ren 6. zenbakiaren azala"/></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span>ren 6. Zenbakia<br/>2012ko Azaroa-Abendua/2013ko Urtarrila</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle06.pdf">&ensp;Zenbakiaren PDFa&ensp;</a>
@@ -289,19 +291,19 @@ Sortu zen fakultatetik kanpo zabalkunde handia izan zuen aldizkariak. Erreferent
 
 
 <div class="row" style="padding-top:3em;">
-<div class="col-md-4" style="text-align:center;">
+<div id="issue-07" class="col-md-4" style="text-align:center;">
 <a href="pikasle/PIkasle07.pdf"><img style="width:90%;" src="pikasle/portada07red.jpg" alt="PIkasle-ren 7. zenbakiaren azala"/></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span>ren 7. Zenbakia<br/>2013ko Otsaila-Martxoa-Apirila-Maiatza</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle07.pdf">&ensp;Zenbakiaren PDFa&ensp;</a>
 <a style="float:right;" href="pikasle/portada07.jpg">&ensp;Zenbakiaren azala&ensp;</a></span>
 </div>
-<div class="col-md-4" style="text-align:center;">
+<div id="issue-08" class="col-md-4" style="text-align:center;">
 <a href="pikasle/PIkasle08.pdf"><img style="width:90%;" src="pikasle/portada08red.jpg" alt="PIkasle-ren 8. zenbakiaren azala"/></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span>ren 8. Zenbakia<br/>2013ko Iraila-Urria</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle08.pdf">&ensp;Zenbakiaren PDFa&ensp;</a>
 <a style="float:right;" href="pikasle/portada08.jpg">&ensp;Zenbakiaren azala&ensp;</a></span>
 </div>
-<div class="col-md-4" style="text-align:center;">
+<div id="issue-09" class="col-md-4" style="text-align:center;">
 <a href="pikasle/PIkasle09.pdf"><img style="width:90%;" src="pikasle/portada09red.jpg" alt="PIkasle-ren 9. zenbakiaren azala"/></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span>ren 9. Zenbakia<br/>2013ko Azaroa-Abendua/2014ko Urtarrila</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle09.pdf">&ensp;Zenbakiaren PDFa&ensp;</a>
@@ -312,7 +314,7 @@ Sortu zen fakultatetik kanpo zabalkunde handia izan zuen aldizkariak. Erreferent
 <div class="row" style="padding-top:3em;">
 <div class="col-md-4" style="text-align:center;">
 </div>
-<div class="col-md-4" style="text-align:center;">
+<div id="issue-10" class="col-md-4" style="text-align:center;">
 <a href="pikasle/PIkasle10.pdf"><img style="width:90%;" src="pikasle/portada10red.jpg" alt="PIkasle-ren 10. zenbakiaren azala"/></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span>ren 10. Zenbakia<br/>2014ko Urtarrila/2014ko Ekaina</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle10.pdf">&ensp;Zenbakiaren PDFa&ensp;</a>
@@ -326,7 +328,7 @@ Sortu zen fakultatetik kanpo zabalkunde handia izan zuen aldizkariak. Erreferent
 ================================================== -->
 
 </div><hr><div id="personas">
-<h1>Aldizkariaren taldea eta kolaboratzaileak</h1>
+<h2 class="h1">Aldizkariaren taldea eta kolaboratzaileak</h2>
 
 <p style="text-align:justify;">
 <span class="pikasle-math">πkasle</span> aldizkaria Batzorde Editorialak zuzentzen zuen, Aholkulari Batzordearen eta Laguntzaile Taldearen laguntza duelarik. Horrez gain, aldizkariak noizbehinkako kolaborazioak izan zituen.
@@ -343,7 +345,7 @@ Talde bakoitzeko kideak aipatzen dira, jarraian; honela ordenatuak: lehenik, ald
 <div class="row">
 <div class="col-md-6">
 
-<h4><em>Aldizkariko taldea</em></h4>
+<h3 class="h4"><em>Aldizkariko taldea</em></h3>
 
 <ul style="list-style-type:none;">
  <li>Maitane Amor (2011-14)</li>
@@ -367,7 +369,7 @@ Talde bakoitzeko kideak aipatzen dira, jarraian; honela ordenatuak: lehenik, ald
  <li><a href="https://es.linkedin.com/in/antonio-gallastegui-urruzola-582440a9">Antonio Gallastegui</a> (2013-14)</li>
 </ul>
 
-<h4><em>Batzorde Editoriala</em></h4>
+<h3 class="h4"><em>Batzorde Editoriala</em></h3>
 
 <ul style="list-style-type:none;">
  <li><a href="https://r-grande.github.io/">Ricardo Grande</a> (2011-14)</li>
@@ -376,7 +378,7 @@ Talde bakoitzeko kideak aipatzen dira, jarraian; honela ordenatuak: lehenik, ald
  <li><a href="https://le.ac.uk/people/manuel-santos-gutierrez">Manuel Santos</a> (2014)</li>
 </ul>
 
-<h4><em>Aholkulari Batzordea</em></h4>
+<h3 class="h4"><em>Aholkulari Batzordea</em></h3>
 
 <ul style="list-style-type:none;">
  <li><a href="https://www.ehu.eus/~mtwmastm/">Marta Macho-Stadler</a> (2011-14)</li>
@@ -387,7 +389,7 @@ Talde bakoitzeko kideak aipatzen dira, jarraian; honela ordenatuak: lehenik, ald
 </div>
 <div class="col-md-6">
 
-<h4><em>Noizbehinkako kolaboratzaileak</em></h4>
+<h3 class="h4"><em>Noizbehinkako kolaboratzaileak</em></h3>
 
 <ul style="list-style-type:none;">
  <li><a href="https://www.ikerbasque.net/eu/luca-fanelli">Luca Fanelli</a> (2011)</li>
@@ -413,14 +415,14 @@ Talde bakoitzeko kideak aipatzen dira, jarraian; honela ordenatuak: lehenik, ald
  <li>Amaiur Holgado (2014)</li>
 </ul>
 
-<h4><em>Web-orriaren mantentze-lana</em></h4>
+<h3 class="h4"><em>Web-orriaren mantentze-lana</em></h3>
 
 <ul style="list-style-type:none;">
  <li>Maitane Amor (2011-14)</li>
  <li>Álex Olleta (2011-12)</li>
 </ul>
 
-<h4><em>Azalen diseinua</em></h4>
+<h3 class="h4"><em>Azalen diseinua</em></h3>
 
 <ul style="list-style-type:none;">
  <li><a href="https://tonellicueto.xyz">Josué Tonelli Cueto</a> (1.-9. zenbakiak)</li>
@@ -462,7 +464,7 @@ Talde bakoitzeko kideak aipatzen dira, jarraian; honela ordenatuak: lehenik, ald
 ================================================== -->
 
 </div><hr><div id="listaarticulos">
-<h1>Artikuluak</h1>
+<h2 class="h1">Artikuluak</h2>
 
 <p style="text-align:justify;">
 Artikuluak zazpi ataletan banatzen ziren. Jarraian, atalak deskribatzen dira, ohiko arduradunak adierazita, eta atal bakoitzean argitaratutako artikuluen aipamenen zerrenda ematen da.
@@ -474,26 +476,26 @@ Atal honetako artikulu gehienak bitxikeriei, ekitaldiei eta gertaerei buruz mate
 </p>
 
 <ul style="list-style-type:none;">
- <li><a href="pikasle/PIkasle01.pdf#page=4">M. Macho-Stadler, <em>Amazings Bilbao 2011 (Gaztelaniaz) [Amazings Bilbao 2011]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>1</b> (2011), 4-5.</a></li>
- <li><a href="pikasle/PIkasle01.pdf#page=6">L. Fanelli, <em>Jóvenes matemáticos a orillas del río Duero (Gaztelaniaz) [Duero ibaiaren ertzean gazte matematikoak]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>1</b> (2011), 6.</a></li>
- <li><a href="pikasle/PIkasle02.pdf#page=4">I. Llana, R. Grande, <em>Clausura de la exposición &ldquo;Con A de Astrónomas&rdquo; (Gaztelaniaz) [&ldquo;Astronomia Emakume&rdquo; erakusketaren amaiera]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>2</b> (2011), 4-5.</a></li>
- <li><a href="pikasle/PIkasle03.pdf#page=4">I. Llana, R. Grande, <em>Conferencia de Alfio Quarteroni (Gaztelaniaz) [Alfio Quarteroni-ren hitzaldia]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>3</b> (2012), 4.</a></li>
- <li><a href="pikasle/PIkasle03.pdf#page=5">I. Gurrutxaga, <em>El Centenario de la RSME y el reconocimiento social de la ciencia matemática (Gaztelaniaz) [RSMEren mendeurrena eta zientzia matematikoaren aintzatespen soziala]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>3</b> (2012), 5-6.</a></li>
- <li><a href="pikasle/PIkasle03.pdf#page=7">L. Martínez, <em>Hágalo usted mismo: Un enfoque (quasi) autodidacta para aprender teoría de grafos (Gaztelaniaz) [Egizu zeuk: grafoen teoria ikasteko ikuspegi (ia) autodidakta bat ]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>3</b> (2012), 7-9.</a></li>
- <li><a href="pikasle/PIkasle04.pdf#page=5">J. Tonelli Cueto, <em>Gowers se rebela (Gaztelaniaz) [Gowers gainezka]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>4</b> (2012), 5.</a></li>
- <li><a href="pikasle/PIkasle05.pdf#page=5">A. Ibañez, <em>Física en el juzgado (Gaztelaniaz) [Fisika epaitegian]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 5.</a></li>
- <li><a href="pikasle/PIkasle05.pdf#page=6">A. Aresti, J. Tonelli Cueto, <em>XIII Encuentro Nacional de Estudiantes de Matemáticas (Gaztelaniaz) [XIII. Matematika Ikasleen Topaketa Nazionala]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 6-8.</a></li>
- <li><a href="pikasle/PIkasle05.pdf#page=9">J.A. Bárcena, <em>Amazings Bilbao 2012, so amazing (Euskaraz)</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 9-10.</a></li>
- <li><a href="pikasle/PIkasle06.pdf#page=5">J. Madnick, <em>¿Son las matemáticas un arte? (Gaztelaniaz eta ingelesez) [Matematika arte bat al da?]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 5.</a></li>
- <li><a href="pikasle/PIkasle06.pdf#page=6">A. Ibañez, <em>Vodka marca Mendeleiev (Gaztelaniaz) [Mendeleiev markako vodka]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 6.</a></li>
- <li><a href="pikasle/PIkasle07.pdf#page=6">J.A. Bárcena, <em>Cursos on-line para estudiantes (Gaztelaniaz) [On-line ikastaroak ikasleentzat]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 6.</a></li>
- <li><a href="pikasle/PIkasle08.pdf#page=7">J. Tonelli Cueto, <em><span class="pikasle-math">π</span>kasle's Martin Gardner Celebration of Mind (Gaztelaniaz) [<span class="pikasle-math">π</span>kasle's Martin Gardner Celebration of Mind]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 7-9.</a></li>
- <li><a href="pikasle/PIkasle08.pdf#page=10">A. Gallastegui, <em>Estatistikako Jardunaldi Bat</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 10.</a></li>
- <li><a href="pikasle/PIkasle08.pdf#page=11">A. Gallastegui, <em>Una Jornada de Estadística (Gaztelaniaz) [Estatistikako Jardunaldi Bat]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 11.</a></li>
- <li><a href="pikasle/PIkasle08.pdf#page=12">J.A. Bárcena, <em>La MM-ISSS, una experiencia inolvidable (Gaztelaniaz) [MM-ISSS, esperientzia ahaztezin bat]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 12.</a></li>
- <li><a href="pikasle/PIkasle08.pdf#page=13">R. Grande, <em>Matemáticas en Aotearoa (Gaztelaniaz) [Matematika Aotearoan]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 13-15.</a></li>
- <li><a href="pikasle/PIkasle09.pdf#page=5">A. Gallastegui, <em>#Kultura Zientifikoa 1. Jaialdia</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>9</b> (2014), 5.</a></li>
- <li><a href="pikasle/PIkasle10.pdf#page=6">I. Llana, <em>The Imitation Game (Gaztelaniaz) [The Imitation Game]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>10</b> (2014), 6.</a></li>
+ <li id="article-01-04"><a href="pikasle/PIkasle01.pdf#page=4">M. Macho-Stadler, <em><span lang="es">Amazings Bilbao 2011</span> (Gaztelaniaz) [Amazings Bilbao 2011]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>1</b> (2011), 4-5.</a></li>
+ <li id="article-01-06"><a href="pikasle/PIkasle01.pdf#page=6">L. Fanelli, <em><span lang="es">Jóvenes matemáticos a orillas del río Duero</span> (Gaztelaniaz) [Duero ibaiaren ertzean gazte matematikoak]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>1</b> (2011), 6.</a></li>
+ <li id="article-02-04"><a href="pikasle/PIkasle02.pdf#page=4">I. Llana, R. Grande, <em><span lang="es">Clausura de la exposición &ldquo;Con A de Astrónomas&rdquo;</span> (Gaztelaniaz) [&ldquo;Astronomia Emakume&rdquo; erakusketaren amaiera]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>2</b> (2011), 4-5.</a></li>
+ <li id="article-03-04"><a href="pikasle/PIkasle03.pdf#page=4">I. Llana, R. Grande, <em><span lang="es">Conferencia de Alfio Quarteroni</span> (Gaztelaniaz) [Alfio Quarteroni-ren hitzaldia]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>3</b> (2012), 4.</a></li>
+ <li id="article-03-05"><a href="pikasle/PIkasle03.pdf#page=5">I. Gurrutxaga, <em><span lang="es">El Centenario de la RSME y el reconocimiento social de la ciencia matemática</span> (Gaztelaniaz) [RSMEren mendeurrena eta zientzia matematikoaren aintzatespen soziala]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>3</b> (2012), 5-6.</a></li>
+ <li id="article-03-07"><a href="pikasle/PIkasle03.pdf#page=7">L. Martínez, <em><span lang="es">Hágalo usted mismo: Un enfoque (quasi) autodidacta para aprender teoría de grafos</span> (Gaztelaniaz) [Egizu zeuk: grafoen teoria ikasteko ikuspegi (ia) autodidakta bat ]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>3</b> (2012), 7-9.</a></li>
+ <li id="article-04-05"><a href="pikasle/PIkasle04.pdf#page=5">J. Tonelli Cueto, <em><span lang="es">Gowers se rebela</span> (Gaztelaniaz) [Gowers gainezka]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>4</b> (2012), 5.</a></li>
+ <li id="article-05-05"><a href="pikasle/PIkasle05.pdf#page=5">A. Ibañez, <em><span lang="es">Física en el juzgado</span> (Gaztelaniaz) [Fisika epaitegian]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 5.</a></li>
+ <li id="article-05-06"><a href="pikasle/PIkasle05.pdf#page=6">A. Aresti, J. Tonelli Cueto, <em><span lang="es">XIII Encuentro Nacional de Estudiantes de Matemáticas</span> (Gaztelaniaz) [XIII. Matematika Ikasleen Topaketa Nazionala]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 6-8.</a></li>
+ <li id="article-05-09"><a href="pikasle/PIkasle05.pdf#page=9">J.A. Bárcena, <em><span lang="en">Amazings Bilbao 2012, so amazing</span> (Euskaraz)</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 9-10.</a></li>
+ <li id="article-06-05"><a href="pikasle/PIkasle06.pdf#page=5">J. Madnick, <em><span lang="es">¿Son las matemáticas un arte?</span> (Gaztelaniaz eta ingelesez) [Matematika arte bat al da?]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 5.</a></li>
+ <li id="article-06-06"><a href="pikasle/PIkasle06.pdf#page=6">A. Ibañez, <em><span lang="es">Vodka marca Mendeleiev</span> (Gaztelaniaz) [Mendeleiev markako vodka]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 6.</a></li>
+ <li id="article-07-06"><a href="pikasle/PIkasle07.pdf#page=6">J.A. Bárcena, <em><span lang="es">Cursos on-line para estudiantes</span> (Gaztelaniaz) [On-line ikastaroak ikasleentzat]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 6.</a></li>
+ <li id="article-08-07"><a href="pikasle/PIkasle08.pdf#page=7">J. Tonelli Cueto, <em><span lang="en"><span class="pikasle-math">π</span>kasle's Martin Gardner Celebration of Mind</span> (Gaztelaniaz) [<span lang="en"><span class="pikasle-math">π</span>kasle's Martin Gardner Celebration of Mind</span>]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 7-9.</a></li>
+ <li id="article-08-10"><a href="pikasle/PIkasle08.pdf#page=10">A. Gallastegui, <em>Estatistikako Jardunaldi Bat</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 10.</a></li>
+ <li id="article-08-11"><a href="pikasle/PIkasle08.pdf#page=11">A. Gallastegui, <em><span lang="es">Una Jornada de Estadística</span> (Gaztelaniaz) [Estatistikako Jardunaldi Bat]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 11.</a></li>
+ <li id="article-08-12"><a href="pikasle/PIkasle08.pdf#page=12">J.A. Bárcena, <em><span lang="es">La MM-ISSS, una experiencia inolvidable</span> (Gaztelaniaz) [MM-ISSS, esperientzia ahaztezin bat]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 12.</a></li>
+ <li id="article-08-13"><a href="pikasle/PIkasle08.pdf#page=13">R. Grande, <em><span lang="es">Matemáticas en Aotearoa</span> (Gaztelaniaz) [Matematika Aotearoan]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 13-15.</a></li>
+ <li id="article-09-05"><a href="pikasle/PIkasle09.pdf#page=5">A. Gallastegui, <em>#Kultura Zientifikoa 1. Jaialdia</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>9</b> (2014), 5.</a></li>
+ <li id="article-10-06"><a href="pikasle/PIkasle10.pdf#page=6">I. Llana, <em><span lang="en">The Imitation Game</span> (Gaztelaniaz) [<span lang="en">The Imitation Game</span>]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>10</b> (2014), 6.</a></li>
 </ul>
 
 <h3>1.- <em>Ikasketak amaitzean, zer?</em></h3>
@@ -503,14 +505,14 @@ Atal honetan, tituluak adierazten duen bezala, matematikako graduatuentzako zenb
 </p>
 
 <ul style="list-style-type:none;">
- <li><a href="pikasle/PIkasle02.pdf#page=6">V. Manero, <em>Al acabar la carrera, ¿qué? &ndash; Máster de Iniciación a la Investigación en Matemáticas en matg5 (Gaztelaniaz) [Ikasketak amaitzean, zer? &ndash; Matematika Ikerketaren Hastapenak Masterra matg5-an]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>2</b> (2011), 6-7.</a></li>
- <li><a href="pikasle/PIkasle03.pdf#page=10">I. Barrio, J. Álvarez-Aramberri, <em>Al acabar la carrera, ¿qué? &ndash; Máster de Modelización Matemática, Estadística y Computación (Gaztelaniaz) [Ikasketak amaitzean, zer? &ndash; Modelizazioa eta Ikerkuntza Matematikoa, Estatistika eta Konputazioa Masterra]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>3</b> (2012), 10-11.</a></li>
- <li><a href="pikasle/PIkasle04.pdf#page=6">V. Manero, M. Mateos, <em>Al acabar la carrera, ¿qué? &ndash; Entrevista con Maider Mateos del Pino (Gaztelaniaz) [Ikasketak amaitzean, zer? &ndash; Maider Mateos del Pino-rekiko elkarrizketa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>4</b> (2012), 6-7.</a></li>
- <li><a href="pikasle/PIkasle06.pdf#page=8">M. Morales, V. Manero, <em>Al acabar la carrera, ¿qué? &ndash; Entrevista a Mario Morales (Gaztelaniaz) [Ikasketak amaitzean, zer? &ndash; Mario Morales-ekiko elkarrizketa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 8-9.</a></li>
- <li><a href="pikasle/PIkasle07.pdf#page=8">D. Girela, <em>Al acabar la carrera, ¿qué? [&ndash; Máster en Modelización para la Ciencia y la Ingeniería de la Universitat Autònoma de Barcelona] (Gaztelaniaz) [Ikasketak amaitzean, zer? [&ndash; Universitat Autònoma de Barcelona-ren Zientzia eta Ingeniaritzarako Modelizazioko Masterra]]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 8-9.</a></li>
- <li><a href="pikasle/PIkasle08.pdf#page=17">F.W. Chaves Silva, V. Manero, <em>Al acabar la carrera, ¿qué? &ndash; Entrevista con Felipe W. Chaves Silva (Gaztelaniaz) [Ikasketak amaitzean, zer? &ndash; Felipe W. Chaves Silva-rekiko elkarrizketa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 17-18.</a></li>
- <li><a href="pikasle/PIkasle09.pdf#page=6">J. Doncel, <em>Al acabar la carrera, ¿qué? [&ndash; Redes de Telecomunicaciones] (Gaztelaniaz) [Ikasketak amaitzean, zer? [&ndash; Telekomunikazio-sareak]]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>9</b> (2014), 6-7.</a></li>
- <li><a href="pikasle/PIkasle10.pdf#page=7">S. Carreño, V. Manero, <em>Al acabar la carrera, ¿qué? &ndash; Entrevista a Sheila Carreño (Gaztelaniaz) [Ikasketak amaitzean, zer? &ndash; Sheila Carreño-rekiko elkarrizketa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>10</b> (2014), 7-8.</a></li>
+ <li id="article-02-06"><a href="pikasle/PIkasle02.pdf#page=6">V. Manero, <em><span lang="es">Al acabar la carrera, ¿qué? &ndash; Máster de Iniciación a la Investigación en Matemáticas en matg5</span> (Gaztelaniaz) [Ikasketak amaitzean, zer? &ndash; Matematika Ikerketaren Hastapenak Masterra matg5-an]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>2</b> (2011), 6-7.</a></li>
+ <li id="article-03-10"><a href="pikasle/PIkasle03.pdf#page=10">I. Barrio, J. Álvarez-Aramberri, <em><span lang="es">Al acabar la carrera, ¿qué? &ndash; Máster de Modelización Matemática, Estadística y Computación</span> (Gaztelaniaz) [Ikasketak amaitzean, zer? &ndash; Modelizazioa eta Ikerkuntza Matematikoa, Estatistika eta Konputazioa Masterra]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>3</b> (2012), 10-11.</a></li>
+ <li id="article-04-06"><a href="pikasle/PIkasle04.pdf#page=6">V. Manero, M. Mateos, <em><span lang="es">Al acabar la carrera, ¿qué? &ndash; Entrevista con Maider Mateos del Pino</span> (Gaztelaniaz) [Ikasketak amaitzean, zer? &ndash; Maider Mateos del Pino-rekiko elkarrizketa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>4</b> (2012), 6-7.</a></li>
+ <li id="article-06-08"><a href="pikasle/PIkasle06.pdf#page=8">M. Morales, V. Manero, <em><span lang="es">Al acabar la carrera, ¿qué? &ndash; Entrevista a Mario Morales</span> (Gaztelaniaz) [Ikasketak amaitzean, zer? &ndash; Mario Morales-ekiko elkarrizketa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 8-9.</a></li>
+ <li id="article-07-08"><a href="pikasle/PIkasle07.pdf#page=8">D. Girela, <em><span lang="es">Al acabar la carrera, ¿qué? [&ndash; Máster en Modelización para la Ciencia y la Ingeniería de la Universitat Autònoma de Barcelona]</span> (Gaztelaniaz) [Ikasketak amaitzean, zer? [&ndash; Universitat Autònoma de Barcelona-ren Zientzia eta Ingeniaritzarako Modelizazioko Masterra]]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 8-9.</a></li>
+ <li id="article-08-17"><a href="pikasle/PIkasle08.pdf#page=17">F.W. Chaves Silva, V. Manero, <em><span lang="es">Al acabar la carrera, ¿qué? &ndash; Entrevista con Felipe W. Chaves Silva</span> (Gaztelaniaz) [Ikasketak amaitzean, zer? &ndash; Felipe W. Chaves Silva-rekiko elkarrizketa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 17-18.</a></li>
+ <li id="article-09-06"><a href="pikasle/PIkasle09.pdf#page=6">J. Doncel, <em><span lang="es">Al acabar la carrera, ¿qué? [&ndash; Redes de Telecomunicaciones]</span> (Gaztelaniaz) [Ikasketak amaitzean, zer? [&ndash; Telekomunikazio-sareak]]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>9</b> (2014), 6-7.</a></li>
+ <li id="article-10-07"><a href="pikasle/PIkasle10.pdf#page=7">S. Carreño, V. Manero, <em><span lang="es">Al acabar la carrera, ¿qué? &ndash; Entrevista a Sheila Carreño</span> (Gaztelaniaz) [Ikasketak amaitzean, zer? &ndash; Sheila Carreño-rekiko elkarrizketa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>10</b> (2014), 7-8.</a></li>
 </ul>
 
 <h3>2.- <em>Berri laburrak</em></h3>
@@ -519,10 +521,10 @@ Atal honetan, nornahik bere aukerako liburu baten aipamena egin zezakeen. Aldizk
 </p>
 
 <ul style="list-style-type:none;">
- <li><a href="pikasle/PIkasle05.pdf#page=11">I. Llana, <em>Reseña: La rebelión de los números (Gaztelaniaz) [Berri laburra: Zenbakien matxinada]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 11.</a></li>
- <li><a href="pikasle/PIkasle06.pdf#page=7">J. Tonelli Cueto, <em>Reseña: ¿Qué es la geometría no-euclídea? (Gaztelaniaz) [Berri laburra: Zer da geometria ez-euklidea?]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 7.</a></li>
- <li><a href="pikasle/PIkasle07.pdf#page=7">M. Santos, <em>Reseña: Ciencia e Hipótesis (Gaztelaniaz) [Berri laburra: Zientzia eta hipotesia]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 7.</a></li>
- <li><a href="pikasle/PIkasle08.pdf#page=16">M. Macho-Stadler, <em>Reseña: Mati y sus mateaventuras: Hasta el infinito y más allá (Gaztelaniaz) [Berri laburra: Mati eta bere mateabenturak: infinitura arte eta haratago]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 16.</a></li>
+ <li id="article-05-11"><a href="pikasle/PIkasle05.pdf#page=11">I. Llana, <em><span lang="es">Reseña: La rebelión de los números</span> (Gaztelaniaz) [Berri laburra: Zenbakien matxinada]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 11.</a></li>
+ <li id="article-06-07"><a href="pikasle/PIkasle06.pdf#page=7">J. Tonelli Cueto, <em><span lang="es">Reseña: ¿Qué es la geometría no-euclídea?</span> (Gaztelaniaz) [Berri laburra: Zer da geometria ez-euklidea?]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 7.</a></li>
+ <li id="article-07-07"><a href="pikasle/PIkasle07.pdf#page=7">M. Santos, <em><span lang="es">Reseña: Ciencia e Hipótesis</span> (Gaztelaniaz) [Berri laburra: Zientzia eta hipotesia]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 7.</a></li>
+ <li id="article-08-16"><a href="pikasle/PIkasle08.pdf#page=16">M. Macho-Stadler, <em><span lang="es">Reseña: Mati y sus mateaventuras: Hasta el infinito y más allá</span> (Gaztelaniaz) [Berri laburra: Mati eta bere mateabenturak: infinitura arte eta haratago]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 16.</a></li>
 </ul>
 
 
@@ -532,16 +534,16 @@ Izenak adierazten duen bezala, atal honetan, elkarrizketak egin zitzaizkien mate
 </p>
 
 <ul style="list-style-type:none;">
- <li><a href="pikasle/PIkasle01.pdf#page=7">R. Grande, J. Tonelli Cueto, <em>Entrevista a Raúl Ibáñez (Gaztelaniaz) [Raúl Ibáñez-ekiko elkarrizketa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>1</b> (2011), 7-9.</a></li>
- <li><a href="pikasle/PIkasle02.pdf#page=8">A. Gil, I. Leunda, <em>Entrevista a Irati Murua (Euskaraz) [Irati Murua-rekiko elkarrizketa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>2</b> (2011), 8-9.</a></li>
- <li><a href="pikasle/PIkasle04.pdf#page=8">J. Tonelli Cueto, <em>Charla con los organizadores del Año de Galois (Gaztelaniaz) [Hitzaldia Galoiseko Urteko antolatzaileekin]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>4</b> (2012), 8-11.</a></li>
- <li><a href="pikasle/PIkasle05.pdf#page=12">J. Tonelli Cueto, R. Grande, <em>Entrevista a Carlos Beltrán y Luis Miguel Pardo (Gaztelaniaz) [Carlos Beltrán-ekiko eta Luis Miguel Pardo-rekiko elkarrizketa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 12-16.</a></li>
- <li><a href="pikasle/PIkasle06.pdf#page=10">R. Grande, J. Tonelli Cueto, <em>Interview with David Cox (Ingelesez) [David Cox-ekiko elkarrizketa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 10-12.</a></li>
- <li><a href="pikasle/PIkasle06.pdf#page=13">R. Grande, J. Tonelli Cueto, I. Llana (itzulpena), <em>David Cox-ekiko elkarrizketa</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 13-15.</a></li>
- <li><a href="pikasle/PIkasle07.pdf#page=10">J. Tonelli Cueto, R. Grande, <em>Interview with Christiane Rousseau (Ingelesez) [Christiane Rousseau-rekiko elkarrizketa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 10-11.</a></li>
- <li><a href="pikasle/PIkasle08.pdf#page=19">J. Tonelli Cueto, <em>Entrevista a Manuel de León (Gaztelaniaz) [Manuel de León-ekiko elkarrizketa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 19-20.</a></li>
- <li><a href="pikasle/PIkasle09.pdf#page=8">R. Grande, J. Tonelli Cueto, <em>Interview with Peter Neumann (Ingelesez) [Peter Neumann-ekiko elkarrizketa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>9</b> (2014), 8-10.</a></li>
- <li><a href="pikasle/PIkasle10.pdf#page=9">J. Tonelli Cueto, R. Grande, <em>Interview with Ronald de Vore (Ingelesez) [Ronald de Vore-rekiko elkarrizketa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>10</b> (2014), 9-13.</a></li>
+ <li id="article-01-07"><a href="pikasle/PIkasle01.pdf#page=7">R. Grande, J. Tonelli Cueto, <em><span lang="es">Entrevista a Raúl Ibáñez</span> (Gaztelaniaz) [Raúl Ibáñez-ekiko elkarrizketa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>1</b> (2011), 7-9.</a></li>
+ <li id="article-02-08"><a href="pikasle/PIkasle02.pdf#page=8">A. Gil, I. Leunda, <em><span lang="es">Entrevista a Irati Murua</span> (Euskaraz) [Irati Murua-rekiko elkarrizketa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>2</b> (2011), 8-9.</a></li>
+ <li id="article-04-08"><a href="pikasle/PIkasle04.pdf#page=8">J. Tonelli Cueto, <em><span lang="es">Charla con los organizadores del Año de Galois</span> (Gaztelaniaz) [Hitzaldia Galoiseko Urteko antolatzaileekin]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>4</b> (2012), 8-11.</a></li>
+ <li id="article-05-12"><a href="pikasle/PIkasle05.pdf#page=12">J. Tonelli Cueto, R. Grande, <em><span lang="es">Entrevista a Carlos Beltrán y Luis Miguel Pardo</span> (Gaztelaniaz) [Carlos Beltrán-ekiko eta Luis Miguel Pardo-rekiko elkarrizketa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 12-16.</a></li>
+ <li id="article-06-10"><a href="pikasle/PIkasle06.pdf#page=10">R. Grande, J. Tonelli Cueto, <em><span lang="en">Interview with David Cox</span> (Ingelesez) [David Cox-ekiko elkarrizketa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 10-12.</a></li>
+ <li id="article-06-13"><a href="pikasle/PIkasle06.pdf#page=13">R. Grande, J. Tonelli Cueto, I. Llana (itzulpena), <em>David Cox-ekiko elkarrizketa</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 13-15.</a></li>
+ <li id="article-07-10"><a href="pikasle/PIkasle07.pdf#page=10">J. Tonelli Cueto, R. Grande, <em><span lang="en">Interview with Christiane Rousseau</span> (Ingelesez) [Christiane Rousseau-rekiko elkarrizketa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 10-11.</a></li>
+ <li id="article-08-19"><a href="pikasle/PIkasle08.pdf#page=19">J. Tonelli Cueto, <em><span lang="es">Entrevista a Manuel de León</span> (Gaztelaniaz) [Manuel de León-ekiko elkarrizketa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 19-20.</a></li>
+ <li id="article-09-08"><a href="pikasle/PIkasle09.pdf#page=8">R. Grande, J. Tonelli Cueto, <em><span lang="en">Interview with Peter Neumann</span> (Ingelesez) [Peter Neumann-ekiko elkarrizketa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>9</b> (2014), 8-10.</a></li>
+ <li id="article-10-09"><a href="pikasle/PIkasle10.pdf#page=9">J. Tonelli Cueto, R. Grande, <em><span lang="en">Interview with Ronald de Vore</span> (Ingelesez) [Ronald de Vore-rekiko elkarrizketa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>10</b> (2014), 9-13.</a></li>
 </ul>
 
 <h3>4.- <em>Matematikak</em> atala eta haren mutazioak</h3>
@@ -551,20 +553,20 @@ Atal honetan, eta haren aldaeretan, matematika bera zen hizpide, edota matematik
 </p>
 
 <ul style="list-style-type:none;">
- <li><a href="pikasle/PIkasle02.pdf#page=10">J. Tonelli Cueto, <em>Moléculas en el espejo ...o cómo la topología se manifiesta en la química (Gaztelaniaz) [Molekulak ispiluan... edo topologia kimikan nola agertzen den]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>2</b> (2011), 10-13.</a></li>
- <li><a href="pikasle/PIkasle03.pdf#page=13">I. Gurrutxaga, <em>Urrezko Zenbakia</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>3</b> (2012), 13-14.</a></li>
- <li><a href="pikasle/PIkasle04.pdf#page=12">J. Lázaro, <em>Maien matematika</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>4</b> (2012), 12-14.</a></li>
- <li><a href="pikasle/PIkasle05.pdf#page=17">I. Etxarri, A. Elorduizapatarietxe, <em>Sudokua. Bideo-jokoak baino famatuagoa?</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 17-18.</a></li>
- <li><a href="pikasle/PIkasle06.pdf#page=16">I. Pérez, <em>Erdös y los inversos de los números primos (Gaztelaniaz) [Erdős eta zenbaki lehenen alderantzizkoak]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 16-17.</a></li>
- <li><a href="pikasle/PIkasle06.pdf#page=20">M. Santos, <em>Platonismo y matemáticas. Visión general, axiomas y objetos matemáticos (Gaztelaniaz) [Platonismoa eta matematika. Ikuspegi orokorra, axiomak eta objektu matematikoak]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 20-21.</a></li>
- <li><a href="pikasle/PIkasle07.pdf#page=12">I. Pérez, <em>La catenaria y el coseno hiperbólico (Gaztelaniaz) [Katenaria eta kosinu hiperbolikoa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 12.</a></li>
- <li><a href="pikasle/PIkasle07.pdf#page=13">A. Aresti, J. Escudero, <em>abraMATabra</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 13-14.</a></li>
- <li><a href="pikasle/PIkasle07.pdf#page=18">J. Uria, <em>Eboluzioa</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 18-19.</a></li>
- <li><a href="pikasle/PIkasle08.pdf#page=21">J. Iturrizaga, S. de Casas, <em>Matematika Zineman</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 21-23.</a></li>
- <li><a href="pikasle/PIkasle09.pdf#page=11">V. Manero, <em>¿Cómo calcular la distancia a las estrellas? El paralaje (Gaztelaniaz) [Nola kalkulatu izarretara dagoen distantzia? Paralajea]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>9</b> (2014), 11-12.</a></li>
- <li><a href="pikasle/PIkasle09.pdf#page=13">A. Holgado, N. Agirregoikoa, <em>Fantasiazko Eraikinak (I)</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>9</b> (2014), 13-15.</a></li>
- <li><a href="pikasle/PIkasle10.pdf#page=14">A. Holgado, N. Agirregoikoa, <em>Fantasiazko Eraikinak (II)</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>10</b> (2014), 14-16.</a></li>
- <li><a href="pikasle/PIkasle10.pdf#page=19">M. Santos, <em>Henri Poincaré: Matemático y filósofo (Gaztelaniaz) [Henri Poincaré: Matematikaria eta filosofoa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>10</b> (2014), 19-20.</a></li>
+ <li id="article-02-10"><a href="pikasle/PIkasle02.pdf#page=10">J. Tonelli Cueto, <em><span lang="es">Moléculas en el espejo ...o cómo la topología se manifiesta en la química</span> (Gaztelaniaz) [Molekulak ispiluan... edo topologia kimikan nola agertzen den]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>2</b> (2011), 10-13.</a></li>
+ <li id="article-03-13"><a href="pikasle/PIkasle03.pdf#page=13">I. Gurrutxaga, <em>Urrezko Zenbakia</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>3</b> (2012), 13-14.</a></li>
+ <li id="article-04-12"><a href="pikasle/PIkasle04.pdf#page=12">J. Lázaro, <em>Maien matematika</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>4</b> (2012), 12-14.</a></li>
+ <li id="article-05-17"><a href="pikasle/PIkasle05.pdf#page=17">I. Etxarri, A. Elorduizapatarietxe, <em>Sudokua. Bideo-jokoak baino famatuagoa?</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 17-18.</a></li>
+ <li id="article-06-16"><a href="pikasle/PIkasle06.pdf#page=16">I. Pérez, <em><span lang="es">Erdös y los inversos de los números primos</span> (Gaztelaniaz) [Erdős eta zenbaki lehenen alderantzizkoak]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 16-17.</a></li>
+ <li id="article-06-20"><a href="pikasle/PIkasle06.pdf#page=20">M. Santos, <em><span lang="es">Platonismo y matemáticas. Visión general, axiomas y objetos matemáticos</span> (Gaztelaniaz) [Platonismoa eta matematika. Ikuspegi orokorra, axiomak eta objektu matematikoak]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 20-21.</a></li>
+ <li id="article-07-12"><a href="pikasle/PIkasle07.pdf#page=12">I. Pérez, <em><span lang="es">La catenaria y el coseno hiperbólico</span> (Gaztelaniaz) [Katenaria eta kosinu hiperbolikoa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 12.</a></li>
+ <li id="article-07-13"><a href="pikasle/PIkasle07.pdf#page=13">A. Aresti, J. Escudero, <em>abraMATabra</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 13-14.</a></li>
+ <li id="article-07-18"><a href="pikasle/PIkasle07.pdf#page=18">J. Uria, <em>Eboluzioa</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 18-19.</a></li>
+ <li id="article-08-21"><a href="pikasle/PIkasle08.pdf#page=21">J. Iturrizaga, S. de Casas, <em>Matematika Zineman</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 21-23.</a></li>
+ <li id="article-09-11"><a href="pikasle/PIkasle09.pdf#page=11">V. Manero, <em><span lang="es">¿Cómo calcular la distancia a las estrellas? El paralaje</span> (Gaztelaniaz) [Nola kalkulatu izarretara dagoen distantzia? Paralajea]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>9</b> (2014), 11-12.</a></li>
+ <li id="article-09-13"><a href="pikasle/PIkasle09.pdf#page=13">A. Holgado, N. Agirregoikoa, <em>Fantasiazko Eraikinak (I)</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>9</b> (2014), 13-15.</a></li>
+ <li id="article-10-14"><a href="pikasle/PIkasle10.pdf#page=14">A. Holgado, N. Agirregoikoa, <em>Fantasiazko Eraikinak (II)</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>10</b> (2014), 14-16.</a></li>
+ <li id="article-10-19"><a href="pikasle/PIkasle10.pdf#page=19">M. Santos, <em><span lang="es">Henri Poincaré: Matemático y filósofo</span> (Gaztelaniaz) [Henri Poincaré: Matematikaria eta filosofoa]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>10</b> (2014), 19-20.</a></li>
 </ul>
 
 <h3>5.- <em>Historian zeharreko ibilaldi bat</em></h3>
@@ -573,16 +575,16 @@ Atal honetan, zeinaren arduradunak Irune Gurrutxaga eta Aitziber Ibañez baitzir
 </p>
 
 <ul style="list-style-type:none;">
- <li><a href="pikasle/PIkasle01.pdf#page=10">I. Gurrutxaga, A. Ibañez, <em>Maria Gaetana Agnesi (Gaztelaniaz) [Maria Gaetana Agnesi]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>1</b> (2011), 10-11.</a></li>
- <li><a href="pikasle/PIkasle02.pdf#page=14">I. Gurrutxaga, A. Ibañez, <em>Cubos, gotas de cristal y un perro terrorífico (Gaztelaniaz) [Kuboak, kristalezko tantak eta txakur beldurgarri bat]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>2</b> (2011), 14-15.</a></li>
- <li><a href="pikasle/PIkasle03.pdf#page=15">A. Ibañez, <em>Florence Nightingale (Gaztelaniaz) [Florence Nightingale]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>3</b> (2012), 15-16.</a></li>
- <li><a href="pikasle/PIkasle04.pdf#page=15">J. Tonelli Cueto, <em>Emmy Noether: La madre del álgebra abstracta (Gaztelaniaz) [Emmy Noether: Aljebra abstraktuaren ama]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>4</b> (2012), 15-16.</a></li>
- <li><a href="pikasle/PIkasle05.pdf#page=19">I. Gurrutxaga, <em>Paul Erdös ...el mago de Budapest (Gaztelaniaz) [Paul Erdős... Budapesteko aztia]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 19-21.</a></li>
- <li><a href="pikasle/PIkasle06.pdf#page=18">A. Ibañez, <em>Los enigmas de Turing (Gaztelaniaz) [Turing-en enigmak]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 18-19.</a></li>
- <li><a href="pikasle/PIkasle07.pdf#page=15">I. Gurrutxaga, <em>Srinivasa Ramanujan ...el genio de la intuición (Gaztelaniaz) [Srinivasa Ramanujan... intuizioaren jeinua]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 15-17.</a></li>
- <li><a href="pikasle/PIkasle08.pdf#page=24">J. Tonelli Cueto, <em>William Thurston: El visionario de la tercera dimensión (Gaztelaniaz) [William Thurston: Hirugarren dimentsioaren ikuskaria]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 24-27.</a></li>
- <li><a href="pikasle/PIkasle09.pdf#page=16">A. Ibañez, <em>Stefan Banach (Gaztelaniaz) [Stefan Banach]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>9</b> (2014), 16-18.</a></li>
- <li><a href="pikasle/PIkasle10.pdf#page=17">A. Ibañez, <em>El Café Escocés (Gaztelaniaz) [Eskoziar Kafetegia]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>10</b> (2014), 17-18.</a></li>
+ <li id="article-01-10"><a href="pikasle/PIkasle01.pdf#page=10">I. Gurrutxaga, A. Ibañez, <em><span lang="es">Maria Gaetana Agnesi</span> (Gaztelaniaz) [Maria Gaetana Agnesi]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>1</b> (2011), 10-11.</a></li>
+ <li id="article-02-14"><a href="pikasle/PIkasle02.pdf#page=14">I. Gurrutxaga, A. Ibañez, <em><span lang="es">Cubos, gotas de cristal y un perro terrorífico</span> (Gaztelaniaz) [Kuboak, kristalezko tantak eta txakur beldurgarri bat]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>2</b> (2011), 14-15.</a></li>
+ <li id="article-03-15"><a href="pikasle/PIkasle03.pdf#page=15">A. Ibañez, <em><span lang="es">Florence Nightingale</span> (Gaztelaniaz) [Florence Nightingale]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>3</b> (2012), 15-16.</a></li>
+ <li id="article-04-15"><a href="pikasle/PIkasle04.pdf#page=15">J. Tonelli Cueto, <em><span lang="es">Emmy Noether: La madre del álgebra abstracta</span> (Gaztelaniaz) [Emmy Noether: Aljebra abstraktuaren ama]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>4</b> (2012), 15-16.</a></li>
+ <li id="article-05-19"><a href="pikasle/PIkasle05.pdf#page=19">I. Gurrutxaga, <em><span lang="es">Paul Erdös ...el mago de Budapest</span> (Gaztelaniaz) [Paul Erdős... Budapesteko aztia]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>5</b> (2012), 19-21.</a></li>
+ <li id="article-06-18"><a href="pikasle/PIkasle06.pdf#page=18">A. Ibañez, <em><span lang="es">Los enigmas de Turing</span> (Gaztelaniaz) [Turing-en enigmak]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>6</b> (2013), 18-19.</a></li>
+ <li id="article-07-15"><a href="pikasle/PIkasle07.pdf#page=15">I. Gurrutxaga, <em><span lang="es">Srinivasa Ramanujan ...el genio de la intuición</span> (Gaztelaniaz) [Srinivasa Ramanujan... intuizioaren jeinua]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>7</b> (2013), 15-17.</a></li>
+ <li id="article-08-24"><a href="pikasle/PIkasle08.pdf#page=24">J. Tonelli Cueto, <em><span lang="es">William Thurston: El visionario de la tercera dimensión</span> (Gaztelaniaz) [William Thurston: Hirugarren dimentsioaren ikuskaria]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>8</b> (2013), 24-27.</a></li>
+ <li id="article-09-16"><a href="pikasle/PIkasle09.pdf#page=16">A. Ibañez, <em><span lang="es">Stefan Banach</span> (Gaztelaniaz) [Stefan Banach]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>9</b> (2014), 16-18.</a></li>
+ <li id="article-10-17"><a href="pikasle/PIkasle10.pdf#page=17">A. Ibañez, <em><span lang="es">El Café Escocés</span> (Gaztelaniaz) [Eskoziar Kafetegia]</em>, Revista <span class="pikasle-math">πkasle</span> Aldizkaria <b>10</b> (2014), 17-18.</a></li>
 </ul>
 
 <h3>6.- <em>Txominen Sariketa</em></h3>
@@ -595,16 +597,16 @@ Atal honetan, zeinaren arduradunak Irune Gurrutxaga eta Aitziber Ibañez baitzir
 ================================================== -->
 
 </div><hr><div id="actividades">
-<h1>Jarduerak</h1>
+<h2 class="h1">Jarduerak</h2>
 
 <p style="text-align:justify;">
 Argitara eman zen bitartean, <span class="pikasle-math">πkasle</span> aldizkariak hainbat jarduera antolatu zituen, matematikako ikasleentzat zein publiko orokorrarentzat.
 </p>
 
-<h4 id="infinitesimales"><em>I. Concurso de Relatos Infinitesimales / Eleberri Infinitesimalak I. Lehiaketa</em></h4>
+<h3 class="h4" id="infinitesimales"><em><span lang="es">I. Concurso de Relatos Infinitesimales</span> / Eleberri Infinitesimalak I. Lehiaketa</em></h3>
 
 <p style="text-align:justify;">
-Literatura-lehiaketa honetan, 37 hitzeko edo gutxiagoko kontakizunak idatzi behar ziren, eta Euskadin bizi zen edonork har zezakeen parte horretan. Bi kategoria izan ziren: gaztelania eta euskara. Epaimahaikideak Ricardo Grande, Marta Macho (lehendakaria), <a href="https://ekoizpen-zientifikoa.ehu.eus/investigadores/127053/detalle">María Merino</a> eta Josué Tonelli Cueto izan ziren. Gaztelaniazko kategorian, <a href="https://es.linkedin.com/in/oihanerdiaz">Oihane Ruiz Díaz</a>en &ldquo;Un... todo&rdquo; izan zen irabazlea, eta, euskarazkoan, Mari Joxe Azurtza Sorrondegiren &ldquo;Nire bektore zuzentzailea: zatoz&rdquo;. Bi kontakizunak argitara eman ziren, eta <a href="pikasle/PIkasle03.pdf#page=12">aldizkariaren 3. zenbakian irakur daitezke</a>.
+Literatura-lehiaketa honetan, 37 hitzeko edo gutxiagoko kontakizunak idatzi behar ziren, eta Euskadin bizi zen edonork har zezakeen parte horretan. Bi kategoria izan ziren: gaztelania eta euskara. Epaimahaikideak Ricardo Grande, Marta Macho (lehendakaria), <a href="https://ekoizpen-zientifikoa.ehu.eus/investigadores/127053/detalle">María Merino</a> eta Josué Tonelli Cueto izan ziren. Gaztelaniazko kategorian, <a href="https://es.linkedin.com/in/oihanerdiaz">Oihane Ruiz Díaz</a>en &ldquo;<span lang="es">Un... todo</span>&rdquo; izan zen irabazlea, eta, euskarazkoan, Mari Joxe Azurtza Sorrondegiren &ldquo;Nire bektore zuzentzailea: zatoz&rdquo;. Bi kontakizunak argitara eman ziren, eta <a href="pikasle/PIkasle03.pdf#page=12">aldizkariaren 3. zenbakian irakur daitezke</a>.
 </p>
 
 <div class="row" style="padding-bottom:2em;">
@@ -622,7 +624,7 @@ Literatura-lehiaketa honetan, 37 hitzeko edo gutxiagoko kontakizunak idatzi beha
 </p></div>
 </div>
 
-<h4 id="celebrationofmind"><em><span class="pikasle-math">π</span>kasle's Martin Gardner Celebration of Mind</em></h4>
+<h3 class="h4" id="celebrationofmind" lang="en"><em><span class="pikasle-math">π</span>kasle's Martin Gardner Celebration of Mind</em></h3>
 
 <p style="text-align:justify;">
 <a href="https://www.gathering4gardner.org/celebration-of-mind/"><em>Martin Gardner Celebration of Mind</em></a> delakoa urteroko ekitaldi global bat da, <a href="https://www.gathering4gardner.org/">Gathering4Gardner Fundazioak</a> sustatua. Horretan, mundu osoko pertsonek <a href="https://eu.wikipedia.org/wiki/Martin_Gardner">Martin Gardner</a>-en urtebetetze-egunaren (urriaren 21a) inguruko jarduerak egiten dituzte ‑oro har, jendearentzat irekiak‑ matematikaren dibulgatzailearen irudia ospatzeko. Halako jarduerek puzzleak, jolasak, magia eta matematika aztertzea eta horietaz gozatzea dute helburu.
@@ -753,7 +755,7 @@ UPV/EHUko Zientzia eta Teknologia Fakultatean erakutsitako flexikuboa
 </p></div>
 </div>
 
-<h4 id="workshopmagic"><span class="pikasle-math">π</span>kasle's <em>Mathematics, Magic and Mystery</em> Workshop</h4>
+<h3 class="h4" id="workshopmagic" lang="en"><span class="pikasle-math">π</span>kasle's <em>Mathematics, Magic and Mystery</em> Workshop</h3>
 
 <p style="text-align:justify;">
 Apirilero, AEBko matematika-elkarteek sustatua, <a href="https://ww2.amstat.org/mathstatmonth/"><em>Mathematics and Statistics Awareness Month</em></a> (Matematikaren eta Estatistikaren Kontzientziazioaren Hilabetea) izaten da. Urtero gai bat jorratzen da, eta, 2014. urtean, <a href="https://ww2.amstat.org/mam/2014/"><em>Mathematics, Magic, and Mystery</em></a> (Matematika, Magia eta Misterioa) izan zen gaia. Aukera hori aprobetxatuz, πkaslek gai horri buruzko workshop bat egitea erabaki zuen, magia-truku matematikoak erakusteko.
@@ -786,7 +788,7 @@ Tailerra Ricardo Grande eta Josué Tonelli Cuetok antolatu zuten, eta apirilaren
 ================================================== -->
 
 </div><hr><div id="recon">
-<h1>Sariak</h1>
+<h2 class="h1">Sariak</h2>
 
 <p style="text-align:justify;">
 Aldizkariak bi sari lortu zituen beren lorpenen aitortza gisa:
@@ -820,7 +822,7 @@ Ricardo, Josué eta Esther Domínguez,<br/>orduan ZTF-FCTko dekanoa zena,<br/>UP
 ================================================== -->
 
 </div><hr><div id="historia">
-<h1><span class="pikasle-math">π</span>kasle-ren lehen urtearen historia</h1>
+<h2 class="h1"><span class="pikasle-math">π</span>kasle-ren lehen urtearen historia</h2>
 
 <p style="text-align:justify;">
 2010-11 ikasturtean zehar, Euskal Herriko Unibertsitateko (UPV/EHU) matematikako ikasleek matematika-dibulgaziorako aldizkari bat egitearen ideia Marta Macho irakaslearen eta Josué Tonelli Cuetoren elkarrizketetan hasi zen hezurmamitzen. Hala ere, ideia ez zen 2011ko udara arte gauzatu, Josuék Ricardori ideia planteatzeko deitu zion arte. Hortik aurrera, posta elektroniko bidezko elkarrizketa luzea izan zen Marta, Josué eta Ricardoren artean, eta, haren bitartez, aldizkariaren ideia forma hartuz joan zen, proiektu zehatz eta egingarri bihurtu arte.
@@ -858,7 +860,7 @@ Horrela, lehen urtearen amaierara iritsita, <span class="pikasle-math">πkasle</
 ================================================== -->
 
 </div><hr><div id="misc">
-<h1>Saski-naskia</h1>
+<h2 class="h1">Saski-naskia</h2>
 
 <div class="row" style="padding-bottom:2em;">
 <div class="col-md-2">
