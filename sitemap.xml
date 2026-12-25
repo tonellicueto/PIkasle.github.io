@@ -1,217 +1,597 @@
-<?xml version="1.0" encoding="UTF-8"?>
-
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-<!--PIkasle-->
-<!-- ================ -->
-
-<url>
- <loc>https://pikasle.com/index.html</loc>
- <lastmod>2022-03-14</lastmod>
- <priority>1</priority>
-</url>
-
-<url>
- <loc>https://pikasle.com/pikasle_es.html</loc>
- <lastmod>2022-03-14</lastmod>
- <priority>1</priority>
-</url>
-
-<url>
- <loc>https://pikasle.com/pikasle_eus.html</loc>
- <lastmod>2022-03-14</lastmod>
- <priority>1</priority>
-</url>
-
-<url>
- <loc>https://pikasle.com/pikasle/PIkasle01.pdf</loc>
- <lastmod>2019-07-02</lastmod>
- <priority>0.7</priority>
-</url>
-
-<url>
- <loc>https://pikasle.com/pikasle/PIkasle02.pdf</loc>
- <lastmod>2019-07-02</lastmod>
- <priority>0.7</priority>
-</url>
-
-<url>
- <loc>https://pikasle.com/pikasle/PIkasle03.pdf</loc>
- <lastmod>2019-07-02</lastmod>
- <priority>0.7</priority>
-</url>
-
-<url>
- <loc>https://pikasle.com/pikasle/PIkasle04.pdf</loc>
- <lastmod>2019-07-02</lastmod>
- <priority>0.7</priority>
-</url>
-
-<url>
- <loc>https://pikasle.com/pikasle/PIkasle05.pdf</loc>
- <lastmod>2019-07-02</lastmod>
- <priority>0.7</priority>
-</url>
-
-<url>
- <loc>https://pikasle.com/pikasle/PIkasle06.pdf</loc>
- <lastmod>2019-07-02</lastmod>
- <priority>0.7</priority>
-</url>
-
-<url>
- <loc>https://pikasle.com/pikasle/PIkasle07.pdf</loc>
- <lastmod>2019-07-02</lastmod>
- <priority>0.7</priority>
-</url>
-
-<url>
- <loc>https://pikasle.com/pikasle/PIkasle08.pdf</loc>
- <lastmod>2019-07-02</lastmod>
- <priority>0.7</priority>
-</url>
-
-<url>
- <loc>https://pikasle.com/pikasle/PIkasle09.pdf</loc>
- <lastmod>2019-07-02</lastmod>
- <priority>0.7</priority>
-</url>
-
-<url>
- <loc>https://pikasle.com/pikasle/PIkasle10.pdf</loc>
- <lastmod>2019-07-02</lastmod>
- <priority>0.7</priority>
-</url>
-
-<url>
- <loc>https://pikasle.com/pikasle/portada01.jpg</loc>
- <lastmod>2019-07-02</lastmod>
- <priority>0.7</priority>
-</url>
-
-<url>
- <loc>https://pikasle.com/pikasle/portada02.jpg</loc>
- <lastmod>2019-07-02</lastmod>
- <priority>0.7</priority>
-</url>
-
-<url>
- <loc>https://pikasle.com/pikasle/portada03.jpg</loc>
- <lastmod>2019-07-02</lastmod>
- <priority>0.7</priority>
-</url>
-
-<url>
- <loc>https://pikasle.com/pikasle/portada04.jpg</loc>
- <lastmod>2019-07-02</lastmod>
- <priority>0.7</priority>
-</url>
-
-<url>
- <loc>https://pikasle.com/pikasle/portada05.jpg</loc>
- <lastmod>2019-07-02</lastmod>
- <priority>0.7</priority>
-</url>
-
-<url>
- <loc>https://pikasle.com/pikasle/portada06.jpg</loc>
- <lastmod>2019-07-02</lastmod>
- <priority>0.7</priority>
-</url>
-
-<url>
- <loc>https://pikasle.com/pikasle/portada07.jpg</loc>
- <lastmod>2019-07-02</lastmod>
- <priority>0.7</priority>
-</url>
-
-<url>
- <loc>https://pikasle.com/pikasle/portada08.jpg</loc>
- <lastmod>2019-07-02</lastmod>
- <priority>0.7</priority>
-</url>
-
-<url>
- <loc>https://pikasle.com/pikasle/portada09.jpg</loc>
- <lastmod>2019-07-02</lastmod>
- <priority>0.7</priority>
-</url>
-
-<url>
- <loc>https://pikasle.com/pikasle/portada10.jpg</loc>
- <lastmod>2019-07-02</lastmod>
- <priority>0.7</priority>
-</url>
-
-<!-- Designs PIkasle -->
-
-<url>
-<loc>https://pikasle.com/pikasle/design0.png</loc>
-<lastmod>2019-07-02</lastmod>
-<priority>0.7</priority>
-</url>
-
-<url>
-<loc>https://pikasle.com/pikasle/design1.jpg</loc>
-<lastmod>2019-07-02</lastmod>
-<priority>0.7</priority>
-</url>
-
-<url>
-<loc>https://pikasle.com/pikasle/design2.png</loc>
-<lastmod>2019-07-02</lastmod>
-<priority>0.7</priority>
-</url>
-
-<url>
-<loc>https://pikasle.com/pikasle/design3.png</loc>
-<lastmod>2019-07-02</lastmod>
-<priority>0.7</priority>
-</url>
-
-<url>
-<loc>https://pikasle.com/pikasle/design4.jpg</loc>
-<lastmod>2019-07-02</lastmod>
-<priority>0.7</priority>
-</url>
-
-<!-- Group pictures -->
-
-<url>
-<loc>https://pikasle.com/pikasle/fotgrupoFOUNDERS.jpg</loc>
-<lastmod>2019-07-02</lastmod>
-<priority>0.7</priority>
-</url>
-
-<url>
-<loc>https://pikasle.com/pikasle/fotogrupo2012.jpg</loc>
-<lastmod>2019-07-02</lastmod>
-<priority>0.7</priority>
-</url>
-
-<url>
-<loc>https://pikasle.com/pikasle/fotogrupo2013.jpg</loc>
-<lastmod>2019-07-02</lastmod>
-<priority>0.7</priority>
-</url>
-
-<url>
-<loc>https://pikasle.com/pikasle/fotogrupo2013B.JPG</loc>
-<lastmod>2019-07-02</lastmod>
-<priority>0.7</priority>
-</url>
-
-<url>
-<loc>https://pikasle.com/pikasle/fotogrupo2014.JPG</loc>
-<lastmod>2019-07-02</lastmod>
-<priority>0.7</priority>
-</url>
-
-<!-- PDF of PIkasle -->
-
-<url>
-<loc>https://pikasle.com/pikasle/tonellicueto_topologiabilbaina.pdf</loc>
-<lastmod>2020-02-29</lastmod>
-</url>
-
+<?xml version='1.0' encoding='UTF-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://pikasle.com/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/logopikaslesm.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/logopikasle.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada01red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada02red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada02.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada03red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada03.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada04red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada04.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada05red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada05.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada06red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada06.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada07red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada07.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada08red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada08.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada09red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada09.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada10red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotogrupo2012.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotogrupo2012red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotogrupo2013.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotogrupo2013red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotogrupo2013B.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotogrupo2013Bred.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotogrupo2014.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotogrupo2014red.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotgrupoFOUNDERS.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/infinitesimales1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/infinitesimales2.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/infinitesimales3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner00.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner01.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner1.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner2.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner3.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner4.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner6.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner5.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner7.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner8.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardnerT.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardnercon1.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/g0.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/g1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/g2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/g3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/pi_card.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/workshop2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/workshop3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/premio0.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/premio1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/premio2.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/design0.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/design4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/design1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/design2.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/design3.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pikasle.com/pikasle_es.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/logopikaslesm.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/logopikasle.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada01red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada02red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada02.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada03red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada03.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada04red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada04.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada05red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada05.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada06red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada06.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada07red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada07.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada08red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada08.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada09red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada09.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada10red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotogrupo2012.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotogrupo2012red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotogrupo2013.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotogrupo2013red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotogrupo2013B.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotogrupo2013Bred.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotogrupo2014.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotogrupo2014red.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotgrupoFOUNDERS.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/infinitesimales1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/infinitesimales2.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/infinitesimales3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner00.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner01.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner1.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner2.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner3.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner4.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner6.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner5.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner7.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner8.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardnerT.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardnercon1.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/g0.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/g1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/g2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/g3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/pi_card.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/workshop2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/workshop3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/premio0.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/premio1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/premio2.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/design0.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/design4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/design1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/design2.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/design3.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pikasle.com/pikasle_eus.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/logopikaslesm.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/logopikasle.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada01red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada02red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada02.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada03red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada03.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada04red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada04.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada05red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada05.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada06red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada06.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada07red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada07.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada08red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada08.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada09red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada09.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada10red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/portada10.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotogrupo2012.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotogrupo2012red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotogrupo2013.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotogrupo2013red.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotogrupo2013B.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotogrupo2013Bred.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotogrupo2014.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotogrupo2014red.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/fotgrupoFOUNDERS.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/infinitesimales1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/infinitesimales2.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/infinitesimales3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner00.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner01.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner1.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner2.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner3.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner4.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner6.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner5.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner7.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardner8.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardnerT.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/gardnercon1.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/g0.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/g1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/g2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/g3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/pi_card.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/workshop2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/workshop3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/premio0.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/premio1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/premio2.JPG</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/design0.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/design4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/design1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/design2.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://pikasle.com/pikasle/design3.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pikasle.com/pikasle/PIkasle01.pdf</loc>
+  </url>
+  <url>
+    <loc>https://pikasle.com/pikasle/PIkasle02.pdf</loc>
+  </url>
+  <url>
+    <loc>https://pikasle.com/pikasle/PIkasle03.pdf</loc>
+  </url>
+  <url>
+    <loc>https://pikasle.com/pikasle/PIkasle04.pdf</loc>
+  </url>
+  <url>
+    <loc>https://pikasle.com/pikasle/PIkasle05.pdf</loc>
+  </url>
+  <url>
+    <loc>https://pikasle.com/pikasle/PIkasle06.pdf</loc>
+  </url>
+  <url>
+    <loc>https://pikasle.com/pikasle/PIkasle07.pdf</loc>
+  </url>
+  <url>
+    <loc>https://pikasle.com/pikasle/PIkasle08.pdf</loc>
+  </url>
+  <url>
+    <loc>https://pikasle.com/pikasle/PIkasle09.pdf</loc>
+  </url>
+  <url>
+    <loc>https://pikasle.com/pikasle/PIkasle10.pdf</loc>
+  </url>
+  <url>
+    <loc>https://pikasle.com/pikasle/tonellicueto_topologiabilbaina.pdf</loc>
+  </url>
 </urlset>
