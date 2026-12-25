@@ -119,3 +119,25 @@ span a, span a:active, span a:hover{
   height: 100px; /* fixed header height*/
   margin: -100px 0 0; /* negative fixed header height */
 }
+
+/* Original MathJax 2.7.5 TeX math italic font. License in ../fonts/OFL.txt. */
+@font-face {
+  font-family: "PIkasle Math";
+  src: url("../fonts/MathJax_Math-Italic.woff") format("woff");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
+/* Keep the original math lettering in ordinary, searchable Unicode text. */
+.pikasle-math {
+  font-family: "PIkasle Math", "Cambria Math", "Times New Roman", serif;
+  font-size: 1.21em;
+  font-style: italic;
+  font-weight: 400;
+  font-variant: normal;
+  font-synthesis: none;
+  line-height: 0;
+  padding-inline-end: 0.003em; /* Match MathJax’s spacing after π. */
+  white-space: nowrap;
+}
