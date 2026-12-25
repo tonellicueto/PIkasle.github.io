@@ -158,15 +158,16 @@
     </script>
 </head>
 
-  <body data-spy="scroll" data-target="#navbarCV" data-offset="105">
-<div class="fixed-top" data-toggle="affix">
+  <body data-spy="scroll" data-target="#navbarCV" data-offset="125">
+<div class="fixed-top navbar-inverse archive-header">
+   <button id="menu-toggle" class="navbar-toggler navbar-toggler-right" type="button" hidden
+           aria-controls="navbarsExampleDefault navbarCV" aria-expanded="false" aria-label="Abrir o cerrar el menú de navegación">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+   </button>
    <nav class="navbar navbar-toggleable-md navbar-inverse navbar-custom" id="general" aria-label="Idiomas">
-      <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Abrir o cerrar el menú de navegación">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <a class="navbar-brand" href="#"><img src="pikasle/logopikaslesm.png" alt="πkasle – Volver arriba"/></a>
+      <a class="navbar-brand" href="#"><img width="119" height="42" src="pikasle/logopikaslesm.png" alt="πkasle – Volver arriba"/></a>
 
-      <div class="collapse navbar-collapse " id="navbarsExampleDefault">
+      <div class="navbar-collapse" id="navbarsExampleDefault">
         <ul class="navbar-nav mr-auto">
 
         </ul>
@@ -187,7 +188,7 @@
     </nav>
    <nav id="navbarCV" aria-label="Secciones" class="navbar-toggleable-md navbar-inverse navbar-custom2">
         <ul class="nav nav-pills">
-	         <li class="nav-item"><a class="nav-link active" href="#" style="background-color: #0071A9!important;color: white!important;">&emsp;</a></li>
+	         <li class="nav-item" aria-hidden="true"><a class="nav-link active" href="#" tabindex="-1" style="background-color: #0071A9!important;color: white!important;">&emsp;</a></li>
 	         <li class="nav-item"><a class="nav-link" href="#descripcion">Descripción</a></li>
 	         <li class="nav-item"><a class="nav-link" href="#numeros">Números</a></li>
 		       <li class="nav-item"><a class="nav-link" href="#personas">Equipo y colaboradores</a></li>
@@ -200,6 +201,7 @@
 
     </nav>
 </div>
+<script src="js/pikasle-nav.js"></script>
 
 
 
@@ -209,7 +211,7 @@
       <div class="container">
         <h1 class="magazine-title">
           <span class="h3 d-block" lang="es">Revista</span>
-          <img style="width:30%;" src="pikasle/logopikasle.png" alt="πkasle"/>
+          <img width="415" height="147" style="width:30%;" src="pikasle/logopikasle.png" alt="πkasle"/>
           <span class="h3 d-block" lang="eu">Aldizkaria</span>
         </h1>
 
@@ -246,19 +248,19 @@ De los 10 números digitales de <span class="pikasle-math">πkasle</span>, cuatr
 
 <div class="row" style="padding-top:2em;">
 <div id="issue-01" class="col-md-4" style="text-align:center;">
-<a href="pikasle/PIkasle01.pdf"><img style="width:90%;" src="pikasle/portada01red.jpg" alt="Cubierta del Número 1 de PIkasle"/></a>
+<a href="pikasle/PIkasle01.pdf"><picture><source type="image/webp" srcset="pikasle/previews/portada01red-500.webp"/><img width="500" height="707" loading="lazy" decoding="async" style="width:90%;" src="pikasle/portada01red.jpg" alt="Cubierta del Número 1 de PIkasle"/></picture></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span> Número 1<br/>Octubre 2011</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle01.pdf">&ensp;PDF del número&ensp;</a>
 <a style="float:right;" href="pikasle/portada01.jpg">&ensp;Cubierta del número&ensp;</a></span>
 </div>
 <div id="issue-02" class="col-md-4" style="text-align:center;">
-<a href="pikasle/PIkasle02.pdf"><img style="width:90%;" src="pikasle/portada02red.jpg" alt="Cubierta del Número 2 de PIkasle"/></a>
+<a href="pikasle/PIkasle02.pdf"><picture><source type="image/webp" srcset="pikasle/previews/portada02red-500.webp"/><img width="500" height="707" loading="lazy" decoding="async" style="width:90%;" src="pikasle/portada02red.jpg" alt="Cubierta del Número 2 de PIkasle"/></picture></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span> Número 2<br/>Noviembre-Diciembre 2011</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle02.pdf">&ensp;PDF del número&ensp;</a>
 <a style="float:right;" href="pikasle/portada02.jpg">&ensp;Cubierta del número&ensp;</a></span>
 </div>
 <div id="issue-03" class="col-md-4" style="text-align:center;">
-<a href="pikasle/PIkasle03.pdf"><img style="width:90%;" src="pikasle/portada03red.jpg" alt="Cubierta del Número 3 de PIkasle"/></a>
+<a href="pikasle/PIkasle03.pdf"><picture><source type="image/webp" srcset="pikasle/previews/portada03red-500.webp"/><img width="500" height="707" loading="lazy" decoding="async" style="width:90%;" src="pikasle/portada03red.jpg" alt="Cubierta del Número 3 de PIkasle"/></picture></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span> Número 3<br/>Enero-Febrero 2012</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle03.pdf">&ensp;PDF del número&ensp;</a>
 <a style="float:right;" href="pikasle/portada03.jpg">&ensp;Cubierta del número&ensp;</a></span>
@@ -268,19 +270,19 @@ De los 10 números digitales de <span class="pikasle-math">πkasle</span>, cuatr
 
 <div class="row" style="padding-top:3em;">
 <div id="issue-04" class="col-md-4" style="text-align:center;">
-<a href="pikasle/PIkasle04.pdf"><img style="width:90%;" src="pikasle/portada04red.jpg" alt="Cubierta del Número 4 de PIkasle"/></a>
+<a href="pikasle/PIkasle04.pdf"><picture><source type="image/webp" srcset="pikasle/previews/portada04red-500.webp"/><img width="500" height="707" loading="lazy" decoding="async" style="width:90%;" src="pikasle/portada04red.jpg" alt="Cubierta del Número 4 de PIkasle"/></picture></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span> Número 4<br/>Marzo-Abril 2012</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle04.pdf">&ensp;PDF del número&ensp;</a>
 <a style="float:right;" href="pikasle/portada04.jpg">&ensp;Cubierta del número&ensp;</a></span>
 </div>
 <div id="issue-05" class="col-md-4" style="text-align:center;">
-<a href="pikasle/PIkasle05.pdf"><img style="width:90%;" src="pikasle/portada05red.jpg" alt="Cubierta del Número 5 de PIkasle"/></a>
+<a href="pikasle/PIkasle05.pdf"><picture><source type="image/webp" srcset="pikasle/previews/portada05red-500.webp"/><img width="500" height="707" loading="lazy" decoding="async" style="width:90%;" src="pikasle/portada05red.jpg" alt="Cubierta del Número 5 de PIkasle"/></picture></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span> Número 5<br/>Septiembre-Octubre 2012</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle05.pdf">&ensp;PDF del número&ensp;</a>
 <a style="float:right;" href="pikasle/portada05.jpg">&ensp;Cubierta del número&ensp;</a></span>
 </div>
 <div id="issue-06" class="col-md-4" style="text-align:center;">
-<a href="pikasle/PIkasle06.pdf"><img style="width:90%;" src="pikasle/portada06red.jpg" alt="Cubierta del Número 6 de PIkasle"/></a>
+<a href="pikasle/PIkasle06.pdf"><picture><source type="image/webp" srcset="pikasle/previews/portada06red-500.webp"/><img width="500" height="707" loading="lazy" decoding="async" style="width:90%;" src="pikasle/portada06red.jpg" alt="Cubierta del Número 6 de PIkasle"/></picture></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span> Número 6<br/>Noviembre-Diciembre 2012/Enero 2013</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle06.pdf">&ensp;PDF del número&ensp;</a>
 <a style="float:right;" href="pikasle/portada06.jpg">&ensp;Cubierta del número&ensp;</a></span>
@@ -290,19 +292,19 @@ De los 10 números digitales de <span class="pikasle-math">πkasle</span>, cuatr
 
 <div class="row" style="padding-top:3em;">
 <div id="issue-07" class="col-md-4" style="text-align:center;">
-<a href="pikasle/PIkasle07.pdf"><img style="width:90%;" src="pikasle/portada07red.jpg" alt="Cubierta del Número 7 de PIkasle"/></a>
+<a href="pikasle/PIkasle07.pdf"><picture><source type="image/webp" srcset="pikasle/previews/portada07red-500.webp"/><img width="500" height="707" loading="lazy" decoding="async" style="width:90%;" src="pikasle/portada07red.jpg" alt="Cubierta del Número 7 de PIkasle"/></picture></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span> Número 7<br/>Febrero-Marzo-Abril-Mayo 2013</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle07.pdf">&ensp;PDF del número&ensp;</a>
 <a style="float:right;" href="pikasle/portada07.jpg">&ensp;Cubierta del número&ensp;</a></span>
 </div>
 <div id="issue-08" class="col-md-4" style="text-align:center;">
-<a href="pikasle/PIkasle08.pdf"><img style="width:90%;" src="pikasle/portada08red.jpg" alt="Cubierta del Número 8 de PIkasle"/></a>
+<a href="pikasle/PIkasle08.pdf"><picture><source type="image/webp" srcset="pikasle/previews/portada08red-500.webp"/><img width="500" height="707" loading="lazy" decoding="async" style="width:90%;" src="pikasle/portada08red.jpg" alt="Cubierta del Número 8 de PIkasle"/></picture></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span> Número 8<br/>Septiembre-Octubre 2013</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle08.pdf">&ensp;PDF del número&ensp;</a>
 <a style="float:right;" href="pikasle/portada08.jpg">&ensp;Cubierta del número&ensp;</a></span>
 </div>
 <div id="issue-09" class="col-md-4" style="text-align:center;">
-<a href="pikasle/PIkasle09.pdf"><img style="width:90%;" src="pikasle/portada09red.jpg" alt="Cubierta del Número 9 de PIkasle"/></a>
+<a href="pikasle/PIkasle09.pdf"><picture><source type="image/webp" srcset="pikasle/previews/portada09red-500.webp"/><img width="500" height="707" loading="lazy" decoding="async" style="width:90%;" src="pikasle/portada09red.jpg" alt="Cubierta del Número 9 de PIkasle"/></picture></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span> Número 9<br/>Noviembre-Diciembre 2013/Enero 2014</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle09.pdf">&ensp;PDF del número&ensp;</a>
 <a style="float:right;" href="pikasle/portada09.jpg">&ensp;Cubierta del número&ensp;</a></span>
@@ -313,7 +315,7 @@ De los 10 números digitales de <span class="pikasle-math">πkasle</span>, cuatr
 <div class="col-md-4" style="text-align:center;">
 </div>
 <div id="issue-10" class="col-md-4" style="text-align:center;">
-<a href="pikasle/PIkasle10.pdf"><img style="width:90%;" src="pikasle/portada10red.jpg" alt="Cubierta del Número 10 de PIkasle"/></a>
+<a href="pikasle/PIkasle10.pdf"><picture><source type="image/webp" srcset="pikasle/previews/portada10red-496.webp"/><img width="496" height="698" loading="lazy" decoding="async" style="width:90%;" src="pikasle/portada10red.jpg" alt="Cubierta del Número 10 de PIkasle"/></picture></a>
 <p style="margin:0;"><b><span class="pikasle-math">πkasle</span> Número 10<br/>Enero 2014/Junio 2014</b>
 </p><span><a style="float:left;" href="pikasle/PIkasle10.pdf">&ensp;PDF del número&ensp;</a>
 <a style="float:right;" href="pikasle/portada10.jpg">&ensp;Cubierta del número&ensp;</a></span>
@@ -431,27 +433,27 @@ A continuación se listan las personas pertenecientes a cada uno de los grupos e
 
 <div class="row" style="padding-top:3em;">
 <div class="col-md-5" style="text-align:center;padding-top: 0.8%;">
-<a href="pikasle/fotogrupo2012.jpg"><img style="width:90%;" src="pikasle/fotogrupo2012red.jpg" alt="Equipo de Colaboradores de PIkasle a finales del curso académico 2011-12"/></a>
+<a href="pikasle/fotogrupo2012.jpg"><picture><source type="image/webp" srcset="pikasle/previews/fotogrupo2012red-500.webp"/><img width="500" height="375" loading="lazy" decoding="async" style="width:90%;" src="pikasle/fotogrupo2012red.jpg" alt="Equipo de Colaboradores de PIkasle a finales del curso académico 2011-12"/></picture></a>
 <p style="margin:0;"><em>Equipo de Colaboradores</em> de <span class="pikasle-math">πkasle</span><br/>a finales del curso académico 2011-12
 </p></div>
 <div class="col-md-7" style="text-align:center;">
-<a href="pikasle/fotogrupo2013.jpg"><img style="width:90%;" src="pikasle/fotogrupo2013red.jpg" alt="Equipo de Colaboradores de PIkasle a finales del curso académico 2012-13"/></a>
+<a href="pikasle/fotogrupo2013.jpg"><picture><source type="image/webp" srcset="pikasle/previews/fotogrupo2013red-499.webp"/><img width="499" height="274" loading="lazy" decoding="async" style="width:90%;" src="pikasle/fotogrupo2013red.jpg" alt="Equipo de Colaboradores de PIkasle a finales del curso académico 2012-13"/></picture></a>
 <p style="margin:0;"><em>Equipo de Colaboradores</em> de <span class="pikasle-math">πkasle</span><br/>a finales del curso académico 2012-13
 </p></div>
 </div>
 
 <div class="row" style="padding-top:2em;">
 <div class="col-md-4" style="text-align:center;padding-top: 0.8%;">
-<a href="pikasle/fotogrupo2013B.JPG"><img style="width:90%;" src="pikasle/fotogrupo2013Bred.JPG" alt="Equipo de Colaboradores de PIkasle en una fiesta en mayo del 2013"/></a>
+<a href="pikasle/fotogrupo2013B.JPG"><picture><source type="image/webp" srcset="pikasle/previews/fotogrupo2013Bred-500.webp"/><img width="500" height="375" loading="lazy" decoding="async" style="width:90%;" src="pikasle/fotogrupo2013Bred.JPG" alt="Equipo de Colaboradores de PIkasle en una fiesta en mayo del 2013"/></picture></a>
 <p style="margin:0;"><em>Equipo de Colaboradores</em> de <span class="pikasle-math">πkasle</span><br/>en una celebración en mayo del 2013
 </p></div>
 
 <div class="col-md-4" style="text-align:center;">
-<a href="pikasle/fotogrupo2014.JPG"><img style="width:90%;" src="pikasle/fotogrupo2014red.JPG" alt="Equipo de Colaboradores de PIkasle a finales del curso académico 2013-14"/></a>
+<a href="pikasle/fotogrupo2014.JPG"><picture><source type="image/webp" srcset="pikasle/previews/fotogrupo2014red-500.webp"/><img width="500" height="404" loading="lazy" decoding="async" style="width:90%;" src="pikasle/fotogrupo2014red.JPG" alt="Equipo de Colaboradores de PIkasle a finales del curso académico 2013-14"/></picture></a>
 <p style="margin:0;"><em>Equipo de Colaboradores</em> de <span class="pikasle-math">πkasle</span><br/>a finales del curso académico 2013-14
 </p></div>
 <div class="col-md-4" style="text-align:center;padding-top: 3%;">
-<a href="pikasle/fotgrupoFOUNDERS.jpg"><img style="width:90%;" src="pikasle/fotgrupoFOUNDERS.jpg" alt="Josué Tonelli Cueto y Ricardo Grande"/></a>
+<a href="pikasle/fotgrupoFOUNDERS.jpg"><picture><source type="image/webp" srcset="pikasle/previews/fotgrupoFOUNDERS-480.webp 480w, pikasle/previews/fotgrupoFOUNDERS-960.webp 960w" sizes="(min-width: 1200px) 315px, (min-width: 992px) 261px, (min-width: 768px) 189px, (min-width: 576px) 459px, calc(90vw - 27px)"/><img width="2048" height="1229" loading="lazy" decoding="async" style="width:90%;" src="pikasle/fotgrupoFOUNDERS.jpg" alt="Josué Tonelli Cueto y Ricardo Grande"/></picture></a>
 <p style="margin:0;"><a href="https://tonellicueto.xyz/index_es.html">Josué Tonelli Cueto</a> y <a href="https://r-grande.github.io/">Ricardo Grande</a>, <br/> fundadores y primeros editores de <span class="pikasle-math">πkasle</span><br/>
 <small>(&copy;2014 Izaskun Lekuona)</small>
 </p></div>
@@ -590,6 +592,72 @@ En esta sección, a cargo principalmente de Irune Gurrutxaga y Aitziber Ibañez,
 El concurso de Txomin era un concurso de problemas organizado por el matemático Txomin Zukalaregi. En este concurso, se proponía un problema, que se colgaba en cada aula de la facultad, y se daban diversos premios a quienes resolvían el problema. En esta sección, la revista <span class="pikasle-math">πkasle</span> publicaba los últimos problemas y soluciones para darles más difusión entre el alumnado.
 </p>
 
+<div class="txomin-index">
+  <section>
+    <h4>2011–12</h4>
+    <ul>
+      <li>
+        <div class="txomin-languages">Problema 1 <a href="pikasle/PIkasle01.pdf#page=13" hreflang="es" aria-label="Problema 1 — Castellano (2011–12), Número 1, pág. 13 (PDF)" title="Número 1, pág. 13 (PDF)">es</a> · <a href="pikasle/PIkasle01.pdf#page=12" hreflang="eu" aria-label="Problema 1 — Euskera (2011–12), Número 1, pág. 12 (PDF)" title="Número 1, pág. 12 (PDF)">eus</a></div>
+        <a href="pikasle/PIkasle02.pdf#page=16" aria-label="Solución del problema 1 (2011–12), Número 2, pág. 16 (PDF)" title="Número 2, pág. 16 (PDF)">Solución</a>
+      </li>
+      <li>
+        <a href="pikasle/PIkasle02.pdf#page=17" aria-label="Problema 2 (2011–12), Número 2, pág. 17 (PDF)" title="Número 2, pág. 17 (PDF)">Problema 2</a>
+        <a href="pikasle/PIkasle03.pdf#page=17" aria-label="Solución del problema 2 (2011–12), Número 3, pág. 17 (PDF)" title="Número 3, pág. 17 (PDF)">Solución</a>
+      </li>
+      <li>
+        <a href="pikasle/PIkasle03.pdf#page=18" aria-label="Problema 3 (2011–12), Número 3, pág. 18 (PDF)" title="Número 3, pág. 18 (PDF)">Problema 3</a>
+        <a href="pikasle/PIkasle03.pdf#page=19" aria-label="Solución del problema 3 (2011–12), Número 3, pág. 19 (PDF)" title="Número 3, pág. 19 (PDF)">Solución</a>
+      </li>
+      <li>
+        <a href="pikasle/PIkasle03.pdf#page=20" aria-label="Problema 4 (2011–12), Número 3, pág. 20 (PDF)" title="Número 3, pág. 20 (PDF)">Problema 4</a>
+        <a href="pikasle/PIkasle04.pdf#page=17" aria-label="Solución del problema 4 (2011–12), Número 4, pág. 17 (PDF)" title="Número 4, pág. 17 (PDF)">Solución</a>
+      </li>
+      <li>
+        <a href="pikasle/PIkasle04.pdf#page=18" aria-label="Problema 5 (2011–12), Número 4, pág. 18 (PDF)" title="Número 4, pág. 18 (PDF)">Problema 5</a>
+        <a href="pikasle/PIkasle05.pdf#page=22" aria-label="Solución del problema 5 (2011–12), Número 5, pág. 22 (PDF)" title="Número 5, pág. 22 (PDF)">Solución</a>
+      </li>
+    </ul>
+  </section>
+  <section>
+    <h4>2012–13</h4>
+    <ul>
+      <li>
+        <a href="pikasle/PIkasle05.pdf#page=25" aria-label="Problema 1 (2012–13), Número 5, pág. 25 (PDF)" title="Número 5, pág. 25 (PDF)">Problema 1</a>
+        <a href="pikasle/PIkasle05.pdf#page=26" aria-label="Solución del problema 1 (2012–13), Número 5, pág. 26 (PDF)" title="Número 5, pág. 26 (PDF)">Solución</a>
+      </li>
+      <li>
+        <a href="pikasle/PIkasle05.pdf#page=27" aria-label="Problema 2 (2012–13), Número 5, pág. 27 (PDF)" title="Número 5, pág. 27 (PDF)">Problema 2</a>
+        <a href="pikasle/PIkasle06.pdf#page=22" aria-label="Solución del problema 2 (2012–13), Número 6, pág. 22 (PDF)" title="Número 6, pág. 22 (PDF)">Solución</a>
+      </li>
+      <li>
+        <a href="pikasle/PIkasle06.pdf#page=23" aria-label="Problema 3 (2012–13), Número 6, pág. 23 (PDF)" title="Número 6, pág. 23 (PDF)">Problema 3</a>
+        <a href="pikasle/PIkasle07.pdf#page=20" aria-label="Solución del problema 3 (2012–13), Número 7, pág. 20 (PDF)" title="Número 7, pág. 20 (PDF)">Solución</a>
+      </li>
+      <li>
+        <a href="pikasle/PIkasle07.pdf#page=21" aria-label="Problema 4 (2012–13), Número 7, pág. 21 (PDF)" title="Número 7, pág. 21 (PDF)">Problema 4</a>
+        <a href="pikasle/PIkasle07.pdf#page=22" aria-label="Solución del problema 4 (2012–13), Número 7, pág. 22 (PDF)" title="Número 7, pág. 22 (PDF)">Solución</a>
+      </li>
+    </ul>
+  </section>
+  <section>
+    <h4>2013–14</h4>
+    <ul>
+      <li>
+        <a href="pikasle/PIkasle08.pdf#page=30" aria-label="Problema 1 (2013–14), Número 8, pág. 30 (PDF)" title="Número 8, pág. 30 (PDF)">Problema 1</a>
+        <a href="pikasle/PIkasle09.pdf#page=19" aria-label="Solución del problema 1 (2013–14), Número 9, pág. 19 (PDF)" title="Número 9, pág. 19 (PDF)">Solución</a>
+      </li>
+      <li>
+        <a href="pikasle/PIkasle09.pdf#page=20" aria-label="Problema 2 (2013–14), Número 9, pág. 20 (PDF)" title="Número 9, pág. 20 (PDF)">Problema 2</a>
+        <a href="pikasle/PIkasle09.pdf#page=21" aria-label="Solución del problema 2 (2013–14), Número 9, pág. 21 (PDF)" title="Número 9, pág. 21 (PDF)">Solución</a>
+      </li>
+      <li>
+        <a href="pikasle/PIkasle09.pdf#page=22" aria-label="Problema 3 (2013–14), Número 9, pág. 22 (PDF)" title="Número 9, pág. 22 (PDF)">Problema 3</a>
+        <small>Sin solución en el archivo</small>
+      </li>
+    </ul>
+  </section>
+</div>
+
 <!-- Actividades
 ================================================== -->
 
@@ -608,15 +676,15 @@ Este concurso literario consistía en escribir un relato de 37 palabras o menos 
 
 <div class="row" style="padding-bottom:2em;">
 <div class="col-md-6" style="text-align:center;padding-top: 3%;">
-<img style="width:68%;" src="pikasle/infinitesimales1.jpg" alt="Póster del I. Concurso de Relatos Infinitesimales / Eleberri Infinitesimalak I. Lehiaketa"/>
+<a href="pikasle/infinitesimales1.jpg" class="original-image" title="Ver imagen original"><picture><source type="image/webp" srcset="pikasle/previews/infinitesimales1-480.webp 480w, pikasle/previews/infinitesimales1-960.webp 960w" sizes="(min-width: 1200px) 368px, (min-width: 992px) 306px, (min-width: 768px) 225px, (min-width: 576px) 347px, calc(68vw - 20px)"/><img width="1600" height="1030" loading="lazy" decoding="async" style="width:68%;" src="pikasle/infinitesimales1.jpg" alt="Póster del I. Concurso de Relatos Infinitesimales / Eleberri Infinitesimalak I. Lehiaketa"/></picture></a>
 <p style="margin:0;">Póster del concurso
 </p></div>
 <div class="col-md-3" style="text-align:center;padding-top: 3%;">
-<img style="width:90%;" src="pikasle/infinitesimales2.JPG" alt="Oihane Ruiz Díaz, ganadora en castellano"/>
+<img width="316" height="316" loading="lazy" decoding="async" style="width:90%;" src="pikasle/infinitesimales2.JPG" alt="Oihane Ruiz Díaz, ganadora en castellano"/>
 <p style="margin:0;">Oihane Ruiz Díaz,<br/>ganadora en castellano
 </p></div>
 <div class="col-md-3" style="text-align:center;padding-top: 3%;">
-<img style="width:90%;" src="pikasle/infinitesimales3.jpg" alt="MariJoxe Azurtza Sorrondegi, ganadora en euskera"/>
+<img width="143" height="143" loading="lazy" decoding="async" style="width:90%;" src="pikasle/infinitesimales3.jpg" alt="MariJoxe Azurtza Sorrondegi, ganadora en euskera"/>
 <p style="margin:0;">MariJoxe Azurtza Sorrondegi,<br/>ganadora en euskera
 </p></div>
 </div>
@@ -666,11 +734,11 @@ El evento fue organizado por Josué Tonelli Cueto y fue realizado por el siguien
 <div class="row" style="padding-bottom:2em;">
 <div class="col-md-2" style="text-align:center;padding-top: 3%;"></div>
 <div class="col-md-4" style="text-align:center;padding-top: 3%;">
-<img style="width:90%;" src="pikasle/gardner00.jpg" alt="Póster de la PIkasle's Martin Gardner Celebration of Mind"/>
+<a href="pikasle/gardner00.jpg" class="original-image" title="Ver imagen original"><picture><source type="image/webp" srcset="pikasle/previews/gardner00-480.webp 480w, pikasle/previews/gardner00-960.webp 960w" sizes="(min-width: 1200px) 315px, (min-width: 992px) 261px, (min-width: 768px) 189px, (min-width: 576px) 459px, calc(90vw - 27px)"/><img width="1000" height="707" loading="lazy" decoding="async" style="width:90%;" src="pikasle/gardner00.jpg" alt="Póster de la PIkasle's Martin Gardner Celebration of Mind"/></picture></a>
 <p style="margin:0;">Póster de la<br/><em><span class="pikasle-math">π</span>kasle's Martin Gardner Celebration of Mind</em>
 </p></div>
 <div class="col-md-4" style="text-align:center;padding-top: 4.5%;">
-<img style="width:90%;" src="pikasle/gardner01.png" alt="Logo de la PIkasle's Martin Gardner Celebration of Mind"/>
+<a href="pikasle/gardner01.png" class="original-image" title="Ver imagen original"><picture><source type="image/webp" srcset="pikasle/previews/gardner01-501.webp"/><img width="501" height="287" loading="lazy" decoding="async" style="width:90%;" src="pikasle/gardner01.png" alt="Logo de la PIkasle's Martin Gardner Celebration of Mind"/></picture></a>
 <p style="margin:0;">Logo de la<br/><em><span class="pikasle-math">π</span>kasle's Martin Gardner Celebration of Mind</em>
 </p></div>
 <div class="col-md-2" style="text-align:center;padding-top: 3%;"></div>
@@ -678,45 +746,45 @@ El evento fue organizado por Josué Tonelli Cueto y fue realizado por el siguien
 
 <div class="row" style="padding-bottom:2em;">
 <div class="col-md-4" style="text-align:center;padding-top: 3%;">
-<img style="width:90%;" src="pikasle/gardner1.JPG" alt="Participantes en la PIkasle's Martin Gardner Celebration of Mind"/>
+<a href="pikasle/gardner1.JPG" class="original-image" title="Ver imagen original"><picture><source type="image/webp" srcset="pikasle/previews/gardner1-540.webp"/><img width="540" height="405" loading="lazy" decoding="async" style="width:90%;" src="pikasle/gardner1.JPG" alt="Participantes en la PIkasle's Martin Gardner Celebration of Mind"/></picture></a>
 <p style="margin:0;">
 </p></div>
 <div class="col-md-4" style="text-align:center;padding-top: 3%;">
-<img style="width:90%;" src="pikasle/gardner2.JPG" alt="Flexágonos"/>
+<a href="pikasle/gardner2.JPG" class="original-image" title="Ver imagen original"><picture><source type="image/webp" srcset="pikasle/previews/gardner2-600.webp"/><img width="600" height="450" loading="lazy" decoding="async" style="width:90%;" src="pikasle/gardner2.JPG" alt="Flexágonos"/></picture></a>
 <p style="margin:0;">
 </p></div>
 <div class="col-md-4" style="text-align:center;padding-top: 3%;">
-<img style="width:90%;" src="pikasle/gardner3.JPG" alt="Participantes en la PIkasle's Martin Gardner Celebration of Mind"/>
-<p style="margin:0;">
-</p></div>
-</div>
-
-<div class="row" style="padding-bottom:2em;">
-<div class="col-md-4" style="text-align:center;padding-top: 3%;">
-<img style="width:90%;" src="pikasle/gardner4.JPG" alt="Participantes en la PIkasle's Martin Gardner Celebration of Mind"/>
-<p style="margin:0;">
-</p></div>
-<div class="col-md-4" style="text-align:center;padding-top: 3%;">
-<img style="width:90%;" src="pikasle/gardner6.JPG" alt="Participantes en la PIkasle's Martin Gardner Celebration of Mind"/>
-<p style="margin:0;">
-</p></div>
-<div class="col-md-4" style="text-align:center;padding-top: 3%;">
-<img style="width:90%;" src="pikasle/gardner5.JPG" alt="Julio García (Puño de Hierro) en la PIkasle's Martin Gardner Celebration of Mind"/>
+<a href="pikasle/gardner3.JPG" class="original-image" title="Ver imagen original"><picture><source type="image/webp" srcset="pikasle/previews/gardner3-480.webp 480w, pikasle/previews/gardner3-960.webp 960w" sizes="(min-width: 1200px) 315px, (min-width: 992px) 261px, (min-width: 768px) 189px, (min-width: 576px) 459px, calc(90vw - 27px)"/><img width="4000" height="3000" loading="lazy" decoding="async" style="width:90%;" src="pikasle/gardner3.JPG" alt="Participantes en la PIkasle's Martin Gardner Celebration of Mind"/></picture></a>
 <p style="margin:0;">
 </p></div>
 </div>
 
 <div class="row" style="padding-bottom:2em;">
 <div class="col-md-4" style="text-align:center;padding-top: 3%;">
-<img style="width:90%;" src="pikasle/gardner7.JPG" alt="Participantes en la PIkasle's Martin Gardner Celebration of Mind"/>
+<a href="pikasle/gardner4.JPG" class="original-image" title="Ver imagen original"><picture><source type="image/webp" srcset="pikasle/previews/gardner4-600.webp"/><img width="600" height="450" loading="lazy" decoding="async" style="width:90%;" src="pikasle/gardner4.JPG" alt="Participantes en la PIkasle's Martin Gardner Celebration of Mind"/></picture></a>
 <p style="margin:0;">
 </p></div>
 <div class="col-md-4" style="text-align:center;padding-top: 3%;">
-<img style="width:90%;" src="pikasle/gardner8.JPG" alt="Participantes en la PIkasle's Martin Gardner Celebration of Mind"/>
+<a href="pikasle/gardner6.JPG" class="original-image" title="Ver imagen original"><picture><source type="image/webp" srcset="pikasle/previews/gardner6-480.webp 480w, pikasle/previews/gardner6-960.webp 960w" sizes="(min-width: 1200px) 315px, (min-width: 992px) 261px, (min-width: 768px) 189px, (min-width: 576px) 459px, calc(90vw - 27px)"/><img width="4000" height="3000" loading="lazy" decoding="async" style="width:90%;" src="pikasle/gardner6.JPG" alt="Participantes en la PIkasle's Martin Gardner Celebration of Mind"/></picture></a>
 <p style="margin:0;">
 </p></div>
 <div class="col-md-4" style="text-align:center;padding-top: 3%;">
-<img style="width:90%;" src="pikasle/gardnerT.JPG" alt="Equipo que hizo la PIkasle's Martin Gardner Celebration of Mind"/>
+<a href="pikasle/gardner5.JPG" class="original-image" title="Ver imagen original"><picture><source type="image/webp" srcset="pikasle/previews/gardner5-724.webp"/><img width="724" height="557" loading="lazy" decoding="async" style="width:90%;" src="pikasle/gardner5.JPG" alt="Julio García (Puño de Hierro) en la PIkasle's Martin Gardner Celebration of Mind"/></picture></a>
+<p style="margin:0;">
+</p></div>
+</div>
+
+<div class="row" style="padding-bottom:2em;">
+<div class="col-md-4" style="text-align:center;padding-top: 3%;">
+<a href="pikasle/gardner7.JPG" class="original-image" title="Ver imagen original"><picture><source type="image/webp" srcset="pikasle/previews/gardner7-480.webp 480w, pikasle/previews/gardner7-960.webp 960w" sizes="(min-width: 1200px) 315px, (min-width: 992px) 261px, (min-width: 768px) 189px, (min-width: 576px) 459px, calc(90vw - 27px)"/><img width="4000" height="3000" loading="lazy" decoding="async" style="width:90%;" src="pikasle/gardner7.JPG" alt="Participantes en la PIkasle's Martin Gardner Celebration of Mind"/></picture></a>
+<p style="margin:0;">
+</p></div>
+<div class="col-md-4" style="text-align:center;padding-top: 3%;">
+<a href="pikasle/gardner8.JPG" class="original-image" title="Ver imagen original"><picture><source type="image/webp" srcset="pikasle/previews/gardner8-480.webp 480w, pikasle/previews/gardner8-960.webp 960w" sizes="(min-width: 1200px) 315px, (min-width: 992px) 261px, (min-width: 768px) 189px, (min-width: 576px) 459px, calc(90vw - 27px)"/><img width="4000" height="3000" loading="lazy" decoding="async" style="width:90%;" src="pikasle/gardner8.JPG" alt="Participantes en la PIkasle's Martin Gardner Celebration of Mind"/></picture></a>
+<p style="margin:0;">
+</p></div>
+<div class="col-md-4" style="text-align:center;padding-top: 3%;">
+<a href="pikasle/gardnerT.JPG" class="original-image" title="Ver imagen original"><picture><source type="image/webp" srcset="pikasle/previews/gardnerT-576.webp"/><img width="576" height="432" loading="lazy" decoding="async" style="width:90%;" src="pikasle/gardnerT.JPG" alt="Equipo que hizo la PIkasle's Martin Gardner Celebration of Mind"/></picture></a>
 <p style="margin:0;">
 </p></div>
 </div>
@@ -727,11 +795,11 @@ Junto con el <em><span class="pikasle-math">π</span>kasle's Martin Gardner Cele
 
 <div class="row" style="padding-bottom:2em;">
 <div class="col-md-5" style="text-align:center;padding-top: 1em;">
-<img style="width:90%;" src="pikasle/gardnercon1.JPG" alt="Adiran Garaizar y Nerea Arrarte junto con Ricardo Grande y Josu&eacute; Tonelli Cueto"/>
+<a href="pikasle/gardnercon1.JPG" class="original-image" title="Ver imagen original"><picture><source type="image/webp" srcset="pikasle/previews/gardnercon1-600.webp"/><img width="600" height="333" loading="lazy" decoding="async" style="width:90%;" src="pikasle/gardnercon1.JPG" alt="Adiran Garaizar y Nerea Arrarte junto con Ricardo Grande y Josu&eacute; Tonelli Cueto"/></picture></a>
 <p style="margin:0;">Editores Josué Tonelli Cueto y Ricardo Grande,<br/>con los ganadores Nerea Arrarte y Adiran Garaizar
 </p></div>
 <div class="col-md-7" style="text-align:center;">
-<img style="width:90%;" src="pikasle/g0.jpg" alt="Flexicubo de Adiran Garaizar y Nerea Arrarte"/>
+<a href="pikasle/g0.jpg" class="original-image" title="Ver imagen original"><picture><source type="image/webp" srcset="pikasle/previews/g0-640.webp 640w, pikasle/previews/g0-1280.webp 1280w" sizes="(min-width: 1200px) 572px, (min-width: 992px) 477px, (min-width: 768px) 351px, (min-width: 576px) 459px, calc(90vw - 27px)"/><img width="1773" height="757" loading="lazy" decoding="async" style="width:90%;" src="pikasle/g0.jpg" alt="Flexicubo de Adiran Garaizar y Nerea Arrarte"/></picture></a>
 <p style="margin:0;">
 Flexicubo expuesto en la Facultad de Ciencia y Tecnología de la UPV/EHU
 </p></div>
@@ -739,14 +807,14 @@ Flexicubo expuesto en la Facultad de Ciencia y Tecnología de la UPV/EHU
 
 <div class="row" style="padding-bottom:2em;">
 <div class="col-md-4" style="text-align:center;padding-top: 6%;">
-<img style="width:90%;" src="pikasle/g1.jpg" alt="Flexicubo de Adiran Garaizar y Nerea Arrarte"/>
+<a href="pikasle/g1.jpg" class="original-image" title="Ver imagen original"><picture><source type="image/webp" srcset="pikasle/previews/g1-500.webp"/><img width="500" height="541" loading="lazy" decoding="async" style="width:90%;" src="pikasle/g1.jpg" alt="Flexicubo de Adiran Garaizar y Nerea Arrarte"/></picture></a>
 </div>
 <div class="col-md-3" style="text-align:center;">
-<img style="width:90%;" src="pikasle/g2.jpg" alt="Flexicubo de Adiran Garaizar y Nerea Arrarte"/>
+<a href="pikasle/g2.jpg" class="original-image" title="Ver imagen original"><picture><source type="image/webp" srcset="pikasle/previews/g2-500.webp"/><img width="500" height="932" loading="lazy" decoding="async" style="width:90%;" src="pikasle/g2.jpg" alt="Flexicubo de Adiran Garaizar y Nerea Arrarte"/></picture></a>
 <p style="margin:0;">
 </p></div>
 <div class="col-md-5" style="text-align:center;padding-top: 6%;">
-<img style="width:90%;" src="pikasle/g3.jpg" alt="Flexicubo de Adiran Garaizar y Nerea Arrarte"/>
+<a href="pikasle/g3.jpg" class="original-image" title="Ver imagen original"><picture><source type="image/webp" srcset="pikasle/previews/g3-500.webp"/><img width="500" height="425" loading="lazy" decoding="async" style="width:90%;" src="pikasle/g3.jpg" alt="Flexicubo de Adiran Garaizar y Nerea Arrarte"/></picture></a>
 <p style="margin:0;">
 </p></div>
 </div>
@@ -763,18 +831,18 @@ El workshop fue organizado por Ricardo Grande y Josué Tonelli Cueto. Este tuvo 
 
 <div class="row" style="padding-bottom:2em;">
 <div class="col-md-4" style="text-align:center;padding-top: 3%;">
-<img style="width:60%;" src="pikasle/pi_card.png" alt="PI de tréboles"/>
+<img width="462" height="645" loading="lazy" decoding="async" style="width:60%;" src="pikasle/pi_card.png" alt="PI de tréboles"/>
 <p style="margin:0;">
 <em><span class="pikasle-math">π</span> de tréboles</em>,
 logo del workshop<br/><small>(Diseño de Josué Tonelli Cueto)</small>
 </p>
 </div>
 <div class="col-md-4" style="text-align:center;padding-top: 6.5%;">
-<img style="width:90%;" src="pikasle/workshop2.jpg" alt="Juan Carlos Ruiz de Arcaute en el taller"/>
+<img width="500" height="333" loading="lazy" decoding="async" style="width:90%;" src="pikasle/workshop2.jpg" alt="Juan Carlos Ruiz de Arcaute en el taller"/>
 <p style="margin:0;">Juan Carlos Ruiz de Arcaute en el taller<br/><small>(&copy;2014 Izaskun Lekuona)</small>
 </p></div>
 <div class="col-md-4" style="text-align:center;padding-top: 6.5%;">
-<img style="width:90%;" src="pikasle/workshop3.jpg" alt="Pedro Alegría en el taller"/>
+<img width="500" height="333" loading="lazy" decoding="async" style="width:90%;" src="pikasle/workshop3.jpg" alt="Pedro Alegría en el taller"/>
 <p style="margin:0;">Pedro Alegría en el taller
 </p></div>
 </div>
@@ -799,17 +867,17 @@ La revista obtuvo dos premios en reconocimiento a sus logros:
 
 <div class="row" style="padding-bottom:2em;">
 <div class="col-md-4" style="text-align:center;padding-top: 6%;">
-<img style="width:90%;" src="pikasle/premio0.jpg" alt="Ricardo, Josué y Esther Domínguez, entonces decana de la ZTF-FCT, en la entrega de los III Premios al alumnado que mejor ha difundido la imagen de la UPV/EHU"/>
+<img width="450" height="399" loading="lazy" decoding="async" style="width:90%;" src="pikasle/premio0.jpg" alt="Ricardo, Josué y Esther Domínguez, entonces decana de la ZTF-FCT, en la entrega de los III Premios al alumnado que mejor ha difundido la imagen de la UPV/EHU"/>
 <p style="margin:0;">
 Ricardo, Josué y Esther Domínguez,<br/>entonces decana de la ZTF-FCT,<br/>en la entrega de los premios de la UPV/EHU
 </p>
 </div>
 <div class="col-md-4" style="text-align:center;padding-top: 3%;">
-<img style="width:90%;" src="pikasle/premio1.jpg" alt="Parte del equipo de πkasle en la entrega de los III Premios al alumnado que mejor ha difundido la imagen de la UPV/EHU"/>
+<a href="pikasle/premio1.jpg" class="original-image" title="Ver imagen original"><picture><source type="image/webp" srcset="pikasle/previews/premio1-480.webp 480w, pikasle/previews/premio1-960.webp 960w" sizes="(min-width: 1200px) 315px, (min-width: 992px) 261px, (min-width: 768px) 189px, (min-width: 576px) 459px, calc(90vw - 27px)"/><img width="1808" height="1968" loading="lazy" decoding="async" style="width:90%;" src="pikasle/premio1.jpg" alt="Parte del equipo de πkasle en la entrega de los III Premios al alumnado que mejor ha difundido la imagen de la UPV/EHU"/></picture></a>
 <p style="margin:0;">Parte del equipo de <span class="pikasle-math">π</span>kasle<br/>en la entrega de los premios de la UPV/EHU
 </p></div>
 <div class="col-md-4" style="text-align:center;padding-top: 9%;">
-<img style="width:90%;" src="pikasle/premio2.JPG" alt="Josué Tonelli Cueto recogiendo el premio de PIkasle en XIV Ciencia en Acción"/>
+<a href="pikasle/premio2.JPG" class="original-image" title="Ver imagen original"><picture><source type="image/webp" srcset="pikasle/previews/premio2-640.webp"/><img width="640" height="427" loading="lazy" decoding="async" style="width:90%;" src="pikasle/premio2.JPG" alt="Josué Tonelli Cueto recogiendo el premio de PIkasle en XIV Ciencia en Acción"/></picture></a>
 <p style="margin:0;">Josué en la entrega de premios<br/>de XIV Ciencia en Acción
 </p></div>
 </div>
@@ -862,7 +930,7 @@ De este modo, al llegar al final de su primer año, la revista <span class="pika
 </div>
 
 <div class="col-md-4" style="text-align:center;padding-top: 6%;">
-<a href="pikasle/design0.png"><img style="width:90%;" src="pikasle/design0.png" alt="Logo de PIkasle (por Maitane Amor)"/></a>
+<a href="pikasle/design0.png"><picture><source type="image/webp" srcset="pikasle/previews/design0-480.webp 480w, pikasle/previews/design0-960.webp 960w" sizes="(min-width: 1200px) 315px, (min-width: 992px) 261px, (min-width: 768px) 189px, (min-width: 576px) 459px, calc(90vw - 27px)"/><img width="1311" height="1257" loading="lazy" decoding="async" style="width:90%;" src="pikasle/design0.png" alt="Logo de PIkasle (por Maitane Amor)"/></picture></a>
 <p style="margin:0;">
 Logo de <span class="pikasle-math">πkasle</span><br/><small>(Diseño de Maitane Amor)</small>
 </p>
@@ -871,7 +939,7 @@ Este logo fue propuesto por Maitane Amor junto con el nombre, también propuesta
 </p></div>
 
 <div class="col-md-4" style="text-align:center;padding-top: 6%;">
-<a href="pikasle/design4.jpg"><img style="width:90%;" src="pikasle/design4.jpg" alt="Pu&ntilde;o de Hierro en PIkasle"/></a>
+<a href="pikasle/design4.jpg"><picture><source type="image/webp" srcset="pikasle/previews/design4-480.webp 480w, pikasle/previews/design4-960.webp 960w" sizes="(min-width: 1200px) 315px, (min-width: 992px) 261px, (min-width: 768px) 189px, (min-width: 576px) 459px, calc(90vw - 27px)"/><img width="2659" height="2551" loading="lazy" decoding="async" style="width:90%;" src="pikasle/design4.jpg" alt="Pu&ntilde;o de Hierro en PIkasle"/></picture></a>
 <p style="margin:0;">
 Diseño especial de <span class="pikasle-math">πkasle</span><br/> para camiseta de Julio García
 </p>
@@ -885,7 +953,7 @@ Julio García, miembro del Comité Asesor de <span class="pikasle-math">πkasle<
 <div class="row" style="padding-bottom:2em;">
 
 <div class="col-md-4" style="text-align:center;padding-top: 6%;">
-<a href="pikasle/design1.jpg"><img style="width:90%;" src="pikasle/design1.jpg" alt="Paul Erdős &agrave; la Warhol (por Josué Tonelli Cueto)"/></a>
+<a href="pikasle/design1.jpg"><picture><source type="image/webp" srcset="pikasle/previews/design1-480.webp 480w, pikasle/previews/design1-960.webp 960w" sizes="(min-width: 1200px) 315px, (min-width: 992px) 261px, (min-width: 768px) 189px, (min-width: 576px) 459px, calc(90vw - 27px)"/><img width="2576" height="3127" loading="lazy" decoding="async" style="width:90%;" src="pikasle/design1.jpg" alt="Paul Erdős &agrave; la Warhol (por Josué Tonelli Cueto)"/></picture></a>
 <p style="margin:0;">
 Paul Erdős <em>&agrave; la Warhol</em><br/><small>(Diseño de Josué Tonelli Cueto)</small>
 </p>
@@ -894,7 +962,7 @@ Esta imagen fue la portada del séptimo número y del segundo número impreso de
 </p></div>
 
 <div id="designs" class="col-md-4" style="text-align:center;padding-top: 6%;">
-<a href="pikasle/design2.png"><img style="width:90%;" src="pikasle/design2.png" alt="The Categoricist (por Josué Tonelli Cueto)"/></a>
+<a href="pikasle/design2.png"><picture><source type="image/webp" srcset="pikasle/previews/design2-480.webp 480w, pikasle/previews/design2-960.webp 960w" sizes="(min-width: 1200px) 315px, (min-width: 992px) 261px, (min-width: 768px) 189px, (min-width: 576px) 459px, calc(90vw - 27px)"/><img width="2480" height="2917" loading="lazy" decoding="async" style="width:90%;" src="pikasle/design2.png" alt="The Categoricist (por Josué Tonelli Cueto)"/></picture></a>
 <p style="margin:0;padding-top:0.7em;">
 <em>The Categoricist</em><br/><small>(Diseño de Josué Tonelli Cueto)</small>
 </p>
@@ -903,7 +971,7 @@ Esta figura fue la portada del noveno número y del tercer número impreso de <s
 </p></div>
 
 <div class="col-md-4" style="text-align:center;padding-top: 6%;">
-<a href="pikasle/design3.png"><img style="width:90%;" src="pikasle/design3.png" alt="Doctor Delta (por Josué Tonelli Cueto)"/></a>
+<a href="pikasle/design3.png"><picture><source type="image/webp" srcset="pikasle/previews/design3-480.webp 480w, pikasle/previews/design3-960.webp 960w" sizes="(min-width: 1200px) 315px, (min-width: 992px) 261px, (min-width: 768px) 189px, (min-width: 576px) 459px, calc(90vw - 27px)"/><img width="2217" height="2608" loading="lazy" decoding="async" style="width:90%;" src="pikasle/design3.png" alt="Doctor Delta (por Josué Tonelli Cueto)"/></picture></a>
 <p style="margin:0;padding-top:0.7em;">
 <em>Doctor Delta</em><br/><small>(Diseño de Josué Tonelli Cueto)</small>
 </p>
@@ -918,7 +986,7 @@ Esta figura fue la contraportada del tercer número impreso de <span class="pika
 <br/>
 <footer>
 <hr>
-    <p style="text-align:center;"><a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/3.0/deed.es"><img alt="Licencia de Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/3.0/88x31.png" /></a> Todo el contenido de <span class="pikasle-math">πkasle</span> está bajo una <a style="color:white;" rel="license" href="https://creativecommons.org/licenses/by-nc-sa/3.0/deed.es">licencia de Creative Commons Reconocimiento-NoComercial-CompartirIgual 3.0 Unported</a>.<br/>Texto por Josué Tonelli Cueto</p>
+    <p style="text-align:center;"><a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/3.0/deed.es"><img width="88" height="31" loading="lazy" decoding="async" alt="Licencia de Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/3.0/88x31.png" /></a> Todo el contenido de <span class="pikasle-math">πkasle</span> está bajo una <a style="color:white;" rel="license" href="https://creativecommons.org/licenses/by-nc-sa/3.0/deed.es">licencia de Creative Commons Reconocimiento-NoComercial-CompartirIgual 3.0 Unported</a>.<br/>Texto por Josué Tonelli Cueto</p>
 <hr style="margin: 0;">
 </footer> <!--  /container  -->
 
@@ -933,13 +1001,5 @@ Esta figura fue la contraportada del tercer número impreso de <span class="pika
     <script src="js/bootstrap.min.js"></script>
     <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
     <script src="js/ie10-viewport-bug-workaround.js"></script>
-    <!-- For phone -->
-    <script type="text/javascript">
-    <!--
-    if (screen.width <= 699) {
-    document.getElementById("navbarCV").innerHTML="";
-    }
-    //-->
-    </script>
   </body>
 </html>
