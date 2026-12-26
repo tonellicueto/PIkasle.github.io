@@ -83,7 +83,7 @@ Summaries and page links for 66 articles, interviews and reviews, 12 problems an
 
 Marta Macho-Stadler · Issue 1 (2011), pp. 4–5 · Spanish
 
-Science bloggers gave short talks in Bilbao on topics including mathematical paradoxes.
+Science bloggers at Amazings Bilbao 2011 gave short talks on topics including mathematical paradoxes.
 
 #### [Jóvenes matemáticos a orillas del río Duero](https://pikasle.com/pikasle/PIkasle01.pdf#page=6)
 
@@ -101,7 +101,7 @@ Mathematics students guiding school groups used Hypatia of Alexandria’s life t
 
 Ricardo Grande, Irene Llana · Issue 3 (2012), p. 4 · Spanish
 
-Models of the heart and blood flow illustrate the uses and limits of numerical simulation.
+Alfio Quarteroni used models of the heart and blood flow to illustrate the uses and limits of numerical simulation.
 
 #### [El Centenario de la RSME y el reconocimiento social de la ciencia matemática](https://pikasle.com/pikasle/PIkasle03.pdf#page=5)
 
@@ -113,13 +113,13 @@ María Jesús Carro calls for more public outreach and warns of a shortage of yo
 
 Luis Martínez · Issue 3 (2012), pp. 7–9 · Spanish
 
-In a course based on the Moore method, students developed their own proofs and discussed them in class.
+In Luis Martínez’s graph theory course based on the Moore method, students developed their own proofs and discussed them in class.
 
 #### [Gowers se rebela](https://pikasle.com/pikasle/PIkasle04.pdf#page=5)
 
 Josué Tonelli-Cueto · Issue 4 (2012), p. 5 · Spanish
 
-A blog post criticising Elsevier’s prices and sales practices sparked a boycott in support of open access.
+Timothy Gowers’s 2012 blog post criticising Elsevier’s prices and sales practices sparked a boycott in support of open access.
 
 #### [Física en el juzgado](https://pikasle.com/pikasle/PIkasle05.pdf#page=5)
 
@@ -137,19 +137,19 @@ Students in Murcia explored the mathematics of music, origami and soap films.
 
 Jon Asier Bárcena · Issue 5 (2012), pp. 9–10 · Basque
 
-Two talks explored how algebra can hide division by zero and traced the history of Fermat’s Last Theorem.
+Two talks at Amazings Bilbao 2012 explored how algebra can hide division by zero and traced the history of Fermat’s Last Theorem.
 
 #### [¿Son las matemáticas un arte?](https://pikasle.com/pikasle/PIkasle06.pdf#page=5)
 
 Jesse Madnick · Spanish translation by Josué Tonelli-Cueto · Issue 6 (2013), p. 5 · Spanish & English
 
-Madnick argues that creativity alone does not make mathematics an art because mathematical answers can be right or wrong.
+Jesse Madnick argues that creativity alone does not make mathematics an art because mathematical answers can be right or wrong.
 
 #### [Vodka marca Mendeleiev](https://pikasle.com/pikasle/PIkasle06.pdf#page=6)
 
 Aitziber Ibañez · Issue 6 (2013), p. 6 · Spanish
 
-The article links vodka’s traditional 40% alcohol content to the heat released when water and alcohol mix.
+In a profile of Dmitri Mendeleev, Aitziber Ibañez links vodka’s traditional 40% alcohol content to the heat released when water and alcohol mix.
 
 #### [Cursos on-line para estudiantes](https://pikasle.com/pikasle/PIkasle07.pdf#page=6)
 
@@ -161,19 +161,19 @@ In 2013, Udacity let students set their own pace, while Coursera and edX set dea
 
 Josué Tonelli-Cueto · Issue 8 (2013), pp. 7–9 · Spanish
 
-Participants celebrated Martin Gardner’s birthday with puzzles, card tricks and paper flexagons.
+On 23 October 2013, πkasle celebrated Martin Gardner’s birthday in Leioa with puzzles, card tricks and paper flexagons.
 
 #### [Estatistikako Jardunaldi Bat](https://pikasle.com/pikasle/PIkasle08.pdf#page=10)
 
-Antonio Gallastegui · Issue 8 (2013), p. 10 · Basque
+Antonio Gallastegui · Issue 8 (2013), p. 10 · Basque · [Spanish version, p. 11](https://pikasle.com/pikasle.html#article-08-11)
 
-A panel discussed why biologists, chemists and doctors need both statistical training and access to specialists.
+At UPV/EHU’s Statistics Day on 9 October 2013, a panel discussed why biologists, chemists and doctors need statistical training and specialist advice.
 
 #### [Una Jornada de Estadística](https://pikasle.com/pikasle/PIkasle08.pdf#page=11)
 
-Antonio Gallastegui · Issue 8 (2013), p. 11 · Spanish
+Antonio Gallastegui · Issue 8 (2013), p. 11 · Spanish · [Basque version, p. 10](https://pikasle.com/pikasle.html#article-08-10)
 
-Pere Puig discussed career paths for statistics PhDs, and an afternoon workshop explored how to estimate sample size.
+At UPV/EHU’s Statistics Day on 9 October 2013, Pere Puig discussed careers for statistics PhDs. A workshop covered sample size estimation.
 
 #### [La MM-ISSS, una experiencia inolvidable](https://pikasle.com/pikasle/PIkasle08.pdf#page=12)
 
@@ -185,19 +185,19 @@ The 2013 Bremen summer school covered elliptic curves, asymptotic combinatorics 
 
 Ricardo Grande · Issue 8 (2013), pp. 13–15 · Spanish
 
-A ten-week graph theory project at the University of Auckland led to a joint paper with Marston Conder.
+Ricardo Grande’s ten-week graph theory project at the University of Auckland led to a joint paper with Marston Conder.
 
 #### [#Kultura Zientifikoa 1. Jaialdia](https://pikasle.com/pikasle/PIkasle09.pdf#page=5)
 
 Antonio Gallastegui · Issue 9 (2014), p. 5 · Basque
 
-The festival invited people to write articles in Basque on any field of knowledge and share them online.
+The first #Kultura Zientifikoa festival invited people to write articles in Basque on any field of knowledge and share them online.
 
 #### [The Imitation Game](https://pikasle.com/pikasle/PIkasle10.pdf#page=6)
 
 Irene Llana · Issue 10 (2014), p. 6 · Spanish
 
-This film preview covers Alan Turing’s wartime work at Bletchley Park and the persecution he faced for being gay.
+This preview of *The Imitation Game* covers Alan Turing’s wartime work at Bletchley Park and the persecution he faced for being gay.
 
 ### After graduation, what?
 
@@ -205,49 +205,49 @@ This film preview covers Alan Turing’s wartime work at Bletchley Park and the 
 
 Víctor Manero · Issue 2 (2011), pp. 6–7 · Spanish
 
-Students take intensive courses at three universities and defend a research project in preparation for doctoral study.
+Víctor Manero describes the matg5 master’s programme, with intensive courses at three universities and a research project to prepare students for doctoral study.
 
 #### [Al acabar la carrera, ¿qué? – Máster de Modelización Matemática, Estadística y Computación](https://pikasle.com/pikasle/PIkasle03.pdf#page=10)
 
 Irantzu Barrio, Julen Álvarez-Aramberri · Issue 3 (2012), pp. 10–11 · Spanish
 
-Students can use their final project to solve a problem from their workplace with guidance from faculty.
+Irantzu Barrio and Julen Álvarez-Aramberri explain how students can tackle a workplace problem in their master’s project with guidance from faculty.
 
 #### [Al acabar la carrera, ¿qué? – Entrevista con Maider Mateos del Pino](https://pikasle.com/pikasle/PIkasle04.pdf#page=6)
 
 Víctor Manero, Maider Mateos · Issue 4 (2012), pp. 6–7 · Spanish
 
-Mateos explains how she uses statistics at Osteba to assess medicines and track the side effects of chemotherapy.
+Maider Mateos del Pino explains how she uses statistics at Osteba to assess medicines and track the side effects of chemotherapy.
 
 #### [Al acabar la carrera, ¿qué? – Entrevista a Mario Morales](https://pikasle.com/pikasle/PIkasle06.pdf#page=8)
 
 Mario Morales, Víctor Manero · Issue 6 (2013), pp. 8–9 · Spanish
 
-Morales’s thesis develops faster, more accurate numerical methods for simulating water flow.
+Mario Morales’s thesis develops faster, more accurate numerical methods for simulating water flow.
 
 #### [Al acabar la carrera, ¿qué? (– Máster en Modelización para la Ciencia y la Ingeniería de la Universitat Autònoma de Barcelona)](https://pikasle.com/pikasle/PIkasle07.pdf#page=8)
 
 Daniel Girela · Issue 7 (2013), pp. 8–9 · Spanish
 
-The author finds the program better suited to applied mathematics and industry than to research in pure mathematics.
+Daniel Girela finds the UAB modelling master’s programme better suited to applied mathematics and industry than to research in pure mathematics.
 
 #### [Al acabar la carrera, ¿qué? – Entrevista con Felipe W. Chaves Silva](https://pikasle.com/pikasle/PIkasle08.pdf#page=17)
 
 Felipe W. Chaves Silva, Víctor Manero · Issue 8 (2013), pp. 17–18 · Spanish
 
-Chaves Silva explains how control theory brought him from Brazil to BCAM and how students can join research projects there.
+Felipe W. Chaves Silva explains how control theory brought him from Brazil to BCAM and how students can join research projects there.
 
 #### [Al acabar la carrera, ¿qué? (– Redes de Telecomunicaciones)](https://pikasle.com/pikasle/PIkasle09.pdf#page=6)
 
 Josu Doncel · Issue 9 (2014), pp. 6–7 · Spanish
 
-A two-route example shows why choosing the fastest path for each packet can increase total transmission time.
+Josu Doncel uses a network with two routes to show how sending each packet along its fastest path can increase total transmission time.
 
 #### [Al acabar la carrera, ¿qué? – Entrevista a Sheila Carreño](https://pikasle.com/pikasle/PIkasle10.pdf#page=7)
 
 Sheila Carreño, Víctor Manero · Issue 10 (2014), pp. 7–8 · Spanish
 
-Carreño explains how her team at Tecnalia uses local observations to refine global weather forecasts for specific locations.
+Sheila Carreño explains how her team at Tecnalia uses local observations to refine global weather forecasts for specific locations.
 
 ### Reviews
 
@@ -255,19 +255,19 @@ Carreño explains how her team at Tecnalia uses local observations to refine glo
 
 Irene Llana · Issue 5 (2012), p. 11 · Spanish
 
-In this play, students solve mathematical puzzles to rescue their teacher from the numbers that kidnapped him.
+In the play *La rebelión de los números*, students solve mathematical puzzles to rescue their teacher from the numbers that kidnapped him.
 
 #### [Reseña: ¿Qué es la geometría no-euclídea?](https://pikasle.com/pikasle/PIkasle06.pdf#page=7)
 
 Josué Tonelli-Cueto · Issue 6 (2013), p. 7 · Spanish
 
-The review highlights how Aleksandrov uses surface curvature to connect Euclidean, hyperbolic and elliptic geometry.
+The review highlights how P. S. Aleksandrov uses surface curvature to connect Euclidean, hyperbolic and elliptic geometry.
 
 #### [Reseña: Ciencia e Hipótesis](https://pikasle.com/pikasle/PIkasle07.pdf#page=7)
 
 Manuel Santos · Issue 7 (2013), p. 7 · Spanish
 
-Poincaré defends mathematical induction and examines the role of hypotheses and experiments in physics.
+Henri Poincaré defends mathematical induction and examines the role of hypotheses and experiments in physics.
 
 #### [Reseña: Mati y sus mateaventuras: Hasta el infinito y más allá](https://pikasle.com/pikasle/PIkasle08.pdf#page=16)
 
@@ -281,61 +281,61 @@ Mati introduces Sal and Ven to infinity, Fibonacci numbers and the seven bridges
 
 Ricardo Grande, Josué Tonelli-Cueto · Issue 1 (2011), pp. 7–9 · Spanish
 
-Ibáñez recalls how losing an hour of class each week prompted him to organize a series of geometry talks.
+Raúl Ibáñez recalls how losing an hour of class each week prompted him to organize a series of geometry talks.
 
 #### [Entrevista a Irati Murua](https://pikasle.com/pikasle/PIkasle02.pdf#page=8)
 
 Amaia Gil, Ixiar Leunda · Issue 2 (2011), pp. 8–9 · Basque
 
-The winner of the Sofia Kovalevskaya writing contest reflects on what poetry and mathematics have in common.
+Irati Murua, winner of the Sofia Kovalevskaya writing contest, reflects on what poetry and mathematics have in common.
 
 #### [Charla con los organizadores del Año de Galois](https://pikasle.com/pikasle/PIkasle04.pdf#page=8)
 
 Josué Tonelli-Cueto · Issue 4 (2012), pp. 8–11 · Spanish
 
-The organizers discuss the bicentenary lectures and how linking equations to groups transformed algebra.
+The organizers of the Évariste Galois bicentenary at UPV/EHU discuss the lectures and how the link between equations and groups transformed algebra.
 
 #### [Entrevista a Carlos Beltrán y Luis Miguel Pardo](https://pikasle.com/pikasle/PIkasle05.pdf#page=12)
 
 Josué Tonelli-Cueto, Ricardo Grande · Issue 5 (2012), pp. 12–16 · Spanish
 
-Beltrán and Pardo explain how random starting points helped them tackle Smale’s seventeenth problem on solving polynomial systems.
+Carlos Beltrán and Luis Miguel Pardo explain how random starting points helped them tackle Smale’s seventeenth problem on solving polynomial systems.
 
 #### [Interview with David Cox](https://pikasle.com/pikasle/PIkasle06.pdf#page=10)
 
-Ricardo Grande, Josué Tonelli-Cueto · Issue 6 (2013), pp. 10–12 · English
+Ricardo Grande, Josué Tonelli-Cueto · Issue 6 (2013), pp. 10–12 · English · [Basque translation, pp. 13–15](https://pikasle.com/pikasle.html#article-06-13)
 
-Cox explains how polynomial parametrizations helped calculate the curvature of the titanium panels on Bilbao’s Guggenheim Museum.
+David Cox explains how polynomial parametrizations helped calculate the curvature of the titanium panels on Bilbao’s Guggenheim Museum.
 
 #### [David Cox-ekiko elkarrizketa](https://pikasle.com/pikasle/PIkasle06.pdf#page=13)
 
-Ricardo Grande, Josué Tonelli-Cueto · Basque translation by Irene Llana · Issue 6 (2013), pp. 13–15 · Basque
+Ricardo Grande, Josué Tonelli-Cueto · Basque translation by Irene Llana · Issue 6 (2013), pp. 13–15 · Basque · [English original, pp. 10–12](https://pikasle.com/pikasle.html#article-06-10)
 
-In this Basque translation, Cox recalls how a question at a conference led to his construction of toric varieties.
+In Irene Llana’s Basque translation, David Cox recalls how a question at a conference led to his construction of toric varieties.
 
 #### [Interview with Christiane Rousseau](https://pikasle.com/pikasle/PIkasle07.pdf#page=10)
 
 Josué Tonelli-Cueto, Ricardo Grande · Issue 7 (2013), pp. 10–11 · English
 
-Rousseau explains why mathematicians need other specialists to build useful models of epidemics and climate change.
+Christiane Rousseau discusses Mathematics of Planet Earth 2013 and why modelling epidemics and climate change requires collaboration across disciplines.
 
 #### [Entrevista a Manuel de León](https://pikasle.com/pikasle/PIkasle08.pdf#page=19)
 
 Josué Tonelli-Cueto · Issue 8 (2013), pp. 19–20 · Spanish
 
-The ICMAT director calls for stable funding, long-term research projects and rigorous selection procedures in Spain.
+Manuel de León, then director of ICMAT, calls for stable funding, long-term research projects and rigorous selection procedures in Spain.
 
 #### [Interview with Peter Neumann](https://pikasle.com/pikasle/PIkasle09.pdf#page=8)
 
 Ricardo Grande, Josué Tonelli-Cueto · Issue 9 (2014), pp. 8–10 · English
 
-Neumann explains why historians need to compare his English translation of Galois’s writings with the original French.
+Peter Neumann explains why historians need to compare his English translation of Évariste Galois’s writings with the original French.
 
 #### [Interview with Ronald de Vore](https://pikasle.com/pikasle/PIkasle10.pdf#page=9)
 
 Josué Tonelli-Cueto, Ricardo Grande · Issue 10 (2014), pp. 9–13 · English
 
-The interview explores how mathematics can shorten MRI scans without losing image quality.
+Ronald DeVore explains how compressed sensing can shorten MRI scans without reducing image quality.
 
 ### Mathematics (and other variations)
 
@@ -361,13 +361,13 @@ Worked examples show how to add, subtract and multiply with dots and bars in the
 
 Irune Etxarri, Arantzazu Elorduizapatarietxe · Issue 5 (2012), pp. 17–18 · Basque
 
-A worked example shows how an XY chain rules out a candidate digit in a cell outside the chain.
+A Sudoku example shows how an XY chain rules out a candidate digit in a cell outside the chain.
 
 #### [Erdös y los inversos de los números primos](https://pikasle.com/pikasle/PIkasle06.pdf#page=16)
 
 Imanol Pérez · Issue 6 (2013), pp. 16–17 · Spanish
 
-Counting integers by their prime factors gives an elementary proof that the sum of prime reciprocals diverges.
+Imanol Pérez explains how Paul Erdős counted integers by their prime factors to prove that the sum of prime reciprocals diverges.
 
 #### [Platonismo y matemáticas. Visión general, axiomas y objetos matemáticos](https://pikasle.com/pikasle/PIkasle06.pdf#page=20)
 
@@ -379,19 +379,19 @@ Plato held that mathematical objects exist independently of the mind but questio
 
 Imanol Pérez · Issue 7 (2013), p. 12 · Spanish
 
-Balancing weight and tension yields the equation for the curve of a uniform chain hanging from two points.
+The balance of weight and tension explains why a hanging chain follows a catenary described by the hyperbolic cosine.
 
 #### [abraMATabra](https://pikasle.com/pikasle/PIkasle07.pdf#page=13)
 
 Andrea Aresti, Julene Escudero · Issue 7 (2013), pp. 13–14 · Basque
 
-Probability and arithmetic explain two card tricks and an apparent feat of memory.
+Andrea Aresti and Julene Escudero use probability and arithmetic to explain two card tricks and an apparent feat of memory.
 
 #### [Eboluzioa](https://pikasle.com/pikasle/PIkasle07.pdf#page=18)
 
 Jone Uria · Issue 7 (2013), pp. 18–19 · Basque
 
-Eight Basque stanzas compare growing up with the progression from natural to complex numbers.
+Jone Uria’s eight Basque stanzas compare growing up with the progression from natural to complex numbers.
 
 #### [Matematika Zineman](https://pikasle.com/pikasle/PIkasle08.pdf#page=21)
 
@@ -403,7 +403,7 @@ Films illustrate mathematical ideas ranging from Goldbach’s conjecture in Ferm
 
 Víctor Manero · Issue 9 (2014), pp. 11–12 · Spanish
 
-A star’s apparent shift over six months lets astronomers calculate its distance using trigonometry.
+Víctor Manero explains how astronomers use stellar parallax, the apparent shift of a star over six months, to calculate its distance.
 
 #### [Fantasiazko Eraikinak (I)](https://pikasle.com/pikasle/PIkasle09.pdf#page=13)
 
@@ -421,7 +421,7 @@ The tour examines Delhi’s Lotus Temple, Beijing’s Bird’s Nest stadium and 
 
 Manuel Santos · Issue 10 (2014), pp. 19–20 · Spanish
 
-Poincaré viewed geometric axioms as conventions and argued that physics and mathematical analysis enrich each other.
+Henri Poincaré viewed geometric axioms as conventions and argued that physics and mathematical analysis enrich each other.
 
 ### A walk through history
 
@@ -429,7 +429,7 @@ Poincaré viewed geometric axioms as conventions and argued that physics and mat
 
 Irune Gurrutxaga, Aitziber Ibañez · Issue 1 (2011), pp. 10–11 · Spanish
 
-The profile explores Agnesi’s calculus textbook and the translation that gave her curve the nickname ‘witch’.
+The profile explores Maria Gaetana Agnesi’s calculus textbook and the translation that gave her curve the nickname ‘witch’.
 
 #### [Cubos, gotas de cristal y un perro terrorífico](https://pikasle.com/pikasle/PIkasle02.pdf#page=14)
 
@@ -441,13 +441,13 @@ Prince Rupert bet he could cut a hole in a cube and pass an equally large cube t
 
 Aitziber Ibañez · Issue 3 (2012), pp. 15–16 · Spanish
 
-Nightingale used statistical diagrams to make the case for health reform before Parliament and Queen Victoria.
+Florence Nightingale used statistical diagrams to make the case for health reform before Parliament and Queen Victoria.
 
 #### [Emmy Noether: La madre del álgebra abstracta](https://pikasle.com/pikasle/PIkasle04.pdf#page=15)
 
 Josué Tonelli-Cueto · Issue 4 (2012), pp. 15–16 · Spanish
 
-Recollections of Noether’s teaching accompany an account of her theorem linking symmetries and conservation laws.
+Recollections of Emmy Noether’s teaching accompany an account of her theorem linking symmetries and conservation laws.
 
 #### [Paul Erdös ...el mago de Budapest](https://pikasle.com/pikasle/PIkasle05.pdf#page=19)
 
@@ -459,97 +459,95 @@ The Erdős number measures the shortest chain of coauthorships linking a researc
 
 Aitziber Ibañez · Issue 6 (2013), pp. 18–19 · Spanish
 
-The biography covers Turing’s model of computation, his wartime work at Bletchley Park and the persecution he faced for being gay.
+The biography covers Alan Turing’s model of computation, his wartime work at Bletchley Park and the persecution he faced for being gay.
 
 #### [Srinivasa Ramanujan ...el genio de la intuición](https://pikasle.com/pikasle/PIkasle07.pdf#page=15)
 
 Irune Gurrutxaga · Issue 7 (2013), pp. 15–17 · Spanish
 
-A letter to Hardy took Ramanujan from India to Cambridge, where the two worked together.
+A letter to G. H. Hardy took Srinivasa Ramanujan from India to Cambridge, where the two worked together.
 
 #### [William Thurston: El visionario de la tercera dimensión](https://pikasle.com/pikasle/PIkasle08.pdf#page=24)
 
 Josué Tonelli-Cueto · Issue 8 (2013), pp. 24–27 · Spanish
 
-Thurston’s eight model geometries for three-dimensional manifolds inspired his collaboration with fashion designer Dai Fujiwara.
+William Thurston’s eight model geometries for three-dimensional manifolds inspired his collaboration with fashion designer Dai Fujiwara.
 
 #### [Stefan Banach](https://pikasle.com/pikasle/PIkasle09.pdf#page=16)
 
 Aitziber Ibañez · Issue 9 (2014), pp. 16–18 · Spanish
 
-Hugo Steinhaus overheard Banach discussing the Lebesgue integral, a chance encounter that led to their first joint paper.
+Hugo Steinhaus overheard Stefan Banach discussing the Lebesgue integral, a chance encounter that led to their first joint paper.
 
 #### [El Café Escocés](https://pikasle.com/pikasle/PIkasle10.pdf#page=17)
 
 Aitziber Ibañez · Issue 10 (2014), pp. 17–18 · Spanish
 
-Mathematicians in Lwów recorded 193 problems in a café notebook, with prizes for solutions ranging from beer to a live goose.
-
+At the Scottish Café in Lwów, mathematicians recorded 193 problems in a notebook and offered prizes ranging from beer to a live goose.
 ## Txominen Sariketa — Txomin’s contest
 
 Txomin Zukalaregi numbered the problems by academic year. The archive contains 12 statements and 11 solutions.
 
 ### 2011/12
 
-- [Problem 1](https://pikasle.com/pikasle/PIkasle01.pdf#page=12) · Issue 1 (2011), pp. 12–13 · Basque & Spanish  
+- [Problem 1 of 2011/12](https://pikasle.com/pikasle/PIkasle01.pdf#page=12) · Issue 1 (2011), pp. 12–13 · Basque & Spanish  
   Can you always choose one or more of ten natural numbers whose sum is divisible by ten?
-- [Solution to problem 1](https://pikasle.com/pikasle/PIkasle02.pdf#page=16) · Issue 2 (2011), p. 16 · Basque & Spanish  
+- [Solution to problem 1 of 2011/12](https://pikasle.com/pikasle/PIkasle02.pdf#page=16) · Issue 2 (2011), p. 16 · Basque & Spanish  
   The proof compares the remainders of ten partial sums modulo ten.
 
-- [Problem 2](https://pikasle.com/pikasle/PIkasle02.pdf#page=17) · Issue 2 (2011), p. 17 · Basque & Spanish  
+- [Problem 2 of 2011/12](https://pikasle.com/pikasle/PIkasle02.pdf#page=17) · Issue 2 (2011), p. 17 · Basque & Spanish  
   Are there infinitely many pairs of noncongruent isosceles triangles with equal areas, even with integer side lengths?
-- [Solution to problem 2](https://pikasle.com/pikasle/PIkasle03.pdf#page=17) · Issue 3 (2012), p. 17 · English  
-  A diagram constructs two such triangles for each positive integer.
+- [Solution to problem 2 of 2011/12](https://pikasle.com/pikasle/PIkasle03.pdf#page=17) · Issue 3 (2012), p. 17 · English  
+  For each positive integer n, the diagram gives two noncongruent isosceles triangles with equal areas and integer side lengths.
 
-- [Problem 3](https://pikasle.com/pikasle/PIkasle03.pdf#page=18) · Issue 3 (2012), p. 18 · Basque & Spanish  
+- [Problem 3 of 2011/12](https://pikasle.com/pikasle/PIkasle03.pdf#page=18) · Issue 3 (2012), p. 18 · Basque & Spanish  
   Why does repeatedly summing the cubes of the digits of a positive multiple of three lead to 153?
-- [Solution to problem 3](https://pikasle.com/pikasle/PIkasle03.pdf#page=19) · Issue 3 (2012), p. 19 · Basque & Spanish  
+- [Solution to problem 3 of 2011/12](https://pikasle.com/pikasle/PIkasle03.pdf#page=19) · Issue 3 (2012), p. 19 · Basque & Spanish  
   Divisibility by three and a bound on the sum of cubes reduce the proof to finitely many checks.
 
-- [Problem 4](https://pikasle.com/pikasle/PIkasle03.pdf#page=20) · Issue 3 (2012), p. 20 · Basque & Spanish  
+- [Problem 4 of 2011/12](https://pikasle.com/pikasle/PIkasle03.pdf#page=20) · Issue 3 (2012), p. 20 · Basque & Spanish  
   How many perfect squares are below n, and which four-digit squares have the form aabb?
-- [Solution to problem 4](https://pikasle.com/pikasle/PIkasle04.pdf#page=17) · Issue 4 (2012), p. 17 · Basque & Spanish  
+- [Solution to problem 4 of 2011/12](https://pikasle.com/pikasle/PIkasle04.pdf#page=17) · Issue 4 (2012), p. 17 · Basque & Spanish  
   The solution corrects the Spanish wording and uses divisibility by eleven to find the four-digit squares.
 
-- [Problem 5](https://pikasle.com/pikasle/PIkasle04.pdf#page=18) · Issue 4 (2012), p. 18 · Basque & Spanish  
+- [Problem 5 of 2011/12](https://pikasle.com/pikasle/PIkasle04.pdf#page=18) · Issue 4 (2012), p. 18 · Basque & Spanish  
   Which four-digit numbers have their digits reversed when multiplied by four?
-- [Solution to problem 5](https://pikasle.com/pikasle/PIkasle05.pdf#page=22) · Issue 5 (2012), p. 22 · Basque & Spanish  
+- [Solution to problem 5 of 2011/12](https://pikasle.com/pikasle/PIkasle05.pdf#page=22) · Issue 5 (2012), p. 22 · Basque & Spanish  
   Parity and carries determine the outer digits first and then the inner digits.
 
 ### 2012/13
 
-- [Problem 1](https://pikasle.com/pikasle/PIkasle05.pdf#page=25) · Issue 5 (2012), p. 25 · Basque & Spanish  
+- [Problem 1 of 2012/13](https://pikasle.com/pikasle/PIkasle05.pdf#page=25) · Issue 5 (2012), p. 25 · Basque & Spanish  
   Who can force a win placing coins on a round table, with or without a central hole?
-- [Solution to problem 1](https://pikasle.com/pikasle/PIkasle05.pdf#page=26) · Issue 5 (2012), p. 26 · Basque & Spanish  
+- [Solution to problem 1 of 2012/13](https://pikasle.com/pikasle/PIkasle05.pdf#page=26) · Issue 5 (2012), p. 26 · Basque & Spanish  
   Central symmetry pairs each move with a reply on the opposite side of the table.
 
-- [Problem 2](https://pikasle.com/pikasle/PIkasle05.pdf#page=27) · Issue 5 (2012), p. 27 · Basque & Spanish  
+- [Problem 2 of 2012/13](https://pikasle.com/pikasle/PIkasle05.pdf#page=27) · Issue 5 (2012), p. 27 · Basque & Spanish  
   For which primes p is 2ᵖ + p² also prime?
-- [Solution to problem 2](https://pikasle.com/pikasle/PIkasle06.pdf#page=22) · Issue 6 (2013), p. 22 · Basque & Spanish  
-  The proof checks 2 and 3 separately and works modulo three for all other primes.
+- [Solution to problem 2 of 2012/13](https://pikasle.com/pikasle/PIkasle06.pdf#page=22) · Issue 6 (2013), p. 22 · Basque & Spanish  
+  The proof checks p = 2 and p = 3 separately, then studies 2ᵖ + p² modulo three for the other primes.
 
-- [Problem 3](https://pikasle.com/pikasle/PIkasle06.pdf#page=23) · Issue 6 (2013), p. 23 · Basque & Spanish  
+- [Problem 3 of 2012/13](https://pikasle.com/pikasle/PIkasle06.pdf#page=23) · Issue 6 (2013), p. 23 · Basque & Spanish  
   Can a pin pierce identical rectangular sheets if the top one covers over half of each of the others?
-- [Solution to problem 3](https://pikasle.com/pikasle/PIkasle07.pdf#page=20) · Issue 7 (2013), p. 20 · Basque & Spanish  
+- [Solution to problem 3 of 2012/13](https://pikasle.com/pikasle/PIkasle07.pdf#page=20) · Issue 7 (2013), p. 20 · Basque & Spanish  
   The area of overlap shows that every sheet contains the centre of the top sheet.
 
-- [Problem 4](https://pikasle.com/pikasle/PIkasle07.pdf#page=21) · Issue 7 (2013), p. 21 · Basque & Spanish  
+- [Problem 4 of 2012/13](https://pikasle.com/pikasle/PIkasle07.pdf#page=21) · Issue 7 (2013), p. 21 · Basque & Spanish  
   How many weighted sums suffice to recover n single-digit integers that may be negative?
-- [Solution to problem 4](https://pikasle.com/pikasle/PIkasle07.pdf#page=22) · Issue 7 (2013), p. 22 · Spanish  
+- [Solution to problem 4 of 2012/13](https://pikasle.com/pikasle/PIkasle07.pdf#page=22) · Issue 7 (2013), p. 22 · Spanish  
   Powers of 19 encode the integers in one sum, which a shift converts to base-19 digits.
 
 ### 2013/14
 
-- [Problem 1](https://pikasle.com/pikasle/PIkasle08.pdf#page=30) · Issue 8 (2013), p. 30 · Basque & Spanish  
+- [Problem 1 of 2013/14](https://pikasle.com/pikasle/PIkasle08.pdf#page=30) · Issue 8 (2013), p. 30 · Basque & Spanish  
   After two bags yield balls of different colours, how likely is a white ball from the third?
-- [Solution to problem 1](https://pikasle.com/pikasle/PIkasle09.pdf#page=19) · Issue 9 (2014), pp. 19–20 · English  
+- [Solution to problem 1 of 2013/14](https://pikasle.com/pikasle/PIkasle09.pdf#page=19) · Issue 9 (2014), pp. 19–20 · English  
   The solution conditions on which bag remains but reverses the black and white counts in the statement.
 
-- [Problem 2](https://pikasle.com/pikasle/PIkasle09.pdf#page=20) · Issue 9 (2014), p. 20 · Basque & Spanish  
+- [Problem 2 of 2013/14](https://pikasle.com/pikasle/PIkasle09.pdf#page=20) · Issue 9 (2014), p. 20 · Basque & Spanish  
   As euros pass down a line, determine the number of people and their starting amounts from the final balances.
-- [Solution to problem 2](https://pikasle.com/pikasle/PIkasle09.pdf#page=21) · Issue 9 (2014), p. 21 · English  
+- [Solution to problem 2 of 2013/14](https://pikasle.com/pikasle/PIkasle09.pdf#page=21) · Issue 9 (2014), p. 21 · English  
   Tracking the balances after each round gives an equation for the number of people and the smallest initial amount.
 
-- [Problem 3](https://pikasle.com/pikasle/PIkasle09.pdf#page=22) · Issue 9 (2014), p. 22 · Basque & Spanish  
-  Using n digits, addition, multiplication and powers, find the largest attainable number and bound the smallest unattainable one.
-- The archive contains no solution to this problem.
+- [Problem 3 of 2013/14](https://pikasle.com/pikasle/PIkasle09.pdf#page=22) · Issue 9 (2014), p. 22 · Basque & Spanish  
+  Using n digits, addition, multiplication and powers, find the largest attainable number and bound the smallest unattainable one. The archive contains no solution to Problem 3 of 2013/14.

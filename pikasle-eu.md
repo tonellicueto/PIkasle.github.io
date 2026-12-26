@@ -83,7 +83,7 @@ PDF bakoitzaren ondoko estekek blogetako edo Espainiako Matematikako Errege Elka
 
 Marta Macho-Stadler · 1. zk. (2011), 4–5. or. · Gaztelaniaz
 
-Zientzia-dibulgatzaileek hitzaldi laburrak eman zituzten Bilbon, besteak beste, paradoxa matematikoei buruz.
+Amazings Bilbao 2011n, zientzia-dibulgatzaileek hitzaldi laburrak eman zituzten, besteak beste, paradoxa matematikoei buruz.
 
 #### [Jóvenes matemáticos a orillas del río Duero](https://pikasle.com/pikasle/PIkasle01.pdf#page=6)
 
@@ -101,7 +101,7 @@ Matematikako ikasleek Alexandriako Hipatiaren bizitza hartu zuten adibidetzat, e
 
 Ricardo Grande, Irene Llana · 3. zk. (2012), 4. or. · Gaztelaniaz
 
-Bihotzaren eta odol-fluxuaren ereduek zenbakizko simulazioaren erabilerak eta mugak erakusten dituzte.
+Alfio Quarteronik zenbakizko simulazioaren erabilerak eta mugak azaldu zituen bihotzaren eta odol-fluxuaren ereduen bidez.
 
 #### [El Centenario de la RSME y el reconocimiento social de la ciencia matemática](https://pikasle.com/pikasle/PIkasle03.pdf#page=5)
 
@@ -113,13 +113,13 @@ María Jesús Carrok dibulgazio-lanari eusteko eskatu du eta unibertsitatean bel
 
 Luis Martínez · 3. zk. (2012), 7–9. or. · Gaztelaniaz
 
-Mooreren metodoan oinarritutako ikastaro batean, ikasleek beren kabuz landu zituzten frogapenak eta gelan eztabaidatu zituzten.
+Luis Martínezen grafoen teoriako ikastaroan, Mooreren metodoari jarraituz, ikasleek beren kabuz landu zituzten frogapenak eta gelan eztabaidatu zituzten.
 
 #### [Gowers se rebela](https://pikasle.com/pikasle/PIkasle04.pdf#page=5)
 
 Josué Tonelli-Cueto · 4. zk. (2012), 5. or. · Gaztelaniaz
 
-Elsevierren prezioak eta salmenta-praktikak kritikatu zituen blog-sarrera batek sarbide irekiaren aldeko boikota eragin zuen.
+2012an, Timothy Gowersek Elsevierren prezioak eta salmenta-praktikak kritikatu zituen bere blogean eta sarbide irekiaren aldeko boikota bultzatu zuen.
 
 #### [Física en el juzgado](https://pikasle.com/pikasle/PIkasle05.pdf#page=5)
 
@@ -137,19 +137,19 @@ Murtzian, ikasleek musikaren, papiroflexiaren eta xaboi-mintzen atzean dagoen ma
 
 Jon Asier Bárcena · 5. zk. (2012), 9–10. or. · Euskaraz
 
-Bi hitzalditan azaldu zuten nola ezkuta daitekeen aljebran zati zero egitea eta zer historia duen Fermaten azken teoremak.
+Amazings Bilbao 2012ko bi hitzalditan azaldu zuten nola ezkuta daitekeen aljebran zati zero egitea eta zer historia duen Fermaten azken teoremak.
 
 #### [¿Son las matemáticas un arte?](https://pikasle.com/pikasle/PIkasle06.pdf#page=5)
 
 Jesse Madnick · Josué Tonelli-Cuetoren gaztelaniazko itzulpena · 6. zk. (2013), 5. or. · Gaztelaniaz & Ingelesez
 
-Madnicken ustez, sormena ez da nahikoa matematika artetzat hartzeko, matematikan erantzun zuzenak eta okerrak baitaude.
+Jesse Madnicken ustez, sormena ez da nahikoa matematika artetzat hartzeko, matematikan erantzun zuzenak eta okerrak baitaude.
 
 #### [Vodka marca Mendeleiev](https://pikasle.com/pikasle/PIkasle06.pdf#page=6)
 
 Aitziber Ibañez · 6. zk. (2013), 6. or. · Gaztelaniaz
 
-Artikuluak ura eta alkohola nahastean askatzen den beroarekin lotzen ditu vodkaren ohiko 40 graduak.
+Dmitri Mendeleievi buruzko artikuluan, Aitziber Ibañezek vodkaren ohiko 40 graduak ura eta alkohola nahastean askatzen den beroarekin lotzen ditu.
 
 #### [Cursos on-line para estudiantes](https://pikasle.com/pikasle/PIkasle07.pdf#page=6)
 
@@ -161,19 +161,19 @@ Jon Asier Bárcena · 7. zk. (2013), 6. or. · Gaztelaniaz
 
 Josué Tonelli-Cueto · 8. zk. (2013), 7–9. or. · Gaztelaniaz
 
-Parte-hartzaileek Martin Gardnerren urtebetetzea ospatu zuten buruhausteekin, karta-trikimailuekin eta paperezko flexagonoekin.
+2013ko urriaren 23an, πkaslek Martin Gardnerren urtebetetzea ospatu zuen Leioan, buruhausteekin, karta-trikimailuekin eta paperezko flexagonoekin.
 
 #### [Estatistikako Jardunaldi Bat](https://pikasle.com/pikasle/PIkasle08.pdf#page=10)
 
-Antonio Gallastegui · 8. zk. (2013), 10. or. · Euskaraz
+Antonio Gallastegui · 8. zk. (2013), 10. or. · Euskaraz · [Gaztelaniazko bertsioa, 11. or.](https://pikasle.com/pikasle-eu.html#article-08-11)
 
-Mahai-inguruan aztertu zuten zergatik behar dituzten biologoek, kimikariek eta medikuek estatistikako prestakuntza eta adituen laguntza.
+UPV/EHUko 2013ko urriaren 9ko estatistika-jardunaldian, biologoek, kimikariek eta medikuek zer prestakuntza eta aholkularitza estatistiko behar dituzten eztabaidatu zuten mahai-inguruan.
 
 #### [Una Jornada de Estadística](https://pikasle.com/pikasle/PIkasle08.pdf#page=11)
 
-Antonio Gallastegui · 8. zk. (2013), 11. or. · Gaztelaniaz
+Antonio Gallastegui · 8. zk. (2013), 11. or. · Gaztelaniaz · [Euskarazko bertsioa, 10. or.](https://pikasle.com/pikasle-eu.html#article-08-10)
 
-Pere Puigek estatistikako doktoreen lan-aukerak azaldu zituen, eta arratsaldeko tailerrean laginaren tamaina nola estimatu aztertu zuten.
+UPV/EHUko 2013ko urriaren 9ko estatistika-jardunaldian, Pere Puigek estatistikako doktoreen lan-aukerak azaldu zituen. Tailer batean laginaren tamaina nola estimatu aztertu zuten.
 
 #### [La MM-ISSS, una experiencia inolvidable](https://pikasle.com/pikasle/PIkasle08.pdf#page=12)
 
@@ -185,19 +185,19 @@ Bremengo 2013ko udako eskolan kurba eliptikoak, konbinatoria asintotikoa eta geo
 
 Ricardo Grande · 8. zk. (2013), 13–15. or. · Gaztelaniaz
 
-Aucklandeko Unibertsitatean grafoen teoria ikertzen hamar aste eman ondoren, egileak artikulu bat idatzi zuen Marston Conderrekin batera.
+Aucklandeko Unibertsitatean grafoen teoria ikertzen hamar aste eman ondoren, Ricardo Grandek artikulu bat idatzi zuen Marston Conderrekin batera.
 
 #### [#Kultura Zientifikoa 1. Jaialdia](https://pikasle.com/pikasle/PIkasle09.pdf#page=5)
 
 Antonio Gallastegui · 9. zk. (2014), 5. or. · Euskaraz
 
-Jaialdiak jakintza-arlo guztietako dibulgazio-artikuluak euskaraz idatzi eta sarean partekatzera gonbidatu zituen herritarrak.
+#Kultura Zientifikoa jaialdiaren lehen edizioak jakintza-arlo guztietako dibulgazio-artikuluak euskaraz idatzi eta sarean partekatzera gonbidatu zituen herritarrak.
 
 #### [The Imitation Game](https://pikasle.com/pikasle/PIkasle10.pdf#page=6)
 
 Irene Llana · 10. zk. (2014), 6. or. · Gaztelaniaz
 
-Filmaren aurkezpenak Alan Turingek gerra garaian Bletchley Parken egindako lana eta homosexuala izateagatik jasandako jazarpena ditu hizpide.
+*The Imitation Game* filmaren aurkezpenak Alan Turingek gerra garaian Bletchley Parken egindako lana eta homosexuala izateagatik jasandako jazarpena ditu hizpide.
 
 ### Ikasketak amaitzean, zer?
 
@@ -205,49 +205,49 @@ Filmaren aurkezpenak Alan Turingek gerra garaian Bletchley Parken egindako lana 
 
 Víctor Manero · 2. zk. (2011), 6–7. or. · Gaztelaniaz
 
-Doktoregoari begira, ikasleek ikastaro trinkoak egiten dituzte hiru unibertsitatetan eta ikerketa-lan bat defendatzen dute.
+Víctor Manerok matg5 masterra aurkezten du. Doktoregoari begira, ikasleek ikastaro trinkoak egiten dituzte hiru unibertsitatetan eta ikerketa-lan bat defendatzen dute.
 
 #### [Al acabar la carrera, ¿qué? – Máster de Modelización Matemática, Estadística y Computación](https://pikasle.com/pikasle/PIkasle03.pdf#page=10)
 
 Irantzu Barrio, Julen Álvarez-Aramberri · 3. zk. (2012), 10–11. or. · Gaztelaniaz
 
-Lanean ari diren ikasleek lantokiko arazo bat konpon dezakete master amaierako lanean, irakasleen laguntzaz.
+Irantzu Barriok eta Julen Álvarez-Aramberrik azaltzen dute nola landu lantokiko arazo bat master amaierako lanean, irakasleen laguntzaz.
 
 #### [Al acabar la carrera, ¿qué? – Entrevista con Maider Mateos del Pino](https://pikasle.com/pikasle/PIkasle04.pdf#page=6)
 
 Víctor Manero, Maider Mateos · 4. zk. (2012), 6–7. or. · Gaztelaniaz
 
-Osteban estatistika nola erabiltzen duen azaltzen du, sendagaien eraginkortasuna ebaluatzeko eta kimioterapiaren albo-ondorioen jarraipena egiteko.
+Maider Mateos del Pinok Osteban estatistika nola erabiltzen duen azaltzen du, sendagaien eraginkortasuna ebaluatzeko eta kimioterapiaren albo-ondorioen jarraipena egiteko.
 
 #### [Al acabar la carrera, ¿qué? – Entrevista a Mario Morales](https://pikasle.com/pikasle/PIkasle06.pdf#page=8)
 
 Mario Morales, Víctor Manero · 6. zk. (2013), 8–9. or. · Gaztelaniaz
 
-Doktorego-tesian, uraren mugimendua simulatzeko zenbakizko metodo azkarragoak eta zehatzagoak garatzen ditu.
+Mario Moralesek doktorego-tesian uraren mugimendua simulatzeko zenbakizko metodo azkarragoak eta zehatzagoak garatzen ditu.
 
 #### [Al acabar la carrera, ¿qué? (– Máster en Modelización para la Ciencia y la Ingeniería de la Universitat Autònoma de Barcelona)](https://pikasle.com/pikasle/PIkasle07.pdf#page=8)
 
 Daniel Girela · 7. zk. (2013), 8–9. or. · Gaztelaniaz
 
-Egilearen ustez, masterra egokiagoa da matematika aplikatuan eta industrian aritzeko, matematika puruan ikertzeko baino.
+Daniel Girelaren ustez, UABko modelizazio-masterra egokiagoa da matematika aplikatuan eta industrian aritzeko, matematika puruan ikertzeko baino.
 
 #### [Al acabar la carrera, ¿qué? – Entrevista con Felipe W. Chaves Silva](https://pikasle.com/pikasle/PIkasle08.pdf#page=17)
 
 Felipe W. Chaves Silva, Víctor Manero · 8. zk. (2013), 17–18. or. · Gaztelaniaz
 
-Kontrolaren teoriak Brasiletik BCAMera nola ekarri zuen eta ikasleek bertako ikerketa-proiektuetan nola parte har dezaketen azaltzen du.
+Felipe W. Chaves Silvak kontatzen du kontrolaren teoriak Brasiletik BCAMera nola ekarri zuen eta ikasleek bertako ikerketa-proiektuetan nola parte har dezaketen.
 
 #### [Al acabar la carrera, ¿qué? (– Redes de Telecomunicaciones)](https://pikasle.com/pikasle/PIkasle09.pdf#page=6)
 
 Josu Doncel · 9. zk. (2014), 6–7. or. · Gaztelaniaz
 
-Bi ibilbideko adibide batek erakusten du pakete bakoitzerako biderik azkarrena aukeratzeak transmisio-denbora osoa luza dezakeela.
+Josu Doncelek bi ibilbideko sare baten bidez erakusten du pakete bakoitzerako biderik azkarrena aukeratzeak transmisio-denbora osoa luza dezakeela.
 
 #### [Al acabar la carrera, ¿qué? – Entrevista a Sheila Carreño](https://pikasle.com/pikasle/PIkasle10.pdf#page=7)
 
 Sheila Carreño, Víctor Manero · 10. zk. (2014), 7–8. or. · Gaztelaniaz
 
-Bere taldeak Tecnalian eredu meteorologiko globalak eta tokiko datuak nola uztartzen dituen azaltzen du, leku bakoitzeko eguraldia iragartzeko.
+Sheila Carreñok bere taldeak Tecnalian eredu meteorologiko globalak eta tokiko datuak nola uztartzen dituen azaltzen du, leku bakoitzeko eguraldia iragartzeko.
 
 ### Berri laburrak
 
@@ -255,19 +255,19 @@ Bere taldeak Tecnalian eredu meteorologiko globalak eta tokiko datuak nola uztar
 
 Irene Llana · 5. zk. (2012), 11. or. · Gaztelaniaz
 
-Antzezlan honetan, ikasleek matematikako asmakizunak ebatzi behar dituzte zenbakiek bahitutako irakaslea askatzeko.
+*La rebelión de los números* antzezlanean, ikasleek matematikako asmakizunak ebatzi behar dituzte zenbakiek bahitutako irakaslea askatzeko.
 
 #### [Reseña: ¿Qué es la geometría no-euclídea?](https://pikasle.com/pikasle/PIkasle06.pdf#page=7)
 
 Josué Tonelli-Cueto · 6. zk. (2013), 7. or. · Gaztelaniaz
 
-Gainazalen kurbaduraren bidez Aleksandrovek geometria euklidearra, hiperbolikoa eta eliptikoa nola lotzen dituen nabarmentzen du erreseinak.
+Gainazalen kurbaduraren bidez P. S. Aleksandrovek geometria euklidearra, hiperbolikoa eta eliptikoa nola lotzen dituen nabarmentzen du erreseinak.
 
 #### [Reseña: Ciencia e Hipótesis](https://pikasle.com/pikasle/PIkasle07.pdf#page=7)
 
 Manuel Santos · 7. zk. (2013), 7. or. · Gaztelaniaz
 
-Poincarék indukzio matematikoa defendatzen du eta hipotesiek eta esperimentuek fisikan zer eginkizun duten aztertzen du.
+Henri Poincarék indukzio matematikoa defendatzen du eta hipotesiek eta esperimentuek fisikan zer eginkizun duten aztertzen du.
 
 #### [Reseña: Mati y sus mateaventuras: Hasta el infinito y más allá](https://pikasle.com/pikasle/PIkasle08.pdf#page=16)
 
@@ -281,61 +281,61 @@ Matik infinitua, Fibonacciren zenbakiak eta Königsbergeko zazpi zubien problema
 
 Ricardo Grande, Josué Tonelli-Cueto · 1. zk. (2011), 7–9. or. · Gaztelaniaz
 
-Astean eskola-ordu bat galdu zuenean geometriari buruzko dibulgazio-hitzaldien ziklo bat nola antolatu zuen kontatzen du.
+Raúl Ibáñezek astean eskola-ordu bat galdu zuenean geometriari buruzko dibulgazio-hitzaldien ziklo bat nola antolatu zuen kontatzen du.
 
 #### [Entrevista a Irati Murua](https://pikasle.com/pikasle/PIkasle02.pdf#page=8)
 
 Amaia Gil, Ixiar Leunda · 2. zk. (2011), 8–9. or. · Euskaraz
 
-Sofia Kovalevskayari buruzko literatura-lehiaketaren irabazleak poesiak eta matematikak zer duten komunean azaltzen du.
+Irati Muruak, Sofia Kovalevskayari buruzko literatura-lehiaketaren irabazleak, poesiak eta matematikak zer duten komunean azaltzen du.
 
 #### [Charla con los organizadores del Año de Galois](https://pikasle.com/pikasle/PIkasle04.pdf#page=8)
 
 Josué Tonelli-Cueto · 4. zk. (2012), 8–11. or. · Gaztelaniaz
 
-Antolatzaileek berrehungarren urteurreneko hitzaldiak dituzte hizpide, eta ekuazioen eta taldeen arteko loturak aljebra nola aldatu zuen azaltzen dute.
+UPV/EHUn Évariste Galoisen berrehungarren urteurrena antolatu zutenek hitzaldiak dituzte hizpide, eta ekuazioen eta taldeen arteko loturak aljebra nola aldatu zuen azaltzen dute.
 
 #### [Entrevista a Carlos Beltrán y Luis Miguel Pardo](https://pikasle.com/pikasle/PIkasle05.pdf#page=12)
 
 Josué Tonelli-Cueto, Ricardo Grande · 5. zk. (2012), 12–16. or. · Gaztelaniaz
 
-Smaleren 17. problemari heldu ziotenean, ekuazio polinomikoen sistemak ebazteko abiapuntuak zoriz zergatik aukeratu zituzten azaltzen dute.
+Carlos Beltránek eta Luis Miguel Pardok Smaleren 17. problemari heldu ziotenean, ekuazio polinomikoen sistemak ebazteko abiapuntuak zoriz zergatik aukeratu zituzten azaltzen dute.
 
 #### [Interview with David Cox](https://pikasle.com/pikasle/PIkasle06.pdf#page=10)
 
-Ricardo Grande, Josué Tonelli-Cueto · 6. zk. (2013), 10–12. or. · Ingelesez
+Ricardo Grande, Josué Tonelli-Cueto · 6. zk. (2013), 10–12. or. · Ingelesez · [Euskarazko itzulpena, 13–15. or.](https://pikasle.com/pikasle-eu.html#article-06-13)
 
-Bilboko Guggenheim museoko titaniozko xaflen kurbadura kalkulatzeko parametrizazio polinomikoak nola erabili zituzten azaltzen du.
+David Coxek Bilboko Guggenheim museoko titaniozko xaflen kurbadura kalkulatzeko parametrizazio polinomikoak nola erabili zituzten azaltzen du.
 
 #### [David Cox-ekiko elkarrizketa](https://pikasle.com/pikasle/PIkasle06.pdf#page=13)
 
-Ricardo Grande, Josué Tonelli-Cueto · Irene Llanaren euskarazko itzulpena · 6. zk. (2013), 13–15. or. · Euskaraz
+Ricardo Grande, Josué Tonelli-Cueto · Irene Llanaren euskarazko itzulpena · 6. zk. (2013), 13–15. or. · Euskaraz · [Ingelesezko jatorrizkoa, 10–12. or.](https://pikasle.com/pikasle-eu.html#article-06-10)
 
-Euskarazko itzulpen honetan, kongresu batean egindako galdera batetik abiatuta barietate torikoak nola eraiki zituen kontatzen du Coxek.
+Irene Llanaren euskarazko itzulpenean, kongresu batean egindako galdera batetik abiatuta barietate torikoak nola eraiki zituen kontatzen du David Coxek.
 
 #### [Interview with Christiane Rousseau](https://pikasle.com/pikasle/PIkasle07.pdf#page=10)
 
 Josué Tonelli-Cueto, Ricardo Grande · 7. zk. (2013), 10–11. or. · Ingelesez
 
-Epidemiak eta klima-aldaketa modelizatzeko matematikariek beste arloetako adituekin zergatik lan egin behar duten azaltzen du.
+Christiane Rousseauk Mathematics of Planet Earth 2013 aurkezten du eta epidemiak eta klima-aldaketa modelizatzeko zergatik behar den hainbat arlotako adituen lankidetza azaltzen du.
 
 #### [Entrevista a Manuel de León](https://pikasle.com/pikasle/PIkasle08.pdf#page=19)
 
 Josué Tonelli-Cueto · 8. zk. (2013), 19–20. or. · Gaztelaniaz
 
-ICMATeko zuzendariak Espainian finantzaketa egonkorra, epe luzeko ikerketa-proiektuak eta hautaketa-prozesu zorrotzak behar direla dio.
+Manuel de Leónek, garai hartan ICMATeko zuzendaria zenak, Espainian finantzaketa egonkorra, epe luzeko ikerketa-proiektuak eta hautaketa-prozesu zorrotzak behar direla dio.
 
 #### [Interview with Peter Neumann](https://pikasle.com/pikasle/PIkasle09.pdf#page=8)
 
 Ricardo Grande, Josué Tonelli-Cueto · 9. zk. (2014), 8–10. or. · Ingelesez
 
-Galoisen idazkiak ingelesera itzultzean, frantsesezko jatorrizkoa ondoan zergatik argitaratu zuen azaltzen du, historialariek biak alderatu ahal izateko.
+Peter Neumannek Évariste Galoisen idazkiak ingelesera itzultzean, frantsesezko jatorrizkoa ondoan zergatik argitaratu zuen azaltzen du, historialariek biak alderatu ahal izateko.
 
 #### [Interview with Ronald de Vore](https://pikasle.com/pikasle/PIkasle10.pdf#page=9)
 
 Josué Tonelli-Cueto, Ricardo Grande · 10. zk. (2014), 9–13. or. · Ingelesez
 
-Elkarrizketan aztertzen da nola laburtu erresonantzia magnetikoaren iraupena matematika erabiliz, irudiaren kalitatea galdu gabe.
+Ronald DeVorek azaltzen du nola laburtu daitezkeen erresonantzia magnetikoko azterketak *compressed sensing* teknikaren bidez, irudiaren kalitatea galdu gabe.
 
 ### Matematikak atala eta haren mutazioak
 
@@ -361,13 +361,13 @@ Hainbat adibidek erakusten dute nola egin batuketak, kenketak eta biderketak mai
 
 Irune Etxarri, Arantzazu Elorduizapatarietxe · 5. zk. (2012), 17–18. or. · Euskaraz
 
-Adibide batek erakusten du nola erabili XY katea katetik kanpoko gelaxka batean hautagai bat baztertzeko.
+Sudoku baten adibideak erakusten du nola erabili XY katea katetik kanpoko gelaxka batean hautagai bat baztertzeko.
 
 #### [Erdös y los inversos de los números primos](https://pikasle.com/pikasle/PIkasle06.pdf#page=16)
 
 Imanol Pérez · 6. zk. (2013), 16–17. or. · Gaztelaniaz
 
-Zenbaki osoak faktore lehenen arabera zenbatuz frogatzen da zenbaki lehenen alderantzizkoen batura dibergentea dela.
+Imanol Pérezek azaltzen du nola frogatu zuen Paul Erdősek zenbaki lehenen alderantzizkoen baturak dibergitzen duela, zenbaki osoak faktore lehenen arabera zenbatuz.
 
 #### [Platonismo y matemáticas. Visión general, axiomas y objetos matemáticos](https://pikasle.com/pikasle/PIkasle06.pdf#page=20)
 
@@ -379,19 +379,19 @@ Platonek uste zuen objektu matematikoak gizakiaren gogamenetik at existitzen zir
 
 Imanol Pérez · 7. zk. (2013), 12. or. · Gaztelaniaz
 
-Pisuaren eta tentsioaren arteko orekatik ondorioztatzen da bi puntutatik zintzilik dagoen kate uniformeak eratzen duen kurbaren ekuazioa.
+Pisuaren eta tentsioaren arteko orekatik abiatuta, kate zintzilikatuak eratzen duen katenariaren ekuazioa kosinu hiperbolikoaren bidez adierazten da.
 
 #### [abraMATabra](https://pikasle.com/pikasle/PIkasle07.pdf#page=13)
 
 Andrea Aresti, Julene Escudero · 7. zk. (2013), 13–14. or. · Euskaraz
 
-Probabilitatearen eta aritmetikaren bidez azaltzen dute nola egin bi karta-truku eta itxuraz oroimen aparta eskatzen duen beste truku bat.
+Andrea Arestik eta Julene Escuderok probabilitatea eta aritmetika erabiltzen dituzte bi karta-truku eta itxuraz oroimen aparta eskatzen duen beste truku bat azaltzeko.
 
 #### [Eboluzioa](https://pikasle.com/pikasle/PIkasle07.pdf#page=18)
 
 Jone Uria · 7. zk. (2013), 18–19. or. · Euskaraz
 
-Zortzi bertsok haurtzarotik helduarorako bidea zenbaki naturaletatik konplexuetarako bidearekin alderatzen dute.
+Jone Uriaren zortzi bertsok haurtzarotik helduarorako bidea zenbaki naturaletatik konplexuetarako bidearekin alderatzen dute.
 
 #### [Matematika Zineman](https://pikasle.com/pikasle/PIkasle08.pdf#page=21)
 
@@ -403,7 +403,7 @@ La habitación de Fermat filmeko Goldbachen aierua eta 21 filmeko karta-kontaket
 
 Víctor Manero · 9. zk. (2014), 11–12. or. · Gaztelaniaz
 
-Izar baten itxurazko desplazamendua sei hilabeteko tartean neurtuta, trigonometriaren bidez kalkula daiteke izarra zer distantziatara dagoen.
+Víctor Manerok izar baten distantzia paralaxiaren bidez nola kalkulatu azaltzen du, sei hilabeteko tartean izarraren itxurazko desplazamendua neurtuta.
 
 #### [Fantasiazko Eraikinak (I)](https://pikasle.com/pikasle/PIkasle09.pdf#page=13)
 
@@ -421,7 +421,7 @@ Delhiko Lotoaren Tenplua, Pekingo txori-habia itxurako estadioa eta Abu Dhabiko 
 
 Manuel Santos · 10. zk. (2014), 19–20. or. · Gaztelaniaz
 
-Poincaréren ustez, geometriako axiomak hitzarmenak dira, eta fisikak eta analisi matematikoak elkar aberasten dute.
+Henri Poincaréren ustez, geometriako axiomak hitzarmenak dira, eta fisikak eta analisi matematikoak elkar aberasten dute.
 
 ### Historian zeharreko ibilaldi bat
 
@@ -429,7 +429,7 @@ Poincaréren ustez, geometriako axiomak hitzarmenak dira, eta fisikak eta analis
 
 Irune Gurrutxaga, Aitziber Ibañez · 1. zk. (2011), 10–11. or. · Gaztelaniaz
 
-Agnesiren kalkulu-tratatua aurkezten du eta itzulpen baten ondorioz haren kurbari zergatik deitu zioten «sorgina» azaltzen du.
+Maria Gaetana Agnesiren kalkulu-tratatua aurkezten du eta itzulpen baten ondorioz haren kurbari zergatik deitu zioten «sorgina» azaltzen du.
 
 #### [Cubos, gotas de cristal y un perro terrorífico](https://pikasle.com/pikasle/PIkasle02.pdf#page=14)
 
@@ -441,13 +441,13 @@ Rupert printzeak apustu egin zuen kubo batean zuloa egin eta tamaina bereko best
 
 Aitziber Ibañez · 3. zk. (2012), 15–16. or. · Gaztelaniaz
 
-Nightingalek grafiko estatistikoak erabili zituen Parlamentuaren eta Viktoria erreginaren aurrean osasun-erreforma defendatzeko.
+Florence Nightingalek grafiko estatistikoak erabili zituen Parlamentuaren eta Viktoria erreginaren aurrean osasun-erreforma defendatzeko.
 
 #### [Emmy Noether: La madre del álgebra abstracta](https://pikasle.com/pikasle/PIkasle04.pdf#page=15)
 
 Josué Tonelli-Cueto · 4. zk. (2012), 15–16. or. · Gaztelaniaz
 
-Noetherren eskolak gogora ekartzeaz gain, simetriak eta kontserbazio-legeak lotzen dituen haren teorema aurkezten du artikuluak.
+Emmy Noetherren eskolak gogora ekartzeaz gain, simetriak eta kontserbazio-legeak lotzen dituen haren teorema aurkezten du artikuluak.
 
 #### [Paul Erdös ...el mago de Budapest](https://pikasle.com/pikasle/PIkasle05.pdf#page=19)
 
@@ -459,97 +459,95 @@ Erdős zenbakiak ikertzaile baten eta Paul Erdősen arteko egilekidetza-katerik 
 
 Aitziber Ibañez · 6. zk. (2013), 18–19. or. · Gaztelaniaz
 
-Biografiak Turingen konputazio-eredua, Bletchley Parken egindako lana eta homosexuala izateagatik jasan zuen jazarpena ditu hizpide.
+Biografiak Alan Turingen konputazio-eredua, Bletchley Parken egindako lana eta homosexuala izateagatik jasan zuen jazarpena ditu hizpide.
 
 #### [Srinivasa Ramanujan ...el genio de la intuición](https://pikasle.com/pikasle/PIkasle07.pdf#page=15)
 
 Irune Gurrutxaga · 7. zk. (2013), 15–17. or. · Gaztelaniaz
 
-Hardyri idatzitako gutun bati esker, Ramanujan Indiatik Cambridgera joan zen, eta han elkarrekin lan egin zuten.
+G. H. Hardyri idatzitako gutun bati esker, Srinivasa Ramanujan Indiatik Cambridgera joan zen, eta han elkarrekin lan egin zuten.
 
 #### [William Thurston: El visionario de la tercera dimensión](https://pikasle.com/pikasle/PIkasle08.pdf#page=24)
 
 Josué Tonelli-Cueto · 8. zk. (2013), 24–27. or. · Gaztelaniaz
 
-Hiru dimentsioko barietateetarako Thurstonen zortzi geometria-ereduek Dai Fujiwara diseinatzailearekin batera sortutako moda-bilduma inspiratu zuten.
+Hiru dimentsioko barietateetarako William Thurstonen zortzi geometria-ereduek Dai Fujiwara diseinatzailearekin batera sortutako moda-bilduma inspiratu zuten.
 
 #### [Stefan Banach](https://pikasle.com/pikasle/PIkasle09.pdf#page=16)
 
 Aitziber Ibañez · 9. zk. (2014), 16–18. or. · Gaztelaniaz
 
-Hugo Steinhausek kasualitatez entzun zuen Banach Lebesgueren integralaz hizketan, eta topaketa hartatik sortu zen elkarrekin idatzi zuten lehen artikulua.
+Hugo Steinhausek kasualitatez entzun zuen Stefan Banach Lebesgueren integralaz hizketan, eta topaketa hartatik sortu zen elkarrekin idatzi zuten lehen artikulua.
 
 #### [El Café Escocés](https://pikasle.com/pikasle/PIkasle10.pdf#page=17)
 
 Aitziber Ibañez · 10. zk. (2014), 17–18. or. · Gaztelaniaz
 
-Lviveko kafetegi batean, matematikariek 193 problema jaso zituzten koaderno batean eta sariak eskaini zituzten, garagardo batetik antzara bizi bateraino.
-
+Lviveko Eskoziar Kafetegian, matematikariek 193 problema jaso zituzten koaderno batean eta sariak eskaini zituzten, garagardo batetik antzara bizi bateraino.
 ## Txominen Sariketa
 
 Txomin Zukalaregik ikasturtez ikasturte zenbakitu zituen buruketak. Artxiboan 12 enuntziatu eta 11 ebazpen daude.
 
 ### 2011/12
 
-- [1. buruketa](https://pikasle.com/pikasle/PIkasle01.pdf#page=12) · 1. zk. (2011), 12–13. or. · Euskaraz & Gaztelaniaz  
+- [2011/12ko 1. buruketa](https://pikasle.com/pikasle/PIkasle01.pdf#page=12) · 1. zk. (2011), 12–13. or. · Euskaraz & Gaztelaniaz  
   Hamar zenbaki arrunt emanda, beti hauta al daitezke bat edo batzuk haien batura hamarren multiploa izan dadin?
-- [1. buruketaren ebazpena](https://pikasle.com/pikasle/PIkasle02.pdf#page=16) · 2. zk. (2011), 16. or. · Euskaraz & Gaztelaniaz  
+- [2011/12ko 1. buruketaren ebazpena](https://pikasle.com/pikasle/PIkasle02.pdf#page=16) · 2. zk. (2011), 16. or. · Euskaraz & Gaztelaniaz  
   Frogak hamar batura partzialen hondarrak alderatzen ditu, baturak hamarrez zatituta.
 
-- [2. buruketa](https://pikasle.com/pikasle/PIkasle02.pdf#page=17) · 2. zk. (2011), 17. or. · Euskaraz & Gaztelaniaz  
+- [2011/12ko 2. buruketa](https://pikasle.com/pikasle/PIkasle02.pdf#page=17) · 2. zk. (2011), 17. or. · Euskaraz & Gaztelaniaz  
   Ba al dago azalera bereko triangelu isoszele ez-kongruenteen infinitu bikote, baita aldeen luzerak zenbaki osoak badira ere?
-- [2. buruketaren ebazpena](https://pikasle.com/pikasle/PIkasle03.pdf#page=17) · 3. zk. (2012), 17. or. · Ingelesez  
-  Irudi batek erakusten du nola eraiki halako bi triangelu zenbaki oso positibo bakoitzerako.
+- [2011/12ko 2. buruketaren ebazpena](https://pikasle.com/pikasle/PIkasle03.pdf#page=17) · 3. zk. (2012), 17. or. · Ingelesez  
+  n zenbaki oso positibo bakoitzerako, irudiak azalera bereko bi triangelu isoszele ez-kongruente erakusten ditu, aldeen luzerak zenbaki osoak dituztela.
 
-- [3. buruketa](https://pikasle.com/pikasle/PIkasle03.pdf#page=18) · 3. zk. (2012), 18. or. · Euskaraz & Gaztelaniaz  
+- [2011/12ko 3. buruketa](https://pikasle.com/pikasle/PIkasle03.pdf#page=18) · 3. zk. (2012), 18. or. · Euskaraz & Gaztelaniaz  
   Hiruren multiplo positibo batetik abiatuta, zergatik lortzen da 153 zifren kuboak behin eta berriz batuta?
-- [3. buruketaren ebazpena](https://pikasle.com/pikasle/PIkasle03.pdf#page=19) · 3. zk. (2012), 19. or. · Euskaraz & Gaztelaniaz  
+- [2011/12ko 3. buruketaren ebazpena](https://pikasle.com/pikasle/PIkasle03.pdf#page=19) · 3. zk. (2012), 19. or. · Euskaraz & Gaztelaniaz  
   Hiruz zatigarria izateak eta kuboen baturaren goi-borne batek kasu kopuru finitu batera mugatzen dute froga.
 
-- [4. buruketa](https://pikasle.com/pikasle/PIkasle03.pdf#page=20) · 3. zk. (2012), 20. or. · Euskaraz & Gaztelaniaz  
+- [2011/12ko 4. buruketa](https://pikasle.com/pikasle/PIkasle03.pdf#page=20) · 3. zk. (2012), 20. or. · Euskaraz & Gaztelaniaz  
   Zenbat karratu perfektu dira n baino txikiagoak, eta lau zifrako zeinek dute aabb forma?
-- [4. buruketaren ebazpena](https://pikasle.com/pikasle/PIkasle04.pdf#page=17) · 4. zk. (2012), 17. or. · Euskaraz & Gaztelaniaz  
+- [2011/12ko 4. buruketaren ebazpena](https://pikasle.com/pikasle/PIkasle04.pdf#page=17) · 4. zk. (2012), 17. or. · Euskaraz & Gaztelaniaz  
   Ebazpenak gaztelaniazko enuntziatua zuzendu eta hamaikaren zatigarritasuna erabiltzen du lau zifrako karratuak aurkitzeko.
 
-- [5. buruketa](https://pikasle.com/pikasle/PIkasle04.pdf#page=18) · 4. zk. (2012), 18. or. · Euskaraz & Gaztelaniaz  
+- [2011/12ko 5. buruketa](https://pikasle.com/pikasle/PIkasle04.pdf#page=18) · 4. zk. (2012), 18. or. · Euskaraz & Gaztelaniaz  
   Lau zifrako zer zenbakik ematen dute zifrak alderantziz idatzita lortzen den zenbakia lauz biderkatuta?
-- [5. buruketaren ebazpena](https://pikasle.com/pikasle/PIkasle05.pdf#page=22) · 5. zk. (2012), 22. or. · Euskaraz & Gaztelaniaz  
+- [2011/12ko 5. buruketaren ebazpena](https://pikasle.com/pikasle/PIkasle05.pdf#page=22) · 5. zk. (2012), 22. or. · Euskaraz & Gaztelaniaz  
   Zifren paritateak eta biderketako bururakoek zehazten dituzte lehenik muturretako zifrak eta gero erdikoak.
 
 ### 2012/13
 
-- [1. buruketa](https://pikasle.com/pikasle/PIkasle05.pdf#page=25) · 5. zk. (2012), 25. or. · Euskaraz & Gaztelaniaz  
+- [2012/13ko 1. buruketa](https://pikasle.com/pikasle/PIkasle05.pdf#page=25) · 5. zk. (2012), 25. or. · Euskaraz & Gaztelaniaz  
   Nork irabaz dezake beti mahai biribil batean txanponak jarriz, erdian zuloa izan zein ez?
-- [1. buruketaren ebazpena](https://pikasle.com/pikasle/PIkasle05.pdf#page=26) · 5. zk. (2012), 26. or. · Euskaraz & Gaztelaniaz  
+- [2012/13ko 1. buruketaren ebazpena](https://pikasle.com/pikasle/PIkasle05.pdf#page=26) · 5. zk. (2012), 26. or. · Euskaraz & Gaztelaniaz  
   Simetria zentralari esker, jokaldi bakoitzari mahaiaren kontrako aldean erantzun dakioke.
 
-- [2. buruketa](https://pikasle.com/pikasle/PIkasle05.pdf#page=27) · 5. zk. (2012), 27. or. · Euskaraz & Gaztelaniaz  
+- [2012/13ko 2. buruketa](https://pikasle.com/pikasle/PIkasle05.pdf#page=27) · 5. zk. (2012), 27. or. · Euskaraz & Gaztelaniaz  
   Zein p zenbaki lehenetarako da 2ᵖ + p² ere zenbaki lehena?
-- [2. buruketaren ebazpena](https://pikasle.com/pikasle/PIkasle06.pdf#page=22) · 6. zk. (2013), 22. or. · Euskaraz & Gaztelaniaz  
-  Frogak 2 eta 3 banan-banan aztertzen ditu, eta 3 moduluko kongruentziak erabiltzen ditu gainerako zenbaki lehenetarako.
+- [2012/13ko 2. buruketaren ebazpena](https://pikasle.com/pikasle/PIkasle06.pdf#page=22) · 6. zk. (2013), 22. or. · Euskaraz & Gaztelaniaz  
+  Frogak p = 2 eta p = 3 kasuak banan-banan aztertzen ditu, eta 2ᵖ + p² adierazpena 3 moduluan gainerako zenbaki lehenetarako.
 
-- [3. buruketa](https://pikasle.com/pikasle/PIkasle06.pdf#page=23) · 6. zk. (2013), 23. or. · Euskaraz & Gaztelaniaz  
+- [2012/13ko 3. buruketa](https://pikasle.com/pikasle/PIkasle06.pdf#page=23) · 6. zk. (2013), 23. or. · Euskaraz & Gaztelaniaz  
   Laukizuzen berdinetako azkenak gainerakoetako bakoitzaren erdia baino gehiago estaltzen badu, orratz batek denak zeharka al ditzake?
-- [3. buruketaren ebazpena](https://pikasle.com/pikasle/PIkasle07.pdf#page=20) · 7. zk. (2013), 20. or. · Euskaraz & Gaztelaniaz  
+- [2012/13ko 3. buruketaren ebazpena](https://pikasle.com/pikasle/PIkasle07.pdf#page=20) · 7. zk. (2013), 20. or. · Euskaraz & Gaztelaniaz  
   Estalitako azalerari buruzko baldintzak bermatzen du azken orriaren erdigunea beste orri guztien barruan dagoela.
 
-- [4. buruketa](https://pikasle.com/pikasle/PIkasle07.pdf#page=21) · 7. zk. (2013), 21. or. · Euskaraz & Gaztelaniaz  
+- [2012/13ko 4. buruketa](https://pikasle.com/pikasle/PIkasle07.pdf#page=21) · 7. zk. (2013), 21. or. · Euskaraz & Gaztelaniaz  
   Zenbat batura haztatu behar dira zifra bakarreko n zenbaki oso, negatiboak izan daitezkeenak, asmatzeko?
-- [4. buruketaren ebazpena](https://pikasle.com/pikasle/PIkasle07.pdf#page=22) · 7. zk. (2013), 22. or. · Gaztelaniaz  
+- [2012/13ko 4. buruketaren ebazpena](https://pikasle.com/pikasle/PIkasle07.pdf#page=22) · 7. zk. (2013), 22. or. · Gaztelaniaz  
   19ren berreturek zenbakiak batura bakarrean kodetzen dituzte, eta doikuntza baten ondoren 19 oinarrian irakurtzen dira.
 
 ### 2013/14
 
-- [1. buruketa](https://pikasle.com/pikasle/PIkasle08.pdf#page=30) · 8. zk. (2013), 30. or. · Euskaraz & Gaztelaniaz  
+- [2013/14ko 1. buruketa](https://pikasle.com/pikasle/PIkasle08.pdf#page=30) · 8. zk. (2013), 30. or. · Euskaraz & Gaztelaniaz  
   Bi poltsatatik kolore desberdineko bolak atera ondoren, zer probabilitate dago hirugarrenetik bola zuri bat ateratzeko?
-- [1. buruketaren ebazpena](https://pikasle.com/pikasle/PIkasle09.pdf#page=19) · 9. zk. (2014), 19–20. or. · Ingelesez  
+- [2013/14ko 1. buruketaren ebazpena](https://pikasle.com/pikasle/PIkasle09.pdf#page=19) · 9. zk. (2014), 19–20. or. · Ingelesez  
   Ebazpenak zer poltsa geratzen den hartzen du kontuan, baina enuntziatuko bola zurien eta beltzen kopuruak trukatzen ditu.
 
-- [2. buruketa](https://pikasle.com/pikasle/PIkasle09.pdf#page=20) · 9. zk. (2014), 20. or. · Euskaraz & Gaztelaniaz  
+- [2013/14ko 2. buruketa](https://pikasle.com/pikasle/PIkasle09.pdf#page=20) · 9. zk. (2014), 20. or. · Euskaraz & Gaztelaniaz  
   Euroak ilaran eskuz esku pasatu ondoren, azken saldoetatik abiatuta, kalkulatu zenbat lagun ziren eta zenbat zuen bakoitzak hasieran.
-- [2. buruketaren ebazpena](https://pikasle.com/pikasle/PIkasle09.pdf#page=21) · 9. zk. (2014), 21. or. · Ingelesez  
+- [2013/14ko 2. buruketaren ebazpena](https://pikasle.com/pikasle/PIkasle09.pdf#page=21) · 9. zk. (2014), 21. or. · Ingelesez  
   Txanda bakoitzeko saldoek ekuazio bat ematen dute lagun kopurua eta hasierako diru kopururik txikiena kalkulatzeko.
 
-- [3. buruketa](https://pikasle.com/pikasle/PIkasle09.pdf#page=22) · 9. zk. (2014), 22. or. · Euskaraz & Gaztelaniaz  
-  n zifra, batuketak, biderketak eta berreketak erabiliz, aurkitu lor daitekeen zenbakirik handiena eta eman lortu ezin den txikienaren borneak.
-- Artxiboan ez dago buruketa honen ebazpenik.
+- [2013/14ko 3. buruketa](https://pikasle.com/pikasle/PIkasle09.pdf#page=22) · 9. zk. (2014), 22. or. · Euskaraz & Gaztelaniaz  
+  n zifra, batuketak, biderketak eta berreketak erabiliz, aurkitu lor daitekeen zenbakirik handiena eta eman lortu ezin den txikienaren borneak. Artxiboan ez dago 2013/14ko 3. buruketaren ebazpenik.

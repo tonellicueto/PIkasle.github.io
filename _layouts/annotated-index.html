@@ -68,9 +68,51 @@
   </head>
   <body>
     <div class="container-lg px-3 my-5 markdown-body">
-      <p class="archive-name"><a href="{{ page.archive }}">PIkasle.github.io</a></p>
+      <p class="archive-name"><a href="{{ page.archive }}">pikasle.com</a></p>
       {% comment %}The HTML link in the raw Markdown would point back to this page.{% endcomment %}
-      {{ content | remove_first: html_link }}
+      {% comment %}
+        All three indexes use the same print citations. Read the issue and
+        starting page from each PDF link so a wording change cannot renumber
+        an entry. Leave Kramdown's heading IDs available for older bookmarks.
+        Each h4 begins an entry, and the contest lists follow year headings.
+      {% endcomment %}
+      {%- assign contents = content | remove_first: html_link -%}
+      {%- assign blocks = contents | split: '<h' -%}
+      {%- for block in blocks -%}
+        {%- assign level = block | slice: 0, 2 -%}
+        {%- if forloop.first -%}
+          {{ block }}
+        {%- elsif level == '4 ' -%}
+          {%- assign pdf = block | split: 'href="' | slice: 1 | first | split: '"' | first -%}
+          {%- assign issue = pdf | split: 'PIkasle' | last | split: '.pdf' | first -%}
+          {%- assign start = pdf | split: '#page=' | last | prepend: '0' | slice: -2, 2 -%}
+          {%- assign key = issue | append: '-' | append: start -%}
+          {%- assign heading = block | split: 'id="' | slice: 1 | first | split: '"' | first -%}
+          {% comment %}Language of the printed title, which can differ from the text.{% endcomment %}
+          {%- case key -%}
+            {%- when '05-09', '08-07', '10-06', '06-10', '07-10', '09-08', '10-09' -%}
+              {%- assign title_lang = 'en' -%}
+            {%- when '08-10', '09-05', '06-13', '03-13', '04-12', '05-17', '07-13', '07-18', '08-21', '09-13', '10-14' -%}
+              {%- assign title_lang = 'eu' -%}
+            {%- else -%}
+              {%- assign title_lang = 'es' -%}
+          {%- endcase -%}
+          <article id="article-{{ key }}" aria-labelledby="{{ heading }}">
+            <h4 lang="{{ title_lang }}" {{ block | remove_first: '4 ' | rstrip }}
+          </article>
+        {% elsif level == '3 ' and block contains '<li>' and block contains '.pdf#page=' -%}
+          {%- assign items = block | split: '<li>' -%}
+          <h{{ items | first }}
+          {%- for item in items offset:1 -%}
+            {%- assign pdf = item | split: 'href="' | slice: 1 | first | split: '"' | first -%}
+            {%- assign issue = pdf | split: 'PIkasle' | last | split: '.pdf' | first -%}
+            {%- assign start = pdf | split: '#page=' | last | prepend: '0' | slice: -2, 2 -%}
+            <li id="article-{{ issue }}-{{ start }}">{{ item }}
+          {%- endfor -%}
+        {%- else -%}
+          <h{{ block }}
+        {%- endif -%}
+      {%- endfor %}
     </div>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
     <script>anchors.add();</script>
