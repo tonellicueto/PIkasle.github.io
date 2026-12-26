@@ -1,0 +1,78 @@
+---
+---
+{%- assign canonical = page.url | prepend: 'https://pikasle.com' -%}
+{%- assign locales = 'en_US,es_ES,eu_ES' | split: ',' -%}
+{%- capture html_link %} · <a href="{{ canonical }}">HTML</a>{% endcapture -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.title | escape }}</title>
+    <meta name="description" content="{{ page.description | escape }}">
+    <link rel="canonical" href="{{ canonical }}">
+    <link rel="alternate" hreflang="en" href="https://pikasle.com/pikasle.html">
+    <link rel="alternate" hreflang="es" href="https://pikasle.com/pikasle-es.html">
+    <link rel="alternate" hreflang="eu" href="https://pikasle.com/pikasle-eu.html">
+    <link rel="alternate" hreflang="x-default" href="https://pikasle.com/pikasle.html">
+    <link rel="alternate" type="text/markdown" href="https://pikasle.com/{{ page.name }}">
+    <link rel="describedby" type="text/plain" href="https://pikasle.com/llms.txt">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="πkasle">
+    <meta property="og:locale" content="{{ page.locale }}">
+    {% for locale in locales %}{% unless locale == page.locale -%}
+    <meta property="og:locale:alternate" content="{{ locale }}">
+    {% endunless %}{% endfor -%}
+    <meta property="og:url" content="{{ canonical }}">
+    <meta property="og:title" content="{{ page.title | escape }}">
+    <meta property="og:description" content="{{ page.description | escape }}">
+    <meta property="og:image" content="https://pikasle.com/pikasle/fotogrupo2013red.jpg">
+    <meta property="og:image:width" content="499">
+    <meta property="og:image:height" content="274">
+    <meta property="og:image:alt" content="{{ page.image_alt | escape }}">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:site" content="@pikasle">
+    <meta name="twitter:title" content="{{ page.title | escape }}">
+    <meta name="twitter:description" content="{{ page.description | escape }}">
+    <meta name="twitter:image" content="https://pikasle.com/pikasle/fotogrupo2013red.jpg">
+    <meta name="twitter:image:alt" content="{{ page.image_alt | escape }}">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "@id": "{{ canonical }}#webpage",
+      "url": "{{ canonical }}",
+      "name": {{ page.title | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "inLanguage": {{ page.lang | jsonify }},
+      "isPartOf": {"@id": "https://pikasle.com/#website"},
+      "about": {"@id": "https://pikasle.com/#periodical"},
+      "isAccessibleForFree": true
+    }
+    </script>
+    <link rel="stylesheet" href="/assets/css/style.css{% if site.github.build_revision %}?v={{ site.github.build_revision }}{% endif %}">
+    <style>
+      /* Match Primer's original masthead without adding a second h1. */
+      .markdown-body .archive-name {
+        margin: 0 0 16px;
+        padding-bottom: .3em;
+        font-size: 2em;
+        font-weight: 600;
+        line-height: 1.25;
+        border-bottom: 1px solid #eaecef;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container-lg px-3 my-5 markdown-body">
+      <p class="archive-name"><a href="{{ page.archive }}">PIkasle.github.io</a></p>
+      {% comment %}The HTML link in the raw Markdown would point back to this page.{% endcomment %}
+      {{ content | remove_first: html_link }}
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
+    <script>anchors.add();</script>
+  </body>
+</html>

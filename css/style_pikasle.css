@@ -114,6 +114,22 @@ span a, span a:active, span a:hover{
 }
 
 
+/* Keep the article-list introduction unchanged until the link is used. */
+#listaarticulos a.annotated-index {
+  color: inherit;
+  text-decoration: none;
+}
+
+#listaarticulos a.annotated-index:hover,
+#listaarticulos a.annotated-index:focus {
+  text-decoration: underline;
+}
+
+#listaarticulos a.annotated-index:focus-visible {
+  outline: 2px solid #0071a9;
+  outline-offset: 2px;
+}
+
 /* Original MathJax 2.7.5 TeX math italic font. License in ../fonts/OFL.txt. */
 @font-face {
   font-family: "PIkasle Math";

@@ -10,7 +10,8 @@
 
 - [Magazine archive](https://pikasle.com/) — All ten PDFs, interviews, mathematical articles, reviews and Txominen Sariketa, the problem contest run by Txomin Zukalaregi.
 - [About the magazine](https://pikasle.com/#descripcion) — The magazine introduced mathematics to general readers and published more technical articles for university students. Most contributions were in Spanish or Basque, with some in English. 10 online issues (ISSN 2174-9027) and 3 print issues (ISSN 2255-5714, legal deposit BI 305-2013). Both editions were free.
-- [Annotated index](https://pikasle.com/pikasle.md) — Summaries and page links for 66 articles, interviews and reviews, 12 problems and 11 solutions.
+- [Annotated index](https://pikasle.com/pikasle.html) — Summaries and page links for 66 articles, interviews and reviews, 12 problems and 11 solutions.
+- [Annotated index in Markdown](https://pikasle.com/pikasle.md)
 - [History](https://pikasle.com/#historia) — Ricardo Grande and Josué Tonelli-Cueto started the magazine after discussions with Marta Macho-Stadler. Maitane Amor proposed the name, combining π with the Basque word *ikasle* (student).
 - [Marta Macho-Stadler · Matemáticas y sus fronteras (2012)](https://www.madrimasd.org/blogs/matematicas/2012/05/12/134002) — The magazine’s origins, as described by a member of its advisory board.
 - [Editorial team and contributors](https://pikasle.com/#personas) — Ricardo Grande and Josué Tonelli-Cueto edited the magazine. Imanol Pérez and Manuel Santos joined the editorial committee in 2014.
@@ -39,7 +40,8 @@
 
 - [Archivo de la revista](https://pikasle.com/pikasle_es.html) — Los diez PDF, entrevistas, artículos de matemáticas, reseñas y Txominen Sariketa, el concurso de problemas de Txomin Zukalaregi.
 - [Sobre la revista](https://pikasle.com/pikasle_es.html#descripcion) — La revista acercaba las matemáticas al público general y publicaba artículos más técnicos para estudiantes universitarios. La mayoría de los textos se escribieron en castellano o euskera y algunos en inglés. 10 números digitales (ISSN 2174-9027) y 3 impresos (ISSN 2255-5714, depósito legal BI 305-2013). Ambas ediciones eran gratuitas.
-- [Índice comentado](https://pikasle.com/pikasle-es.md) — Resúmenes y enlaces a las páginas de 66 artículos, entrevistas y reseñas, 12 problemas y 11 soluciones.
+- [Índice comentado](https://pikasle.com/pikasle-es.html) — Resúmenes y enlaces a las páginas de 66 artículos, entrevistas y reseñas, 12 problemas y 11 soluciones.
+- [Índice comentado en Markdown](https://pikasle.com/pikasle-es.md)
 - [Historia](https://pikasle.com/pikasle_es.html#historia) — Ricardo Grande y Josué Tonelli-Cueto pusieron en marcha la revista tras conversar con Marta Macho-Stadler. Maitane Amor propuso el nombre, que combina π con la palabra vasca *ikasle* (estudiante).
 - [Marta Macho-Stadler · Matemáticas y sus fronteras (2012)](https://www.madrimasd.org/blogs/matematicas/2012/05/12/134002) — Orígenes de la revista según una integrante de su comité asesor.
 - [Equipo editorial y colaboradores](https://pikasle.com/pikasle_es.html#personas) — Ricardo Grande y Josué Tonelli-Cueto editaron la revista. Imanol Pérez y Manuel Santos se incorporaron al comité editorial en 2014.
@@ -68,7 +70,8 @@
 
 - [Aldizkariaren artxiboa](https://pikasle.com/pikasle_eus.html) — Hamar PDFak, elkarrizketak, matematikako artikuluak, liburu iruzkinak eta Txomin Zukalaregiren buruketa lehiaketa, Txominen Sariketa.
 - [Aldizkariari buruz](https://pikasle.com/pikasle_eus.html#descripcion) — Aldizkariak matematika jendeari hurbiltzea zuen helburu. Unibertsitateko ikasleentzako artikulu teknikoagoak ere argitaratu zituen. Testu gehienak gaztelaniaz edo euskaraz idatzi ziren, eta batzuk ingelesez. 10 zenbaki sarean (ISSN 2174-9027) eta 3 paperean (ISSN 2255-5714, lege gordailua BI 305-2013). Bi edizioak doakoak ziren.
-- [Aurkibide iruzkindua](https://pikasle.com/pikasle-eu.md) — 66 testuren (artikuluak, elkarrizketak eta iruzkinak), 12 buruketaren eta 11 ebazpenen laburpenak eta orrialdeetarako estekak.
+- [Aurkibide iruzkindua](https://pikasle.com/pikasle-eu.html) — 66 testuren (artikuluak, elkarrizketak eta iruzkinak), 12 buruketaren eta 11 ebazpenen laburpenak eta orrialdeetarako estekak.
+- [Aurkibide iruzkindua Markdown formatuan](https://pikasle.com/pikasle-eu.md)
 - [Historia](https://pikasle.com/pikasle_eus.html#historia) — Ricardo Grandek eta Josué Tonelli-Cuetok abiatu zuten aldizkaria, Marta Macho-Stadlerrekin hitz egin ondoren. Maitane Amorrek proposatu zuen izena, π ikurra eta *ikasle* hitza uztartuz.
 - [Marta Macho-Stadler · Matemáticas y sus fronteras (2012)](https://www.madrimasd.org/blogs/matematicas/2012/05/12/134002) — Aldizkariaren sorrera, Aholkulari Batzordeko kide batek kontatua.
 - [Erredakzio taldea eta laguntzaileak](https://pikasle.com/pikasle_eus.html#personas) — Ricardo Grandek eta Josué Tonelli-Cuetok editatu zuten aldizkaria. Imanol Pérez eta Manuel Santos 2014an sartu ziren erredakzio batzordean.

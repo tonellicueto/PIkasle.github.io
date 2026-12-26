@@ -1,0 +1,36 @@
+# GitHub Pages publishes each Markdown source and also renders it as HTML.
+# Limit the index layout to these three files.
+defaults:
+  - scope:
+      path: "pikasle.md"
+      type: "pages"
+    values:
+      layout: annotated-index
+      lang: "en"
+      locale: "en_US"
+      title: "πkasle (PIkasle) — Annotated index"
+      description: "The ten issues of πkasle (2011–2014) with summaries and links to the original pages of articles, interviews, reviews, problems and solutions."
+      image_alt: "The πkasle team at the end of the 2012–13 academic year"
+      archive: "https://pikasle.com/"
+  - scope:
+      path: "pikasle-es.md"
+      type: "pages"
+    values:
+      layout: annotated-index
+      lang: "es"
+      locale: "es_ES"
+      title: "πkasle (PIkasle) — Índice comentado"
+      description: "Los diez números de πkasle (2011–2014) con resúmenes y enlaces a las páginas originales de los artículos, entrevistas, reseñas, problemas y soluciones."
+      image_alt: "El equipo de πkasle a finales del curso 2012–2013"
+      archive: "https://pikasle.com/pikasle_es.html"
+  - scope:
+      path: "pikasle-eu.md"
+      type: "pages"
+    values:
+      layout: annotated-index
+      lang: "eu"
+      locale: "eu_ES"
+      title: "πkasle (PIkasle) — Aurkibide iruzkindua"
+      description: "πkasle aldizkariaren hamar zenbakiak (2011–2014), artikuluen, elkarrizketen, iruzkinen, buruketen eta ebazpenen laburpenekin eta jatorrizko orrialdeetarako estekekin."
+      image_alt: "πkasle taldea 2012–2013 ikasturtearen amaieran"
+      archive: "https://pikasle.com/pikasle_eus.html"

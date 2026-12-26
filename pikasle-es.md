@@ -1,6 +1,6 @@
 # πkasle (PIkasle) — Índice comentado
 
-[Archivo de la revista](https://pikasle.com/pikasle_es.html) · [English](https://pikasle.com/pikasle.md) · [Euskara](https://pikasle.com/pikasle-eu.md)
+[Archivo de la revista](https://pikasle.com/pikasle_es.html) · [English](https://pikasle.com/pikasle.html) · [Euskara](https://pikasle.com/pikasle-eu.html) · [HTML](https://pikasle.com/pikasle-es.html)
 
 πkasle (PIkasle) fue una revista de matemáticas editada por estudiantes de la Universidad del País Vasco (UPV/EHU). Sus diez números están fechados entre octubre de 2011 y junio de 2014. La revista acercaba las matemáticas al público general y publicaba artículos más técnicos para estudiantes universitarios. La mayoría de los textos se escribieron en castellano o euskera y algunos en inglés.
 

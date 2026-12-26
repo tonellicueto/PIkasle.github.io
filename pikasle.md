@@ -1,6 +1,6 @@
 # πkasle (PIkasle) — Annotated index
 
-[Magazine archive](https://pikasle.com/) · [Castellano](https://pikasle.com/pikasle-es.md) · [Euskara](https://pikasle.com/pikasle-eu.md)
+[Magazine archive](https://pikasle.com/) · [Castellano](https://pikasle.com/pikasle-es.html) · [Euskara](https://pikasle.com/pikasle-eu.html) · [HTML](https://pikasle.com/pikasle.html)
 
 πkasle (PIkasle) was a mathematics magazine run by students at the University of the Basque Country (UPV/EHU). Its ten issues carry dates from October 2011 to June 2014. The magazine introduced mathematics to general readers and published more technical articles for university students. Most contributions were in Spanish or Basque, with some in English.
 

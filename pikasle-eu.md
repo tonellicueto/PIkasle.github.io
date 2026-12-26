@@ -1,6 +1,6 @@
 # πkasle (PIkasle) — Aurkibide iruzkindua
 
-[Aldizkariaren artxiboa](https://pikasle.com/pikasle_eus.html) · [English](https://pikasle.com/pikasle.md) · [Castellano](https://pikasle.com/pikasle-es.md)
+[Aldizkariaren artxiboa](https://pikasle.com/pikasle_eus.html) · [English](https://pikasle.com/pikasle.html) · [Castellano](https://pikasle.com/pikasle-es.html) · [HTML](https://pikasle.com/pikasle-eu.html)
 
 πkasle (PIkasle) Euskal Herriko Unibertsitateko (UPV/EHU) ikasleek editatutako matematika aldizkaria izan zen. Hamar zenbakiek 2011ko urritik 2014ko ekainera bitarteko datak dituzte. Aldizkariak matematika jendeari hurbiltzea zuen helburu. Unibertsitateko ikasleentzako artikulu teknikoagoak ere argitaratu zituen. Testu gehienak gaztelaniaz edo euskaraz idatzi ziren, eta batzuk ingelesez.
 
