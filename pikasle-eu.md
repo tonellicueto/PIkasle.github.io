@@ -13,6 +13,7 @@ Ricardo Grandek eta Josué Tonelli-Cuetok abiatu zuten aldizkaria, Marta Macho-S
 *Campusa*, 79. zk. (2012ko uztaila), 36. or. — «Pikasle, las matemáticas accesibles» elkarrizketan, sortzaileek azaldu zuten nola sortu zen πkasle eta nola piztu nahi zuten irakurleen jakin-mina.
 
 UPV/EHUko Zientzia eta Teknologia Fakultateak eta Matematika eta Aplikazioak UFI 11/52k finantzatu zuten aldizkaria. 10 zenbaki sarean (ISSN 2174-9027) eta 3 paperean (ISSN 2255-5714, lege gordailua BI 305-2013). Bi edizioak doakoak ziren. [Finantzaketa · 10. zk., 2. or.](https://pikasle.com/pikasle/PIkasle10.pdf#page=2)
+{: #funding}
 
 UFI 11/52k paperezko edizioa finantzatzen lagundu zuen. Aleak doan banatu ziren UPV/EHUko matematikako ikasleen artean. Zenbaki inprimatuak eta digitalak ez zetozen guztiz bat. Paperezko bigarren zenbakiak 7. zenbaki digitalaren azal bera zuen, eta hirugarrenak, berriz, 9. zenbaki digitalarena. [Azalen diseinua](https://pikasle.com/pikasle_eus.html#misc)
 
@@ -29,12 +30,13 @@ Marta Macho-Stadlerrek, aldizkariko Aholkulari Batzordeko kideak, idatzi zituen 
 ## [Sariak eta aitortzak](https://pikasle.com/pikasle_eus.html#recon)
 
 - [2012 · ZTFNews](https://ztfnews.wordpress.com/2012/11/29/pikasle-primer-premio-en-la-modalidad-de-ciencia-al-alumnado-que-mejor-haya-difundido-la-imagen-de-la-upvehu/) — Lehen saria Zientzien arloan, UPV/EHUren irudia zabaltzen lagundu duten ikasleentzako sarien hirugarren edizioan.
-- 2013 — Ohorezko aipamena hedabideetako zientzia dibulgazioaren arloan, Ciencia en Acción sariketaren XIV. edizioan. Epaimahaiak nabarmendu zuen πkasle fakultateko matematikako jardueren eta matematikaren munduko beste albiste batzuen berri emateko gune bihurtu zela. [Europa Press (2013-07-05)](https://www.europapress.es/euskadi/noticia-concurso-ciencia-accion-premia-obra-teatro-son-raras-mujeres-talento-revista-pikasle-20130705192606.html) · [El País (2015-04-13)](https://elpais.com/ccaa/2015/04/13/paisvasco/1428933889_198265.html) · [UPV/EHU (2013)](https://www.ehu.eus/eu/web/bizkaia/albisteak/-/asset_publisher/2pDO/content/noticia_ciencia-en-accion)
+- {: #recognition} 2013 — Ohorezko aipamena hedabideetako zientzia dibulgazioaren arloan, Ciencia en Acción sariketaren XIV. edizioan. Epaimahaiak nabarmendu zuen πkasle fakultateko matematikako jardueren eta matematikaren munduko beste albiste batzuen berri emateko gune bihurtu zela. [Europa Press (2013-07-05)](https://www.europapress.es/euskadi/noticia-concurso-ciencia-accion-premia-obra-teatro-son-raras-mujeres-talento-revista-pikasle-20130705192606.html) · [El País (2015-04-13)](https://elpais.com/ccaa/2015/04/13/paisvasco/1428933889_198265.html) · [UPV/EHU (2013)](https://www.ehu.eus/eu/web/bizkaia/albisteak/-/asset_publisher/2pDO/content/noticia_ciencia-en-accion)
 - [UPV/EHU (2013-12-20)](https://www.ehu.eus/eu/web/bizkaia/albisteak/-/asset_publisher/2pDO/content/noticia_lansquenete) — 2013ko abenduaren 20an, Zientzia eta Teknologia Fakultateak πkasleko ikasleen lana aitortu zuen.
 
 ## [Jarduerak](https://pikasle.com/pikasle_eus.html#actividades)
 
 [Eleberri Infinitesimalen Lehiaketa](https://pikasle.com/pikasle_eus.html#infinitesimales) — Gehienez 37 hitz erabil zitezkeen. Oihane Ruiz Díazek irabazi zuen gaztelaniaz «Un...todo» lanarekin, eta Mari Joxe Azurtza Sorrondegik euskaraz «Nire bektore zuzentzailea: zatoz.» lanarekin. [Kontakizun irabazleak (3. zk., 12. or.)](https://pikasle.com/pikasle/PIkasle03.pdf#page=12)
+{: #short-story-contest}
 
 - [ZTFNews · Oinarriak eta deialdia](https://ztfnews.wordpress.com/2011/11/05/concurso-de-relatos-infinitesimales/)
 - [Gaussianos · Emaitzak 3. zenbakian](https://www.gaussianos.com/pikasle-revista-online-de-matematicas-hecha-por-estudiantes-de-la-upvehu/)
@@ -42,12 +44,14 @@ Marta Macho-Stadlerrek, aldizkariko Aholkulari Batzordeko kideak, idatzi zituen 
 [Elhuyar · Matematikari euskaldunak nonahi (2013-12-01)](https://zientzia.eus/artikuluak/matematikari-euskaldunak-nonahi/) — 2013ko uztailaren 18an, Ricardo Grandek πkasle aurkeztu zuen Eibarko Matematikari Euskaldunen I. Topaketan, «Matematika komunikabideetan» mahai-inguruan.
 
 [Martin Gardner Celebration of Mind](https://pikasle.com/pikasle_eus.html#celebrationofmind) — 2013ko urriaren 23an, Martin Gardnerren urtebetetzea ospatu zuten Leioan, buruhauste, magia eta papiroflexia bidez. Nerea Arrartek eta Adiran Garaizarrek Gardnerri buruzko flexikubo batekin irabazi zuten lehiaketa.
+{: #gardner-celebration}
 
 - [ZTFNews · 2013ko egitaraua](https://ztfnews.wordpress.com/2013/10/11/pikasles-martin-gardner-celebration-of-mind/) · [Argazkiak](https://ztfnews.wordpress.com/2013/10/23/intenso-dia-en-la-ztf-fct-celebrando-a-martin-gardner/)
 - [Activa Tu Neurona · Leioako kronika](https://activatuneurona.com/2013/10/23/es-complicado-resolver-un-puzle-de-dos-piezas/) · [Irratsaioa](https://activatuneurona.com/2013/11/11/hay-mas-bosones-ademas-del-higgs-sigue-la-busqueda-de-la-particula-de-dios/)
-- [ZTFNews · Flexikubo irabazlea](https://ztfnews.wordpress.com/2014/01/23/un-flexicubo-de-premio/)
+- {: #flexicube} [ZTFNews · Flexikubo irabazlea](https://ztfnews.wordpress.com/2014/01/23/un-flexicubo-de-premio/)
 
 [Matemagia tailerra](https://pikasle.com/pikasle_eus.html#workshopmagic) — Juan Carlos Ruiz de Arcautek 2014ko apirilaren 9an eman zuen lehen saioa, eta Pedro Alegríak apirilaren 30ean bigarrena.
+{: #mathematical-magic}
 
 - [ZTFNews · Tailerraren datak eta hizlariak](https://ztfnews.wordpress.com/2014/03/29/pikasles-mathematics-magic-and-mystery-workshop/)
 - [Activa Tu Neurona · Lehen saioa, Juan Carlos Ruiz de Arcauterekin](https://activatuneurona.com/2014/04/10/la-magia-de-los-numeros/)
@@ -70,7 +74,7 @@ Sareko lan hauek ez dira aldizkariaren hamar zenbakietakoak.
 
 PDF bakoitzaren ondoko estekek blogetako edo Espainiako Matematikako Errege Elkartearen (RSME) buletineko albisteetara daramate. Parentesi arteko datak albisteenak dira.
 
-- [1. zenbakia · 2011ko Urria](https://pikasle.com/pikasle/PIkasle01.pdf) · [ZTFNews (2011-10-29)](https://ztfnews.wordpress.com/2011/10/29/primer-numero-de-la-revista-pikasle/) · [Boletín de la RSME 290, 5. or.](https://www.rsme.es/wp-content/uploads/2006/06/Boletin290.pdf#page=5)
+- {: #media-coverage} [1. zenbakia · 2011ko Urria](https://pikasle.com/pikasle/PIkasle01.pdf) · [ZTFNews (2011-10-29)](https://ztfnews.wordpress.com/2011/10/29/primer-numero-de-la-revista-pikasle/) · [Boletín de la RSME 290, 5. or.](https://www.rsme.es/wp-content/uploads/2006/06/Boletin290.pdf#page=5)
 - [2. zenbakia · 2011ko Azaroa-Abendua](https://pikasle.com/pikasle/PIkasle02.pdf) · [Gaussianos (2012-04-06, 1.–3. zenbakiak)](https://www.gaussianos.com/pikasle-revista-online-de-matematicas-hecha-por-estudiantes-de-la-upvehu/)
 - [3. zenbakia · 2012ko Urtarrila-Otsaila](https://pikasle.com/pikasle/PIkasle03.pdf) · [ZTFNews (2012-03-06)](https://ztfnews.wordpress.com/2012/03/06/pikasle-publica-su-tercer-numero/) · [Boletín de la RSME 307, 5. or.](https://www.rsme.es/wp-content/uploads/2006/06/Boletin307.pdf#page=5)
 - [4. zenbakia · 2012ko Martxoa-Apirila](https://pikasle.com/pikasle/PIkasle04.pdf) · [ZTFNews (2012-05-10)](https://ztfnews.wordpress.com/2012/05/10/pikasle-no-hay-tres-sin-cuatro/) · [Gaussianos (2012-05-13)](https://www.gaussianos.com/numero-4-de-la-revista-online-de-matematicas-pikasle/) · [Boletín de la RSME 313, 5. or.](https://www.rsme.es/wp-content/uploads/2006/06/Boletin313.pdf#page=5)
@@ -80,6 +84,7 @@ PDF bakoitzaren ondoko estekek blogetako edo Espainiako Matematikako Errege Elka
 - [8. zenbakia · 2013ko Iraila-Urria](https://pikasle.com/pikasle/PIkasle08.pdf) · [ZTFNews (2013-11-15)](https://ztfnews.wordpress.com/2013/11/15/el-numero-8-de-pikasle-ha-salido-casi-con-toda-probabilidad/) · [Gaussianos (2013-11-21)](https://www.gaussianos.com/numero-8-de-la-revista-online-de-matematicas-pikasle/) · [Boletín de la RSME 381, 6. or.](https://www.rsme.es/wp-content/uploads/2006/06/Boletin381.pdf#page=6)
 - [9. zenbakia · 2013ko Azaroa-Abendua/2014ko Urtarrila](https://pikasle.com/pikasle/PIkasle09.pdf) · [ZTFNews (2014-02-16)](https://ztfnews.wordpress.com/2014/02/16/el-numero-9-de-pikasle-llega-envuelto-en-misterio/) · [Gaussianos (2014-02-17)](https://www.gaussianos.com/numero-9-de-la-revista-online-de-matematicas-pikasle/) · [Boletín de la RSME 392, 7. or.](https://www.rsme.es/wp-content/uploads/2006/06/Boletin392.pdf#page=7)
 - [10. zenbakia · 2014ko Urtarrila/2014ko Ekaina](https://pikasle.com/pikasle/PIkasle10.pdf) · [Gaussianos (2014-11-11)](https://www.gaussianos.com/numero-10-de-la-revista-online-de-matematicas-pikasle/) · [ZTFNews (2014-11-11)](https://ztfnews.wordpress.com/2014/11/11/un-10-para-la-revista-pikasle/) · [Boletín de la RSME 424, 5. or.](https://www.rsme.es/wp-content/uploads/2006/06/Boletin424.pdf#page=5)
+{: #dissemination}
 
 [St. Patrick’s English School (2013-02-28)](https://st-patricks.com/web/es/noticias/platonismo-y-matematicas) — St. Patrick’s English Schoolek Manuel Santos ikasle ohiaren platonismoari eta matematikari buruzko artikulua nabarmendu zuen (6. zk., 20–21. or.).
 

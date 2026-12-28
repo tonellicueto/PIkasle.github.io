@@ -114,18 +114,23 @@ span a, span a:active, span a:hover{
 }
 
 
-/* Keep the article-list introduction unchanged until the link is used. */
-#listaarticulos a.annotated-index {
+/* Index references keep the surrounding typography, including on hover. */
+#listaarticulos a.annotated-index,
+a.annotated-index {
   color: inherit;
+  font-style: inherit;
+  font-variant: inherit;
   text-decoration: none;
 }
 
+a.annotated-index:hover,
+a.annotated-index:focus,
 #listaarticulos a.annotated-index:hover,
 #listaarticulos a.annotated-index:focus {
   text-decoration: underline;
 }
 
-#listaarticulos a.annotated-index:focus-visible {
+a.annotated-index:focus-visible {
   outline: 2px solid #0071a9;
   outline-offset: 2px;
 }
