@@ -6,15 +6,22 @@
 
 - [Magazine archive](https://pikasle.com/): All ten PDFs, interviews, mathematical articles, reviews and Txominen Sariketa, the problem contest run by Txomin Zukalaregi.
 - [About the magazine](https://pikasle.com/#descripcion): The magazine introduced mathematics to general readers and published more technical articles for university students. Most contributions were in Spanish or Basque, with some in English. 10 online issues (ISSN 2174-9027) and 3 print issues (ISSN 2255-5714, legal deposit BI 305-2013). Both editions were free.
+- [Cover designs](https://pikasle.com/#misc): The print and digital issues differed. The second and third print issues shared their front covers with digital issues 7 and 9, respectively.
+- [ZTFNews (2012-05-10)](https://ztfnews.wordpress.com/2012/05/10/pikasle-no-hay-tres-sin-cuatro/): πkasle was available on Issuu and as downloadable PDFs. The archive preserves all ten digital issues.
 - [Annotated index](https://pikasle.com/pikasle.html): Summaries and page links for 66 articles, interviews and reviews, 12 problems and 11 solutions.
 - [Annotated index in Markdown](https://pikasle.com/pikasle.md)
 - [History](https://pikasle.com/#historia): Ricardo Grande and Josué Tonelli-Cueto started the magazine after discussions with Marta Macho-Stadler. Maitane Amor proposed the name, combining π with the Basque word *ikasle* (student).
+- [Radio Euskadi · *Graffiti* (2011-11-09)](https://www.eitb.eus/es/audios/detalle/772802/hablamos-creadores-revista-matematica-pikasle/): Ricardo Grande and Josué Tonelli-Cueto discussed the first issue of πkasle.
+- *Campusa*, no. 79 (July 2012), p. 36 — In “Pikasle, las matemáticas accesibles”, the founders explained how πkasle began and how they hoped to spark readers’ curiosity.
+- [Original πkasle leaflet (PDF, Spanish)](https://pikasle.com/pikasle/PIkasle-leaflet.pdf): The leaflet introduces the magazine’s articles, biographies, career interviews and problems.
 - [Marta Macho-Stadler · Matemáticas y sus fronteras (2012)](https://www.madrimasd.org/blogs/matematicas/2012/05/12/134002): The magazine’s origins, as described by a member of its advisory board.
 - [Editorial team and contributors](https://pikasle.com/#personas): Ricardo Grande and Josué Tonelli-Cueto edited the magazine. Imanol Pérez and Manuel Santos joined the editorial committee in 2014.
 - [Activities](https://pikasle.com/#actividades): Short story contest, Martin Gardner Celebration of Mind, Mathematical magic workshop.
 - [Gaussianos (2012-04-06)](https://www.gaussianos.com/pikasle-revista-online-de-matematicas-hecha-por-estudiantes-de-la-upvehu/): The first three issues, including Txomin’s contest and the results of the short story contest.
 - [ZTFNews (2011-11-05)](https://ztfnews.wordpress.com/2011/11/05/concurso-de-relatos-infinitesimales/): The contest accepted stories of up to 37 words in Basque or Spanish.
+- [Boletín de la RSME 336, p. 4](https://www.rsme.es/wp-content/uploads/2006/06/Boletin336.pdf#page=4): Announcement of issue 5 of πkasle.
 - [Boletín de la RSME 357 (2013-05-06)](https://www.rsme.es/wp-content/uploads/2006/06/Boletin357.pdf#page=5): The magazine’s aims and the interview with Christiane Rousseau in issue 7.
+- [BCAM · M4TEMOZIOA 2013](https://www.bcamath.org/en/m4temozioa-2013-mathematics-planet-earth-0): Josué Tonelli-Cueto and Ricardo Grande interviewed Christiane Rousseau at the Basque Center for Applied Mathematics (BCAM) about Mathematics of Planet Earth 2013. [Issue 7, pp. 10–11](https://pikasle.com/pikasle/PIkasle07.pdf#page=10)
 - [Elhuyar (2013-12-01)](https://zientzia.eus/artikuluak/matematikari-euskaldunak-nonahi/): Ricardo Grande presented πkasle at the meeting of Basque-speaking mathematicians in Eibar.
 - [ZTFNews (2013-10-11)](https://ztfnews.wordpress.com/2013/10/11/pikasles-martin-gardner-celebration-of-mind/): Programme for the Martin Gardner Celebration of Mind in Leioa.
 - [Activa Tu Neurona (2013-10-23)](https://activatuneurona.com/2013/10/23/es-complicado-resolver-un-puzle-de-dos-piezas/): Report on the puzzles and magic tricks at the Gardner event.
@@ -23,11 +30,13 @@
 - [Activa Tu Neurona (2014-04-10)](https://activatuneurona.com/2014/04/10/la-magia-de-los-numeros/): First workshop session with Juan Carlos Ruiz de Arcaute.
 - [Activa Tu Neurona (2014-05-28)](https://activatuneurona.com/2014/05/28/es-la-magia-traed-matematicas/): Second workshop session with Pedro Alegría.
 - [Boletín de la RSME 420 (2014-10-13)](https://www.rsme.es/wp-content/uploads/2006/06/Boletin420.pdf#page=7): πkasle’s competition for the Martin Gardner centenary.
-- [Luis Pablo Francescutti, Los públicos de la ciencia (2014)](https://www.academia.edu/18747475/Los_p%C3%BAblicos_de_la_ciencia_meta_an%C3%A1lisis_del_consumo_de_divulgaci%C3%B3n_cient%C3%ADfica_en_Espa%C3%B1a): The magazine reported 6,138 downloads per issue in the 2012/13 academic year.
+- [Competition rules (PDF, Spanish and Basque)](https://pikasle.com/wp-content/uploads/2014/06/Math-Awareness-Month-2014-Constest-1.pdf): The 2014 Mathematics, Magic and Mystery competition accepted entries in Basque, Spanish and English. The rules offered a special prize for the best entry in Basque.
+- [Luis Pablo Francescutti, Los públicos de la ciencia (2014)](https://www.academia.edu/18747475/Los_p%C3%BAblicos_de_la_ciencia_meta_an%C3%A1lisis_del_consumo_de_divulgaci%C3%B3n_cient%C3%ADfica_en_Espa%C3%B1a): The editors recorded an average of 6,138 Issuu impressions per issue in 2012/13. Francescutti described the same figure as downloads. The number of downloads and individual readers is unknown.
 - [Universidad de Chile · Conca60](https://eventos.cmm.uchile.cl/conca60/index_p_340.html): πkasle’s interview with Carlos Conca, archived separately from the ten issues.
 - [ZTFNews (2016-05-26)](https://ztfnews.wordpress.com/2016/05/26/resumen-de-la-edicion-7-4-del-carnaval-de-matematicas/): The Carnaval de Matemáticas listed a πkasle blog post in 2016.
 - [Funding credits · Issue 10, p. 2](https://pikasle.com/pikasle/PIkasle10.pdf#page=2): The Faculty of Science and Technology and UFI 11/52 Matemáticas y Aplicaciones at UPV/EHU funded the magazine.
 - [ZTFNews (2012)](https://ztfnews.wordpress.com/2012/11/29/pikasle-primer-premio-en-la-modalidad-de-ciencia-al-alumnado-que-mejor-haya-difundido-la-imagen-de-la-upvehu/): First prize in Science at the third UPV/EHU awards for students who raised the university’s public profile.
+- [Europa Press (2013-07-05)](https://www.europapress.es/euskadi/noticia-concurso-ciencia-accion-premia-obra-teatro-son-raras-mujeres-talento-revista-pikasle-20130705192606.html): The jury recognised πkasle as a forum for reporting on mathematics at the faculty and sharing news from the wider mathematical community.
 - [El País (2015-04-13)](https://elpais.com/ccaa/2015/04/13/paisvasco/1428933889_198265.html): The newspaper records πkasle’s 2013 honourable mention at the 14th Ciencia en Acción competition.
 - [UPV/EHU (2013)](https://www.ehu.eus/es/web/bizkaia/albisteak/-/asset_publisher/2pDO/content/noticia_ciencia-en-accion): The university’s account of the science communication award.
 - [Awards](https://pikasle.com/#recon): Award categories and photographs from both ceremonies.
@@ -36,15 +45,22 @@
 
 - [Archivo de la revista](https://pikasle.com/pikasle_es.html): Los diez PDF, entrevistas, artículos de matemáticas, reseñas y Txominen Sariketa, el concurso de problemas de Txomin Zukalaregi.
 - [Sobre la revista](https://pikasle.com/pikasle_es.html#descripcion): La revista acercaba las matemáticas al público general y publicaba artículos más técnicos para estudiantes universitarios. La mayoría de los textos se escribieron en castellano o euskera y algunos en inglés. 10 números digitales (ISSN 2174-9027) y 3 impresos (ISSN 2255-5714, depósito legal BI 305-2013). Ambas ediciones eran gratuitas.
+- [Diseños de las portadas](https://pikasle.com/pikasle_es.html#misc): Los números impresos no se correspondían exactamente con los digitales. El segundo y el tercero compartían portada con los números digitales 7 y 9, respectivamente.
+- [ZTFNews (2012-05-10)](https://ztfnews.wordpress.com/2012/05/10/pikasle-no-hay-tres-sin-cuatro/): πkasle podía leerse en Issuu y descargarse en PDF. El archivo conserva los diez números digitales.
 - [Índice comentado](https://pikasle.com/pikasle-es.html): Resúmenes y enlaces a las páginas de 66 artículos, entrevistas y reseñas, 12 problemas y 11 soluciones.
 - [Índice comentado en Markdown](https://pikasle.com/pikasle-es.md)
 - [Historia](https://pikasle.com/pikasle_es.html#historia): Ricardo Grande y Josué Tonelli-Cueto pusieron en marcha la revista tras conversar con Marta Macho-Stadler. Maitane Amor propuso el nombre, que combina π con la palabra vasca *ikasle* (estudiante).
+- [Radio Euskadi · *Graffiti* (2011-11-09)](https://www.eitb.eus/es/audios/detalle/772802/hablamos-creadores-revista-matematica-pikasle/): Ricardo Grande y Josué Tonelli-Cueto hablaron del primer número de πkasle.
+- *Campusa*, n.º 79 (julio de 2012), p. 36 — En «Pikasle, las matemáticas accesibles», los fundadores explicaron cómo surgió πkasle y cómo querían despertar la curiosidad de los lectores.
+- [Folleto original de πkasle (PDF, castellano)](https://pikasle.com/pikasle/PIkasle-leaflet.pdf): El folleto presenta los contenidos de la revista, entre ellos los artículos de matemáticas, las biografías, las salidas profesionales y los problemas.
 - [Marta Macho-Stadler · Matemáticas y sus fronteras (2012)](https://www.madrimasd.org/blogs/matematicas/2012/05/12/134002): Orígenes de la revista según una integrante de su comité asesor.
 - [Equipo editorial y colaboradores](https://pikasle.com/pikasle_es.html#personas): Ricardo Grande y Josué Tonelli-Cueto editaron la revista. Imanol Pérez y Manuel Santos se incorporaron al comité editorial en 2014.
 - [Actividades](https://pikasle.com/pikasle_es.html#actividades): Concurso de Relatos Infinitesimales, Martin Gardner Celebration of Mind, Taller de magia matemática.
 - [Gaussianos (2012-04-06)](https://www.gaussianos.com/pikasle-revista-online-de-matematicas-hecha-por-estudiantes-de-la-upvehu/): Los tres primeros números, el concurso de Txomin y el fallo del concurso de relatos.
 - [ZTFNews (2011-11-05)](https://ztfnews.wordpress.com/2011/11/05/concurso-de-relatos-infinitesimales/): Convocatoria del concurso de relatos de hasta 37 palabras en castellano o euskera.
+- [Boletín de la RSME 336, p. 4](https://www.rsme.es/wp-content/uploads/2006/06/Boletin336.pdf#page=4): Anuncio del número 5 de πkasle.
 - [Boletín de la RSME 357 (2013-05-06)](https://www.rsme.es/wp-content/uploads/2006/06/Boletin357.pdf#page=5): Objetivos de la revista y entrevista a Christiane Rousseau en el n.º 7.
+- [BCAM · M4TEMOZIOA 2013](https://www.bcamath.org/es/m4temozioa-2013-mathematics-planet-earth-0): Josué Tonelli-Cueto y Ricardo Grande entrevistaron a Christiane Rousseau en el Basque Center for Applied Mathematics (BCAM) sobre la iniciativa Matemáticas del Planeta Tierra 2013. [N.º 7, pp. 10–11](https://pikasle.com/pikasle/PIkasle07.pdf#page=10)
 - [Elhuyar (2013-12-01)](https://zientzia.eus/artikuluak/matematikari-euskaldunak-nonahi/): Ricardo Grande presentó πkasle en el encuentro de matemáticos euskaldunes en Eibar.
 - [ZTFNews (2013-10-11)](https://ztfnews.wordpress.com/2013/10/11/pikasles-martin-gardner-celebration-of-mind/): Programa de la jornada dedicada a Martin Gardner en Leioa.
 - [Activa Tu Neurona (2013-10-23)](https://activatuneurona.com/2013/10/23/es-complicado-resolver-un-puzle-de-dos-piezas/): Crónica de los juegos de ingenio y los trucos de magia de la jornada.
@@ -53,11 +69,13 @@
 - [Activa Tu Neurona (2014-04-10)](https://activatuneurona.com/2014/04/10/la-magia-de-los-numeros/): Primera sesión del taller con Juan Carlos Ruiz de Arcaute.
 - [Activa Tu Neurona (2014-05-28)](https://activatuneurona.com/2014/05/28/es-la-magia-traed-matematicas/): Segunda sesión del taller con Pedro Alegría.
 - [Boletín de la RSME 420 (2014-10-13)](https://www.rsme.es/wp-content/uploads/2006/06/Boletin420.pdf#page=7): Concurso de πkasle por el centenario de Martin Gardner.
-- [Luis Pablo Francescutti, Los públicos de la ciencia (2014)](https://www.academia.edu/18747475/Los_p%C3%BAblicos_de_la_ciencia_meta_an%C3%A1lisis_del_consumo_de_divulgaci%C3%B3n_cient%C3%ADfica_en_Espa%C3%B1a): Según los datos que facilitó la revista, cada número registró 6138 descargas en el curso 2012/13.
+- [Bases del concurso (PDF, castellano y euskera)](https://pikasle.com/wp-content/uploads/2014/06/Math-Awareness-Month-2014-Constest-1.pdf): El concurso «Matemáticas, Magia y Misterio» de 2014 admitía trabajos en euskera, castellano e inglés. Las bases preveían un premio especial al mejor trabajo en euskera.
+- [Luis Pablo Francescutti, Los públicos de la ciencia (2014)](https://www.academia.edu/18747475/Los_p%C3%BAblicos_de_la_ciencia_meta_an%C3%A1lisis_del_consumo_de_divulgaci%C3%B3n_cient%C3%ADfica_en_Espa%C3%B1a): El comité editorial registró una media de 6138 impresiones en Issuu por número en el curso 2012/13. Francescutti se refiere a esa cifra como descargas. Se desconoce el número de descargas y de lectores.
 - [Universidad de Chile · Conca60](https://eventos.cmm.uchile.cl/conca60/index_p_340.html): Entrevista de πkasle a Carlos Conca, conservada aparte de los diez números.
 - [ZTFNews (2016-05-26)](https://ztfnews.wordpress.com/2016/05/26/resumen-de-la-edicion-7-4-del-carnaval-de-matematicas/): El Carnaval de Matemáticas recogió una entrada del blog de πkasle en 2016.
 - [Financiación · n.º 10, p. 2](https://pikasle.com/pikasle/PIkasle10.pdf#page=2): La Facultad de Ciencia y Tecnología y la UFI 11/52 Matemáticas y Aplicaciones de la UPV/EHU financiaron la revista.
 - [ZTFNews (2012)](https://ztfnews.wordpress.com/2012/11/29/pikasle-primer-premio-en-la-modalidad-de-ciencia-al-alumnado-que-mejor-haya-difundido-la-imagen-de-la-upvehu/): Primer premio en Ciencias de los III Premios al alumnado que mejor ha difundido la imagen de la UPV/EHU.
+- [Europa Press (2013-07-05)](https://www.europapress.es/euskadi/noticia-concurso-ciencia-accion-premia-obra-teatro-son-raras-mujeres-talento-revista-pikasle-20130705192606.html): El jurado destacó el papel de πkasle como foro de difusión de las actividades matemáticas de la facultad y de otras noticias del mundo de las matemáticas.
 - [El País (2015-04-13)](https://elpais.com/ccaa/2015/04/13/paisvasco/1428933889_198265.html): El diario recoge la mención de honor que recibió πkasle en la XIV edición de Ciencia en Acción en 2013.
 - [UPV/EHU (2013)](https://www.ehu.eus/es/web/bizkaia/albisteak/-/asset_publisher/2pDO/content/noticia_ciencia-en-accion): Reseña de la universidad sobre el galardón de divulgación científica.
 - [Premios](https://pikasle.com/pikasle_es.html#recon): Categorías y fotografías de ambas entregas de premios.
@@ -66,15 +84,22 @@
 
 - [Aldizkariaren artxiboa](https://pikasle.com/pikasle_eus.html): Hamar PDFak, elkarrizketak, matematikako artikuluak, liburu iruzkinak eta Txomin Zukalaregiren buruketa lehiaketa, Txominen Sariketa.
 - [Aldizkariari buruz](https://pikasle.com/pikasle_eus.html#descripcion): Aldizkariak matematika jendeari hurbiltzea zuen helburu. Unibertsitateko ikasleentzako artikulu teknikoagoak ere argitaratu zituen. Testu gehienak gaztelaniaz edo euskaraz idatzi ziren, eta batzuk ingelesez. 10 zenbaki sarean (ISSN 2174-9027) eta 3 paperean (ISSN 2255-5714, lege gordailua BI 305-2013). Bi edizioak doakoak ziren.
+- [Azalen diseinua](https://pikasle.com/pikasle_eus.html#misc): Zenbaki inprimatuak eta digitalak ez zetozen guztiz bat. Paperezko bigarren zenbakiak 7. zenbaki digitalaren azal bera zuen, eta hirugarrenak, berriz, 9. zenbaki digitalarena.
+- [ZTFNews (2012-05-10)](https://ztfnews.wordpress.com/2012/05/10/pikasle-no-hay-tres-sin-cuatro/): πkasle Issuu plataforman irakur zitekeen eta PDF formatuan deskargatu. Artxiboan hamar zenbaki digitalak daude.
 - [Aurkibide iruzkindua](https://pikasle.com/pikasle-eu.html): 66 testuren (artikuluak, elkarrizketak eta iruzkinak), 12 buruketaren eta 11 ebazpenen laburpenak eta orrialdeetarako estekak.
 - [Aurkibide iruzkindua Markdown formatuan](https://pikasle.com/pikasle-eu.md)
 - [Historia](https://pikasle.com/pikasle_eus.html#historia): Ricardo Grandek eta Josué Tonelli-Cuetok abiatu zuten aldizkaria, Marta Macho-Stadlerrekin hitz egin ondoren. Maitane Amorrek proposatu zuen izena, π ikurra eta *ikasle* hitza uztartuz.
+- [Radio Euskadi · *Graffiti* (2011-11-09)](https://www.eitb.eus/es/audios/detalle/772802/hablamos-creadores-revista-matematica-pikasle/): Ricardo Grandek eta Josué Tonelli-Cuetok πkasleren lehen zenbakiari buruz hitz egin zuten.
+- *Campusa*, 79. zk. (2012ko uztaila), 36. or. — «Pikasle, las matemáticas accesibles» elkarrizketan, sortzaileek azaldu zuten nola sortu zen πkasle eta nola piztu nahi zuten irakurleen jakin-mina.
+- [πkasleren jatorrizko eskuorria (PDFa, gaztelaniaz)](https://pikasle.com/pikasle/PIkasle-leaflet.pdf): Eskuorriak aldizkariaren edukiak aurkezten ditu, besteak beste, matematikako artikuluak, matematikarien bizitzak eta lanbideak, eta buruketak.
 - [Marta Macho-Stadler · Matemáticas y sus fronteras (2012)](https://www.madrimasd.org/blogs/matematicas/2012/05/12/134002): Aldizkariaren sorrera, Aholkulari Batzordeko kide batek kontatua.
 - [Erredakzio taldea eta laguntzaileak](https://pikasle.com/pikasle_eus.html#personas): Ricardo Grandek eta Josué Tonelli-Cuetok editatu zuten aldizkaria. Imanol Pérez eta Manuel Santos 2014an sartu ziren erredakzio batzordean.
 - [Jarduerak](https://pikasle.com/pikasle_eus.html#actividades): Eleberri Infinitesimalen Lehiaketa, Martin Gardner Celebration of Mind, Matemagia tailerra.
 - [Gaussianos (2012-04-06)](https://www.gaussianos.com/pikasle-revista-online-de-matematicas-hecha-por-estudiantes-de-la-upvehu/): Lehen hiru zenbakiak, Txominen Sariketa eta kontakizun lehiaketaren emaitzak.
 - [ZTFNews (2011-11-05)](https://ztfnews.wordpress.com/2011/11/05/concurso-de-relatos-infinitesimales/): Gehienez 37 hitzeko euskarazko eta gaztelaniazko kontakizunen lehiaketaren deialdia.
+- [Boletín de la RSME 336, 4. or.](https://www.rsme.es/wp-content/uploads/2006/06/Boletin336.pdf#page=4): πkasleren 5. zenbakiaren iragarpena.
 - [Boletín de la RSME 357 (2013-05-06)](https://www.rsme.es/wp-content/uploads/2006/06/Boletin357.pdf#page=5): Aldizkariaren helburuak eta Christiane Rousseauri egindako elkarrizketa 7. zenbakian.
+- [BCAM · M4TEMOZIOA 2013](https://www.bcamath.org/eu/m4temozioa-2013-mathematics-planet-earth-0): Josué Tonelli-Cuetok eta Ricardo Grandek Christiane Rousseau elkarrizketatu zuten Basque Center for Applied Mathematics (BCAM) zentroan, Mathematics of Planet Earth 2013 ekimenari buruz. [7. zk., 10–11. or.](https://pikasle.com/pikasle/PIkasle07.pdf#page=10)
 - [Elhuyar (2013-12-01)](https://zientzia.eus/artikuluak/matematikari-euskaldunak-nonahi/): Ricardo Grandek πkasle aurkeztu zuen Eibarko Matematikari Euskaldunen Topaketan.
 - [ZTFNews (2013-10-11)](https://ztfnews.wordpress.com/2013/10/11/pikasles-martin-gardner-celebration-of-mind/): Leioako Martin Gardner jardunaldiaren egitaraua.
 - [Activa Tu Neurona (2013-10-23)](https://activatuneurona.com/2013/10/23/es-complicado-resolver-un-puzle-de-dos-piezas/): Gardner jardunaldiko buruhausteen eta magia-trikimailuen kronika.
@@ -83,11 +108,13 @@
 - [Activa Tu Neurona (2014-04-10)](https://activatuneurona.com/2014/04/10/la-magia-de-los-numeros/): Tailerraren lehen saioa, Juan Carlos Ruiz de Arcauterekin.
 - [Activa Tu Neurona (2014-05-28)](https://activatuneurona.com/2014/05/28/es-la-magia-traed-matematicas/): Tailerraren bigarren saioa, Pedro Alegríarekin.
 - [Boletín de la RSME 420 (2014-10-13)](https://www.rsme.es/wp-content/uploads/2006/06/Boletin420.pdf#page=7): Martin Gardnerren jaiotzaren mendeurrenerako πkasleren lehiaketa.
-- [Luis Pablo Francescutti, Los públicos de la ciencia (2014)](https://www.academia.edu/18747475/Los_p%C3%BAblicos_de_la_ciencia_meta_an%C3%A1lisis_del_consumo_de_divulgaci%C3%B3n_cient%C3%ADfica_en_Espa%C3%B1a): Aldizkariak emandako datuen arabera, 2012/13 ikasturtean 6138 deskarga izan ziren zenbakiko.
+- [Lehiaketaren oinarriak (PDFa, gaztelaniaz eta euskaraz)](https://pikasle.com/wp-content/uploads/2014/06/Math-Awareness-Month-2014-Constest-1.pdf): 2014ko Matematika, Magia eta Misterioa lehiaketan lanak euskaraz, gaztelaniaz edo ingelesez aurkez zitezkeen. Oinarriek sari berezi bat aurreikusten zuten euskarazko lanik onenarentzat.
+- [Luis Pablo Francescutti, Los públicos de la ciencia (2014)](https://www.academia.edu/18747475/Los_p%C3%BAblicos_de_la_ciencia_meta_an%C3%A1lisis_del_consumo_de_divulgaci%C3%B3n_cient%C3%ADfica_en_Espa%C3%B1a): Erredakzio batzordearen arabera, 2012/13 ikasturtean zenbaki bakoitzak 6138 inpresio izan zituen batez beste Issuu plataforman. Francescuttik deskarga kopuru gisa jaso zuen datu hori. Ez dakigu zenbat deskarga edo irakurle izan ziren.
 - [Universidad de Chile · Conca60](https://eventos.cmm.uchile.cl/conca60/index_p_340.html): πkaslek Carlos Concari egindako elkarrizketa, hamar zenbakietatik kanpo gordea.
 - [ZTFNews (2016-05-26)](https://ztfnews.wordpress.com/2016/05/26/resumen-de-la-edicion-7-4-del-carnaval-de-matematicas/): Carnaval de Matemáticas ekimenak πkasle blogeko sarrera bat jaso zuen 2016an.
 - [Finantzaketa · 10. zk., 2. or.](https://pikasle.com/pikasle/PIkasle10.pdf#page=2): UPV/EHUko Zientzia eta Teknologia Fakultateak eta Matematika eta Aplikazioak UFI 11/52k finantzatu zuten aldizkaria.
 - [ZTFNews (2012)](https://ztfnews.wordpress.com/2012/11/29/pikasle-primer-premio-en-la-modalidad-de-ciencia-al-alumnado-que-mejor-haya-difundido-la-imagen-de-la-upvehu/): Lehen saria Zientzien arloan, UPV/EHUren irudia zabaltzen lagundu duten ikasleentzako sarien hirugarren edizioan.
+- [Europa Press (2013-07-05)](https://www.europapress.es/euskadi/noticia-concurso-ciencia-accion-premia-obra-teatro-son-raras-mujeres-talento-revista-pikasle-20130705192606.html): Epaimahaiak nabarmendu zuen πkasle fakultateko matematikako jardueren eta matematikaren munduko beste albiste batzuen berri emateko gune bihurtu zela.
 - [El País (2015-04-13)](https://elpais.com/ccaa/2015/04/13/paisvasco/1428933889_198265.html): Egunkariak πkaslek 2013an Ciencia en Acción sariketaren XIV. edizioan lortutako ohorezko aipamenaren berri eman zuen.
 - [UPV/EHU (2013)](https://www.ehu.eus/eu/web/bizkaia/albisteak/-/asset_publisher/2pDO/content/noticia_ciencia-en-accion): Unibertsitatearen albistea zientzia dibulgazioaren sariari buruz.
 - [Sariak](https://pikasle.com/pikasle_eus.html#recon): Bi sari banaketetako argazkiak eta sarien kategoriak.

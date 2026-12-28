@@ -8,18 +8,28 @@
 
 Ricardo Grande and Josué Tonelli-Cueto started the magazine after discussions with Marta Macho-Stadler. Maitane Amor proposed the name, combining π with the Basque word *ikasle* (student). [Matemáticas y sus fronteras (2012)](https://www.madrimasd.org/blogs/matematicas/2012/05/12/134002)
 
+[Radio Euskadi · *Graffiti* (2011-11-09)](https://www.eitb.eus/es/audios/detalle/772802/hablamos-creadores-revista-matematica-pikasle/) — Ricardo Grande and Josué Tonelli-Cueto discussed the first issue of πkasle.
+
+*Campusa*, no. 79 (July 2012), p. 36 — In “Pikasle, las matemáticas accesibles”, the founders explained how πkasle began and how they hoped to spark readers’ curiosity.
+
 The Faculty of Science and Technology and UFI 11/52 Matemáticas y Aplicaciones at UPV/EHU funded the magazine. 10 online issues (ISSN 2174-9027) and 3 print issues (ISSN 2255-5714, legal deposit BI 305-2013). Both editions were free. [Funding credits · Issue 10, p. 2](https://pikasle.com/pikasle/PIkasle10.pdf#page=2)
+
+UFI 11/52 helped fund the print edition, distributed free to UPV/EHU mathematics students. The print and digital issues did not correspond exactly. The second and third print issues shared their front covers with digital issues 7 and 9, respectively. [Cover designs](https://pikasle.com/#misc)
+
+[Original πkasle leaflet (PDF, Spanish)](https://pikasle.com/pikasle/PIkasle-leaflet.pdf) — The leaflet introduces the magazine’s articles, biographies, career interviews and problems.
 
 Marta Macho-Stadler, a member of the magazine’s advisory board, wrote the linked ZTFNews announcements and the account in Matemáticas y sus fronteras.
 
-[Luis Pablo Francescutti, Los públicos de la ciencia (2014, p. 21)](https://www.academia.edu/18747475/Los_p%C3%BAblicos_de_la_ciencia_meta_an%C3%A1lisis_del_consumo_de_divulgaci%C3%B3n_cient%C3%ADfica_en_Espa%C3%B1a) — The magazine reported 6,138 downloads per issue for the 2012/13 academic year.
+Readers could browse πkasle on Issuu or download PDFs from the magazine’s website. The archive at pikasle.com preserves all ten digital issues. [ZTFNews (2012-05-10)](https://ztfnews.wordpress.com/2012/05/10/pikasle-no-hay-tres-sin-cuatro/)
+
+[Luis Pablo Francescutti, Los públicos de la ciencia (2014, p. 21)](https://www.academia.edu/18747475/Los_p%C3%BAblicos_de_la_ciencia_meta_an%C3%A1lisis_del_consumo_de_divulgaci%C3%B3n_cient%C3%ADfica_en_Espa%C3%B1a) — The editors’ 2013 report records an average of 6,138 Issuu impressions per issue in 2012/13. Francescutti describes this figure as downloads. The number of PDF downloads and the number of individual readers are unknown.
 
 [Basque Government (2016, p. 139)](https://www.euskadi.eus/contenidos/informacion/eips_dokumentazioa/es_def/adjuntos/2016-Seriadas_Cata_spa.pdf#page=139) — The Basque Public Reading Network’s 2016 cataloguing manual uses πkasle as an example of an online serial in MARC field 538.
 
 ## [Awards and recognition](https://pikasle.com/#recon)
 
 - [2012 · ZTFNews](https://ztfnews.wordpress.com/2012/11/29/pikasle-primer-premio-en-la-modalidad-de-ciencia-al-alumnado-que-mejor-haya-difundido-la-imagen-de-la-upvehu/) — First prize in Science at the third UPV/EHU awards for students who raised the university’s public profile.
-- 2013 — Honourable mention for science communication in the media at the 14th Ciencia en Acción competition. [El País (2015-04-13)](https://elpais.com/ccaa/2015/04/13/paisvasco/1428933889_198265.html) · [UPV/EHU (2013)](https://www.ehu.eus/es/web/bizkaia/albisteak/-/asset_publisher/2pDO/content/noticia_ciencia-en-accion)
+- 2013 — Honourable mention for science communication in the media at the 14th Ciencia en Acción competition. The jury recognised πkasle as a forum for reporting on mathematics at the faculty and sharing news from the wider mathematical community. [Europa Press (2013-07-05)](https://www.europapress.es/euskadi/noticia-concurso-ciencia-accion-premia-obra-teatro-son-raras-mujeres-talento-revista-pikasle-20130705192606.html) · [El País (2015-04-13)](https://elpais.com/ccaa/2015/04/13/paisvasco/1428933889_198265.html) · [UPV/EHU (2013)](https://www.ehu.eus/es/web/bizkaia/albisteak/-/asset_publisher/2pDO/content/noticia_ciencia-en-accion)
 - [UPV/EHU (2013-12-20)](https://www.ehu.eus/es/web/bizkaia/albisteak/-/asset_publisher/2pDO/content/noticia_lansquenete) — The Faculty of Science and Technology recognised the work of the students behind πkasle on 20 December 2013.
 
 ## [Activities](https://pikasle.com/#actividades)
@@ -43,7 +53,7 @@ Marta Macho-Stadler, a member of the magazine’s advisory board, wrote the link
 - [Activa Tu Neurona · First session with Juan Carlos Ruiz de Arcaute](https://activatuneurona.com/2014/04/10/la-magia-de-los-numeros/)
 - [Activa Tu Neurona · Second session with Pedro Alegría](https://activatuneurona.com/2014/05/28/es-la-magia-traed-matematicas/)
 
-In 2014, πkasle invited entries in Basque, Spanish or English for a competition on mathematics, magic and mystery. [ZTFNews (2014-07-01)](https://ztfnews.wordpress.com/2014/07/01/concurso-matematicas-magia-y-misterio-organizado-por-pikasle/) · [Boletín de la RSME 420, p. 7](https://www.rsme.es/wp-content/uploads/2006/06/Boletin420.pdf#page=7)
+In 2014, πkasle invited entries in Basque, Spanish or English for a competition on mathematics, magic and mystery. The rules offered a special prize for the best entry in Basque. [Competition rules (PDF, Spanish and Basque)](https://pikasle.com/wp-content/uploads/2014/06/Math-Awareness-Month-2014-Constest-1.pdf) · [ZTFNews (2014-07-01)](https://ztfnews.wordpress.com/2014/07/01/concurso-matematicas-magia-y-misterio-organizado-por-pikasle/) · [Boletín de la RSME 420, p. 7](https://www.rsme.es/wp-content/uploads/2006/06/Boletin420.pdf#page=7)
 
 On 22–23 October 2014, the faculty and πkasle marked Martin Gardner’s centenary with a talk by Fernando Blasco and mathematical games. [ZTFNews (2014-09-23)](https://ztfnews.wordpress.com/2014/09/23/ztf-fct-and-pikasles-martin-gardner-celebration-of-mind/) · [Activa Tu Neurona (2014-10-23)](https://activatuneurona.com/2014/10/23/100-anos-de-martin-gardner/)
 
@@ -63,15 +73,17 @@ Each PDF is followed by links to coverage in blogs or in the bulletin of the Roy
 - [Issue 1 · October 2011](https://pikasle.com/pikasle/PIkasle01.pdf) · [ZTFNews (2011-10-29)](https://ztfnews.wordpress.com/2011/10/29/primer-numero-de-la-revista-pikasle/) · [Boletín de la RSME 290, p. 5](https://www.rsme.es/wp-content/uploads/2006/06/Boletin290.pdf#page=5)
 - [Issue 2 · November-December 2011](https://pikasle.com/pikasle/PIkasle02.pdf) · [Gaussianos (2012-04-06, issues 1–3)](https://www.gaussianos.com/pikasle-revista-online-de-matematicas-hecha-por-estudiantes-de-la-upvehu/)
 - [Issue 3 · January-February 2012](https://pikasle.com/pikasle/PIkasle03.pdf) · [ZTFNews (2012-03-06)](https://ztfnews.wordpress.com/2012/03/06/pikasle-publica-su-tercer-numero/) · [Boletín de la RSME 307, p. 5](https://www.rsme.es/wp-content/uploads/2006/06/Boletin307.pdf#page=5)
-- [Issue 4 · March-April 2012](https://pikasle.com/pikasle/PIkasle04.pdf) · [Gaussianos (2012-05-13)](https://www.gaussianos.com/numero-4-de-la-revista-online-de-matematicas-pikasle/) · [Boletín de la RSME 313, p. 5](https://www.rsme.es/wp-content/uploads/2006/06/Boletin313.pdf#page=5)
-- [Issue 5 · September-October 2012](https://pikasle.com/pikasle/PIkasle05.pdf) · [Gaussianos (2012-11-17)](https://www.gaussianos.com/numero-5-de-la-revista-online-de-matematicas-pikasle/)
-- [Issue 6 · November-December 2012/January 2013](https://pikasle.com/pikasle/PIkasle06.pdf) · [Gaussianos (2013-02-26)](https://www.gaussianos.com/numero-6-de-la-revista-online-de-matematicas-pikasle/)
-- [Issue 7 · February-March-April-May 2013](https://pikasle.com/pikasle/PIkasle07.pdf) · [Gaussianos (2013-05-08)](https://www.gaussianos.com/numero-7-de-la-revista-online-de-matematicas-pikasle/) · [Boletín de la RSME 357, p. 5](https://www.rsme.es/wp-content/uploads/2006/06/Boletin357.pdf#page=5)
-- [Issue 8 · September-October 2013](https://pikasle.com/pikasle/PIkasle08.pdf) · [Gaussianos (2013-11-21)](https://www.gaussianos.com/numero-8-de-la-revista-online-de-matematicas-pikasle/) · [Boletín de la RSME 381, p. 6](https://www.rsme.es/wp-content/uploads/2006/06/Boletin381.pdf#page=6)
-- [Issue 9 · November-December 2013/January 2014](https://pikasle.com/pikasle/PIkasle09.pdf) · [Gaussianos (2014-02-17)](https://www.gaussianos.com/numero-9-de-la-revista-online-de-matematicas-pikasle/) · [Boletín de la RSME 392, p. 7](https://www.rsme.es/wp-content/uploads/2006/06/Boletin392.pdf#page=7)
-- [Issue 10 · January 2014/June 2014](https://pikasle.com/pikasle/PIkasle10.pdf) · [Gaussianos (2014-11-11)](https://www.gaussianos.com/numero-10-de-la-revista-online-de-matematicas-pikasle/) · [Boletín de la RSME 424, p. 5](https://www.rsme.es/wp-content/uploads/2006/06/Boletin424.pdf#page=5)
+- [Issue 4 · March-April 2012](https://pikasle.com/pikasle/PIkasle04.pdf) · [ZTFNews (2012-05-10)](https://ztfnews.wordpress.com/2012/05/10/pikasle-no-hay-tres-sin-cuatro/) · [Gaussianos (2012-05-13)](https://www.gaussianos.com/numero-4-de-la-revista-online-de-matematicas-pikasle/) · [Boletín de la RSME 313, p. 5](https://www.rsme.es/wp-content/uploads/2006/06/Boletin313.pdf#page=5)
+- [Issue 5 · September-October 2012](https://pikasle.com/pikasle/PIkasle05.pdf) · [ZTFNews (2012-11-15)](https://ztfnews.wordpress.com/2012/11/15/extra-extra-el-numero-5-de-pikasle-ya-ha-salido/) · [Gaussianos (2012-11-17)](https://www.gaussianos.com/numero-5-de-la-revista-online-de-matematicas-pikasle/) · [Boletín de la RSME 336, p. 4](https://www.rsme.es/wp-content/uploads/2006/06/Boletin336.pdf#page=4)
+- [Issue 6 · November-December 2012/January 2013](https://pikasle.com/pikasle/PIkasle06.pdf) · [ZTFNews (2013-02-25)](https://ztfnews.wordpress.com/2013/02/25/el-numero-6-de-pikasle-fresco-fresco/) · [Gaussianos (2013-02-26)](https://www.gaussianos.com/numero-6-de-la-revista-online-de-matematicas-pikasle/)
+- [Issue 7 · February-March-April-May 2013](https://pikasle.com/pikasle/PIkasle07.pdf) · [ZTFNews (2013-05-02)](https://ztfnews.wordpress.com/2013/05/02/la-primavera-trae-un-colorido-numero-7-de-pikasle/) · [Gaussianos (2013-05-08)](https://www.gaussianos.com/numero-7-de-la-revista-online-de-matematicas-pikasle/) · [Boletín de la RSME 357, p. 5](https://www.rsme.es/wp-content/uploads/2006/06/Boletin357.pdf#page=5)
+- [Issue 8 · September-October 2013](https://pikasle.com/pikasle/PIkasle08.pdf) · [ZTFNews (2013-11-15)](https://ztfnews.wordpress.com/2013/11/15/el-numero-8-de-pikasle-ha-salido-casi-con-toda-probabilidad/) · [Gaussianos (2013-11-21)](https://www.gaussianos.com/numero-8-de-la-revista-online-de-matematicas-pikasle/) · [Boletín de la RSME 381, p. 6](https://www.rsme.es/wp-content/uploads/2006/06/Boletin381.pdf#page=6)
+- [Issue 9 · November-December 2013/January 2014](https://pikasle.com/pikasle/PIkasle09.pdf) · [ZTFNews (2014-02-16)](https://ztfnews.wordpress.com/2014/02/16/el-numero-9-de-pikasle-llega-envuelto-en-misterio/) · [Gaussianos (2014-02-17)](https://www.gaussianos.com/numero-9-de-la-revista-online-de-matematicas-pikasle/) · [Boletín de la RSME 392, p. 7](https://www.rsme.es/wp-content/uploads/2006/06/Boletin392.pdf#page=7)
+- [Issue 10 · January 2014/June 2014](https://pikasle.com/pikasle/PIkasle10.pdf) · [Gaussianos (2014-11-11)](https://www.gaussianos.com/numero-10-de-la-revista-online-de-matematicas-pikasle/) · [ZTFNews (2014-11-11)](https://ztfnews.wordpress.com/2014/11/11/un-10-para-la-revista-pikasle/) · [Boletín de la RSME 424, p. 5](https://www.rsme.es/wp-content/uploads/2006/06/Boletin424.pdf#page=5)
 
 [St. Patrick’s English School (2013-02-28)](https://st-patricks.com/web/es/noticias/platonismo-y-matematicas) — St. Patrick’s English School highlighted former pupil Manuel Santos’s article on Platonism and mathematics in issue 6, pp. 20–21.
+
+[BCAM · M4TEMOZIOA 2013](https://www.bcamath.org/en/m4temozioa-2013-mathematics-planet-earth-0) — Josué Tonelli-Cueto and Ricardo Grande interviewed Christiane Rousseau at the Basque Center for Applied Mathematics (BCAM) about Mathematics of Planet Earth 2013. [Issue 7, pp. 10–11](https://pikasle.com/pikasle/PIkasle07.pdf#page=10)
 
 ## [Articles and interviews](https://pikasle.com/#listaarticulos)
 
